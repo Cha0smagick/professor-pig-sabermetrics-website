@@ -74,6 +74,7 @@
 
 <nav class="tabs" role="tablist" aria-label="Secciones">
   <button role="tab" id="tab-predict" aria-controls="panel-predict" aria-selected="true">Predecir</button>
+  <button role="tab" id="tab-colombia" aria-controls="panel-colombia" aria-selected="false">Colombia</button>
   <button role="tab" id="tab-lab" aria-controls="panel-lab" aria-selected="false">Laboratorio</button>
   <button role="tab" id="tab-data" aria-controls="panel-data" aria-selected="false">Datos</button>
   <button role="tab" id="tab-model" aria-controls="panel-model" aria-selected="false">Modelo</button>
@@ -94,21 +95,33 @@
       <p class="hero-micro">Gratis, sin registro, sin cookies propias. Traducción opcional con Google. El cálculo ocurre en tu navegador.</p>
     </section>
 
+    <section class="section fixtures" id="fixturesSection">
+      <div class="section-head">
+        <p class="eyebrow">Próximas fechas</p>
+        <h2>Partidos con probabilidad</h2>
+        <p class="section-sub">Calendario de los próximos 14 días. Solo se publica probabilidad si ambos equipos tienen historial en el modelo.</p>
+      </div>
+      <div class="fixture-tabs" id="fixtureTabs" translate="no"></div>
+      <div class="fixture-list" id="fixtureList"></div>
+      <p class="note" id="fixtureNote"></p>
+    </section>
+
     <div class="card controls" id="predictControls">
       <div class="field">
         <label for="league">Competición</label>
-        <select id="league"></select>
+        <select id="league" translate="no"></select>
       </div>
       <div class="field">
         <label for="home">Equipo local</label>
-        <select id="home"></select>
+        <select id="home" translate="no"></select>
       </div>
       <button id="swap" class="ghost" type="button" title="Intercambiar equipos" aria-label="Intercambiar equipos">⇄</button>
       <div class="field">
         <label for="away">Equipo visitante</label>
-        <select id="away"></select>
+        <select id="away" translate="no"></select>
       </div>
       <label class="check"><input type="checkbox" id="neutral"> Sede neutral</label>
+      <label class="check"><input type="checkbox" id="twoLegs"> Serie ida/vuelta</label>
     </div>
     <p class="note controls-note">Simula cualquier cruce entre equipos de la competición. No es un calendario oficial ni una recomendación de apuesta.</p>
 
@@ -118,8 +131,8 @@
       <div class="grid two">
         <div class="card">
           <div class="card-head">
-            <h2 id="matchTitle">—</h2>
-            <span class="tag" id="leagueTag"></span>
+            <h2 id="matchTitle" translate="no">—</h2>
+            <span class="tag" id="leagueTag" translate="no"></span>
           </div>
           <div class="outcome-row" id="outcomes"></div>
           <div class="xg-row">
@@ -171,6 +184,11 @@
       <div class="card" id="contextCard">
         <div class="card-head"><h2>Contexto real</h2><span class="tag" id="contextTag">—</span></div>
         <div class="grid two" id="contextBody"></div>
+      </div>
+      <div class="card" id="seriesCard" hidden>
+        <h2>Serie a dos partidos</h2>
+        <div id="seriesBody" class="series-body"></div>
+        <p class="note">Ida en casa del local y vuelta invertida. Empate global → penales 50/50. Sin regla de goles visitante. Es una simulación de eliminatoria, no una liga de puntos.</p>
       </div>
     </div>
 
@@ -271,6 +289,32 @@
       <button class="btn primary" type="button" id="finalCta">Predecir un partido</button>
       <p class="note">Si el modelo falla, lo verás en la pestaña Modelo antes de que lo busques.</p>
     </section>
+  </section>
+
+  <!-- COLOMBIA -->
+  <section id="panel-colombia" role="tabpanel" aria-labelledby="tab-colombia" hidden>
+    <div class="card col-hero">
+      <p class="eyebrow">Colombia · Primera A</p>
+      <h2 id="colTitle" translate="no">Liga BetPlay</h2>
+      <p class="note" id="colSub">Cargando snapshot…</p>
+    </div>
+    <div class="grid two" id="colGroups" translate="no"></div>
+    <div class="card">
+      <div class="card-head"><h2>Próximos partidos</h2><span class="tag">Hora de Bogotá</span></div>
+      <div id="colFixtures"></div>
+      <p class="note">El modelo de la Primera A usa datos hasta 2025; el 2026 se muestra como contexto y las probabilidades son del modelo histórico, no de la temporada actual.</p>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h2>Goleadores 2026</h2>
+        <ol class="scorers" id="colScorers" translate="no"></ol>
+      </div>
+      <div class="card">
+        <h2>Histórico 2022-2025</h2>
+        <div class="grid two" id="colHistory"></div>
+        <p class="note">La tabla histórica suma Apertura, Finalización, cuadrangulares y finales; no es una tabla oficial de un torneo.</p>
+      </div>
+    </div>
   </section>
 
   <!-- LABORATORIO -->

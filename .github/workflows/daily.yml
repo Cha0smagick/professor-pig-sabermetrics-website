@@ -4,6 +4,8 @@ on:
   schedule:
     # 11:00 UTC = 06:00 America/Bogota (UTC-5, sin horario de verano)
     - cron: "0 11 * * *"
+    # 23:00 UTC = 18:00 America/Bogota: segunda pasada para resultados del día
+    - cron: "0 23 * * *"
   workflow_dispatch:
 
 permissions:
@@ -27,6 +29,9 @@ jobs:
         with:
           persist-credentials: false
 
+      - name: Clonar openfootball actualizado
+        run: git clone --depth 1 https://github.com/openfootball/football.json.git "$RUNNER_TEMP/football.json"
+
       - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
         with:
           python-version: "3.12"
@@ -38,10 +43,15 @@ jobs:
         run: python -m pytest -q
 
       - name: Descargar resultados del día anterior
-        run: python -m sabermetria update --days 2
+        run: python -m sabermetria update --days 2 --raw "$RUNNER_TEMP/football.json"
 
       - name: Reconstruir modelo y web
-        run: python -m sabermetria build
+        run: python -m sabermetria build --raw "$RUNNER_TEMP/football.json"
+
+      - name: Verificar artefactos
+        run: |
+          test -s site/data/fixtures.json && echo "fixtures ok" || echo "::warning::fixtures vacio"
+          test -s site/data/colombia.json && echo "colombia ok" || echo "::warning::colombia vacio"
 
       - name: Aviso de frescura
         run: |

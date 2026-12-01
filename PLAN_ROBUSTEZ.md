@@ -143,28 +143,32 @@ Regla: cada tarea se cierra con una verificación ejecutada, no con una opinión
 
 Hecho y verificado:
 - E1/E3: `hybrid.json` guarda la mezcla 0,5·DC+0,5·XGB; la web la etiqueta «1X2 híbrido · forma DC» y ya no muestra XGB puro como híbrido.
-- E4: bloques bootstrap `liga-temporada`; IC del Brier [0,6054-0,6198], 107 bloques.
-- E5/E6: fiabilidad por clase (30 filas), `within` en la descomposición y test de identidad estricto.
+- E4: bloques bootstrap `liga-temporada`; IC del Brier recalculado con ~107 bloques.
+- E5/E6: fiabilidad por clase, `within` en la descomposición y test de identidad estricto.
 - E8: gradiente de τ corregido con los factores λ.
 - E9/M2: `status` exige n≥200.
 - M3/M4: forma normalizada por partidos; remontadas y colapsos con denominador de partidos con líder al descanso.
 - B4/C2c: `read_live` valida liga, marcador 0-15 y medio tiempo; `export` filtra laboratorio a ligas con resultado.
 - C1c: cuotas se limpian al cambiar liga, equipo, intercambio o «Limpiar».
 - C3c/C4c: cache de laboratorio borra promesas rechazadas; fetch con timeout; error global visible.
-- C3: la web muestra «26.574 evaluados de 87.239» y 33 ligas con n>0.
+- C3: la web muestra «evaluados de total» y ligas con n>0.
 - A4/E7: el benchmark declara que excluye ascendidos y ligas cortas.
-- C2: se añadió el aviso de que DC está congelado y XGB usa forma semanal; **la comparación justa queda pendiente**.
 - X1: banderas SVG, consentimiento, Google Translate bajo cookie `googtrans`, CSP mínima viable, privacidad y copy «0 cookies propias».
-- Monogramas deterministas en tablas, ficha y predictor; sección «Jugadores» con estado vacío honesto.
-- UX: lectura rápida en el hero, 3 columnas de resultado en móvil, etiquetas de cuota y doble oportunidad, ECE visible.
-- CI: `persist-credentials: false`, push autenticado, `pytest` antes de datos, aviso de frescura, snapshot `site/data` versionado, `pages.yml` solo con cambios en `site/**`.
-- Dependencias fijadas a versiones exactas; Python ≥3.12.
+- Monogramas deterministas; sección «Jugadores» con estado vacío.
+- UX: lectura rápida en el hero, 3 columnas en móvil, etiquetas de cuota, ECE visible, pestaña Colombia.
+- **Calendario futuro**: openfootball 2026-27 para Inglaterra, España e Italia; ESPN para Colombia. Se muestra en «Próximas fechas» y en la pestaña Colombia.
+- **Formato**: `leagues.json` marca `league` o `league+playoffs`; Colombia muestra Semifinales/Grupo A/B; el predictor tiene serie ida/vuelta con penales 50/50.
+- **Auto-actualización**: `daily.yml` corre a las 06:00 y 18:00 de Bogotá, clona openfootball master, descarga resultados, reconstruye, versiona `site/data` y despliega. Los JSON se revalidan con `cache: no-cache`.
+- CI: `pytest` antes de datos, aviso de frescura, snapshot, `pages.yml` solo con cambios en `site/**`, credenciales no persistentes.
 
 Pendiente / bloqueado:
-- Rotación de claves y purga de objetos del repo antiguo: solo el dueño.
-- Comparación justa DC reajustado por jornada (C2) y `excluded` numérico del benchmark (E7): requiere otro rebuild largo.
-- Lock con hashes de dependencias, branch protection y alerta de fallo del cron.
-- Escudos con licencia libre verificable y fetcher de jugadores por API/Wikidata.
-- Traducción: Google traduce de forma perezosa al hacer scroll; el contenido dinámico que aparece después puede quedar en español. Se documenta en la UI.
+- Rotación de claves y purga del repo antiguo: solo el dueño.
+- Comparación justa DC reajustado por jornada (C2) y `excluded` numérico del benchmark (E7).
+- Separar Apertura/Finalización/cuadrangulares en el entrenamiento de Colombia (requiere conservar `round` en el caché y reentrenar).
+- 2025-2026 colombiano completo y modelo 2026: el snapshot ESPN es contexto; el modelo sigue en 2025-05.
+- Lock con hashes, branch protection y alerta si el cron falla.
+- Escudos con licencia y datos de jugadores.
+- Traducción: Google traduce de forma perezosa al hacer scroll.
 - `og.png` conserva cifras fijas; regenerar cuando cambien.
+
 

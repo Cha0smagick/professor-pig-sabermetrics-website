@@ -52,6 +52,18 @@ LEAGUES = {
     "ma.1": ("Marruecos", "Botola Pro", 62),
 }
 
+# Formato de competición. `league` = puntos; `league+playoffs` = fase regular
+# de puntos y después eliminatorias (no simuladas por el modelo de liga).
+FORMATS = {
+    "co.1": ("league+playoffs", "Apertura y Finalización con cuadrangulares y final"),
+    "mls": ("league+playoffs", "Fase regular + playoffs"),
+    "mx.1": ("league+playoffs", "Fase regular + liguilla"),
+    "ar.1": ("league+playoffs", "Zonas + playoffs"),
+    "au.1": ("league+playoffs", "Fase regular + finals"),
+    "jp.1": ("league+playoffs", "Fase regular + playoffs"),
+}
+DEFAULT_FORMAT = ("league", "Liga de puntos")
+
 # Competiciones de copa presentes en los datos pero excluidas del modelo:
 # eliminatorias a doble partido y finales en sede neutral rompen el supuesto
 # de ventaja local constante. Se pueden añadir cuando el formato se modele.

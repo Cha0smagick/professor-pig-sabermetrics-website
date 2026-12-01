@@ -18,6 +18,8 @@ const state = {
   home: null,
   away: null,
   neutral: false,
+  twoLegs: false,
+  fixtureLeague: "en.1",
   odds: { home: null, draw: null, away: null },
   lab: null,
   labCode: null,
@@ -29,7 +31,7 @@ const state = {
   team: null,
   rival: null,
 };
-const DATA = { leagues: [], ratings: null, metrics: null, labIndex: null, hybrid: null, live: null, sources: null };
+const DATA = { leagues: [], ratings: null, metrics: null, labIndex: null, hybrid: null, live: null, sources: null, fixtures: null, colombia: null };
 
 /* ---------- matemática del modelo ---------- */
 const poisson = (k, lam) => Math.exp(-lam + k * Math.log(lam) - LOGFACT[k]);
@@ -358,6 +360,7 @@ function setupLanguage() {
 function setupTabs() {
   const tabs = [
     ["tab-predict", "panel-predict", "#predecir"],
+    ["tab-colombia", "panel-colombia", "#colombia"],
     ["tab-lab", "panel-lab", "#laboratorio"],
     ["tab-data", "panel-data", "#datos"],
     ["tab-model", "panel-model", "#modelo"],
@@ -468,7 +471,8 @@ function renderPrediction() {
   const league = leagueByCode(state.league);
   $("matchTitle").innerHTML = `${crest(state.home)}${esc(state.home)} <span class="muted">vs</span> ${crest(state.away)}${esc(state.away)}`;
   const mode = state.neutral ? "sede neutral · Dixon-Coles" : (target ? "1X2 híbrido 50/50 · forma DC" : "Dixon-Coles");
-  $("leagueTag").textContent = `${meta.country} · ${meta.name} · ${mode}`;
+  const formatSuffix = meta.format === "league+playoffs" ? " · liga + playoff" : " · liga de puntos";
+  $("leagueTag").textContent = `${meta.country} · ${meta.name} · ${mode}${formatSuffix}`;
 
   const probs = stats.probs;
   const read = $("heroRead");
@@ -508,6 +512,7 @@ function renderPrediction() {
 
   renderValue(probs);
   renderContext();
+  renderSeries();
   retranslate();
 }
 
@@ -552,7 +557,7 @@ function renderContext() {
   $("contextTag").textContent = `${lab.totals.matches} partidos · ${lab.teams.length} equipos`;
   const formRow = (team) => `
     <div class="ctx-team">
-      <div><strong>${crest(team.name)}${esc(team.name)}</strong><span class="note">${team.m} PJ · ${team.pts} pts · Elo ${team.elo}</span></div>
+      <div><strong translate="no">${crest(team.name)}${esc(team.name)}</strong><span class="note">${team.m} PJ · ${team.pts} pts · Elo ${team.elo}</span></div>
       <div class="form">${team.form.split("").map((r) => `<i class="${esc(r)}">${esc(formEs(r))}</i>`).join("") || "—"}</div>
       <div class="ctx-metrics">
         <span>Local ${team.home.pts} pts</span>
@@ -708,7 +713,7 @@ function renderLabTeams(lab) {
   $("labTeams").innerHTML = rows.map((team) => `
     <tr>
       <td class="rank">${team.rank}</td>
-      <td><span class="team-name">${crest(team.name)}<button class="link" type="button" data-team="${esc(team.name)}">${esc(team.name)}</button></span></td>
+      <td><span class="team-name" translate="no">${crest(team.name)}<button class="link" type="button" data-team="${esc(team.name)}">${esc(team.name)}</button></span></td>
       <td>${team.m}</td><td>${team.w}</td><td>${team.d}</td><td>${team.l}</td>
       <td>${team.gf}</td><td>${team.ga}</td><td class="${team.gd >= 0 ? "pos" : "neg"}">${signed(team.gd, 0)}</td>
       <td><strong>${team.pts}</strong></td><td>${num(team.ppg, 2)}</td>
@@ -731,7 +736,7 @@ function renderTeamDetail(lab, name) {
   const scopeLabel = inScope && state.labScope === "recent" && lab.recent ? `Temporada ${lab.recent.season}` : "Histórico completo";
   card.hidden = false;
   card.innerHTML = `
-    <div class="card-head"><h2>${crest(team.name)}${esc(team.name)}</h2><span class="tag">${esc(scopeLabel)} · Elo ${team.elo} · ${team.m} PJ</span></div>
+    <div class="card-head"><h2 translate="no">${crest(team.name)}${esc(team.name)}</h2><span class="tag">${esc(scopeLabel)} · Elo ${team.elo} · ${team.m} PJ</span></div>
     <div class="grid four">
       <div class="metric"><span class="k">Puntos</span><strong>${team.pts}</strong><span class="note">${num(team.ppg, 2)} por partido</span></div>
       <div class="metric"><span class="k">Goles</span><strong>${team.gf}–${team.ga}</strong><span class="note">DG ${signed(team.gd, 0)}</span></div>
@@ -1117,6 +1122,195 @@ function renderModel() {
   }).filter(Boolean).join("");
 }
 
+/* ---------- próximas fechas, Colombia y series ---------- */
+function fixtureProbs(code, home, away) {
+  const league = leagueByCode(code);
+  if (!league) return null;
+  if (!league.teams.some((team) => team[0] === home) || !league.teams.some((team) => team[0] === away)) return null;
+  try {
+    const dc = rawMatrix(league, home, away, false);
+    const target = hybridProbs(code, home, away);
+    const matrix = target ? calibrateMatrix(dc, target) : blendMatrix(dc, league);
+    return markets(matrix).probs;
+  } catch (error) {
+    return null;
+  }
+}
+
+function kickoff(row) {
+  if (row.source === "ESPN" && row.time) {
+    const date = new Date(`${row.date}T${row.time}:00Z`);
+    if (!Number.isNaN(date.getTime())) {
+      return new Intl.DateTimeFormat("es-CO", {
+        timeZone: "America/Bogota", weekday: "short", day: "numeric", month: "short",
+        hour: "2-digit", minute: "2-digit",
+      }).format(date);
+    }
+  }
+  return `${row.date}${row.time ? ` · ${row.time} local` : ""}`;
+}
+
+function fixtureRow(code, row) {
+  const probs = row.resolved ? fixtureProbs(code, row.home, row.away) : null;
+  const detail = [row.round, row.venue].filter(Boolean).join(" · ");
+  const teams = `<span class="fx-team" translate="no">${crest(row.home)}${esc(row.home)}</span><span class="fx-vs">vs</span><span class="fx-team" translate="no">${crest(row.away)}${esc(row.away)}</span>`;
+  const values = probs
+    ? `<b class="fx-h" title="Local">${pct(probs.home, 0)}</b><b class="fx-d" title="Empate">${pct(probs.draw, 0)}</b><b class="fx-a" title="Visitante">${pct(probs.away, 0)}</b>`
+    : `<span class="muted">sin historial</span>`;
+  if (!probs) {
+    return `<div class="fixture" title="${esc(detail)}"><span class="fx-date">${esc(kickoff(row))}</span>${teams}<span class="fx-probs">${values}</span></div>`;
+  }
+  return `<button class="fixture" type="button" data-code="${esc(code)}" data-home="${esc(row.home)}" data-away="${esc(row.away)}" title="${esc(detail)}"><span class="fx-date">${esc(kickoff(row))}</span>${teams}<span class="fx-probs">${values}</span></button>`;
+}
+
+function renderFixtureRows(code, rows, container) {
+  if (!rows || !rows.length) {
+    container.innerHTML = `<p class="note">No hay calendario disponible para esta competición en los próximos días.</p>`;
+    return;
+  }
+  container.innerHTML = rows.map((row) => fixtureRow(code, row)).join("");
+}
+
+function renderFixtures() {
+  const data = DATA.fixtures;
+  const tabs = $("fixtureTabs");
+  const list = $("fixtureList");
+  if (!data || !data.leagues) {
+    tabs.innerHTML = "";
+    list.innerHTML = `<p class="note">Calendario no disponible. Se genera en el build diario.</p>`;
+    $("fixtureNote").textContent = "";
+    return;
+  }
+  const order = ["en.1", "co.1", "it.1", "es.1"].filter((code) => data.leagues[code]);
+  if (!order.length) { list.innerHTML = `<p class="note">Sin competiciones con calendario.</p>`; return; }
+  if (!order.includes(state.fixtureLeague)) state.fixtureLeague = order[0];
+  tabs.innerHTML = order.map((code) => {
+    const league = data.leagues[code];
+    const active = code === state.fixtureLeague ? " active" : "";
+    return `<button type="button" class="fx-tab${active}" data-fixture-league="${code}">${esc(league.country)} · ${esc(league.name)}</button>`;
+  }).join("");
+  const league = data.leagues[state.fixtureLeague];
+  renderFixtureRows(state.fixtureLeague, league.fixtures, list);
+  $("fixtureNote").textContent = `Fuente: ${data.source}. Actualizado ${data.generated_at}. Openfootball da hora local del estadio; Colombia va en hora de Bogotá.`;
+}
+
+function openFixture(code, home, away) {
+  document.getElementById("tab-predict").click();
+  setLeague(code, home, away);
+  const target = document.getElementById("predictControls");
+  if (target) target.scrollIntoView({ behavior: "smooth", block: "start" });
+}
+
+function setupFixtures() {
+  const tabs = $("fixtureTabs");
+  const list = $("fixtureList");
+  if (tabs) {
+    tabs.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-fixture-league]");
+      if (!button) return;
+      state.fixtureLeague = button.dataset.fixtureLeague;
+      renderFixtures();
+    });
+  }
+  const handler = (event) => {
+    const button = event.target.closest("button.fixture[data-code]");
+    if (!button) return;
+    openFixture(button.dataset.code, button.dataset.home, button.dataset.away);
+  };
+  if (list) list.addEventListener("click", handler);
+  const col = $("colFixtures");
+  if (col) col.addEventListener("click", handler);
+}
+
+function renderColombia() {
+  const data = DATA.colombia;
+  if (!data) {
+    $("colTitle").textContent = "Colombia · Primera A";
+    $("colSub").textContent = "Snapshot no disponible. Se genera en el build diario.";
+    return;
+  }
+  $("colTitle").textContent = `${data.season} · Primera A`;
+  $("colSub").textContent = `${data.phase || "fase por confirmar"} · ${data.format} · Fuente: ${data.source}${data.generated_at ? ` · ${data.generated_at}` : ""}`;
+  $("colGroups").innerHTML = (data.groups || []).map((group) => `
+    <div class="card">
+      <h2>${esc(group.name)}</h2>
+      <div class="table-scroll"><table class="data"><caption class="sr-only">${esc(group.name)}</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead><tbody>
+        ${group.standings.map((row, index) => `<tr><td class="rank">${index + 1}</td><td><span class="team-name" translate="no">${crest(row.team)}${esc(row.team)}</span></td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.goals_for}</td><td>${row.goals_against}</td><td>${row.goal_diff > 0 ? "+" : ""}${row.goal_diff}</td><td><strong>${row.points}</strong></td></tr>`).join("")}
+      </tbody></table></div>
+    </div>`).join("");
+  renderFixtureRows("co.1", data.fixtures, $("colFixtures"));
+  $("colScorers").innerHTML = (data.top_scorers || []).map((row) => `<li><span>${esc(row.player)}</span><span class="muted">${esc(row.team || "")}</span><strong>${row.goals}</strong></li>`).join("") || `<li class="muted">Sin goleadores en el snapshot.</li>`;
+  loadLab("co.1").then(renderColHistory).catch(() => {
+    $("colHistory").innerHTML = `<p class="note">Histórico no disponible.</p>`;
+  });
+}
+
+function renderColHistory(lab) {
+  const totals = lab.totals || {};
+  $("colHistory").innerHTML = `
+    <div class="metric"><span class="k">Partidos</span><strong>${(totals.matches || 0).toLocaleString("es-ES")}</strong><span class="note">2022-2025</span></div>
+    <div class="metric"><span class="k">Victoria local</span><strong>${pct(totals.home_win || 0)}</strong><span class="note">IC ${fmtPctCI(totals.home_win_ci)}</span></div>
+    <div class="metric"><span class="k">Goles por partido</span><strong>${num(totals.avg_goals, 2)}</strong><span class="note">${num(totals.avg_home, 2)} local · ${num(totals.avg_away, 2)} visita</span></div>
+    <div class="metric"><span class="k">Remontadas</span><strong>${pct(totals.comeback_rate || 0)}</strong><span class="note">tras ir perdiendo al descanso</span></div>
+    <div class="metric"><span class="k">Empate al descanso</span><strong>${pct(totals.ht_draw || 0)}</strong><span class="note">${totals.ht_observed || 0} partidos con HT</span></div>
+    <div class="metric"><span class="k">BTTS</span><strong>${pct(totals.btts || 0)}</strong><span class="note">ambos marcan</span></div>`;
+}
+
+function goalDist(matrix, side) {
+  const dist = new Array(MAXG + 1).fill(0);
+  for (let x = 0; x <= MAXG; x++) {
+    for (let y = 0; y <= MAXG; y++) {
+      dist[side === "home" ? x : y] += matrix[x][y];
+    }
+  }
+  return dist;
+}
+
+function convolve(a, b) {
+  const out = new Array(a.length + b.length - 1).fill(0);
+  for (let i = 0; i < a.length; i++) for (let j = 0; j < b.length; j++) out[i + j] += a[i] * b[j];
+  return out;
+}
+
+function seriesProbs(code, home, away) {
+  const league = leagueByCode(code);
+  if (!league) return null;
+  const first = rawMatrix(league, home, away, state.neutral);
+  const firstTarget = hybridProbs(code, home, away);
+  const leg1 = firstTarget ? calibrateMatrix(first, firstTarget) : blendMatrix(first, league);
+  const second = rawMatrix(league, away, home, state.neutral);
+  const secondTarget = hybridProbs(code, away, home);
+  const leg2 = secondTarget ? calibrateMatrix(second, secondTarget) : blendMatrix(second, league);
+  const homeGoals = convolve(goalDist(leg1, "home"), goalDist(leg2, "away"));
+  const awayGoals = convolve(goalDist(leg1, "away"), goalDist(leg2, "home"));
+  let win = 0, tie = 0;
+  for (let h = 0; h < homeGoals.length; h++) {
+    for (let a = 0; a < awayGoals.length; a++) {
+      const p = homeGoals[h] * awayGoals[a];
+      if (h > a) win += p;
+      else if (h === a) tie += p;
+    }
+  }
+  const advance = win + tie / 2;
+  return { home: advance, away: 1 - advance, tie };
+}
+
+function renderSeries() {
+  const card = $("seriesCard");
+  if (!card) return;
+  if (!state.twoLegs || !state.league || !state.home || !state.away) {
+    card.hidden = true;
+    return;
+  }
+  const probs = seriesProbs(state.league, state.home, state.away);
+  if (!probs) { card.hidden = true; return; }
+  card.hidden = false;
+  $("seriesBody").innerHTML = `
+    <div class="series-team"><span>${crest(state.home)}${esc(state.home)}</span><strong>${pct(probs.home)}</strong></div>
+    <div class="series-team"><span>${crest(state.away)}${esc(state.away)}</span><strong>${pct(probs.away)}</strong></div>
+    <p class="note">Empate global ${pct(probs.tie)}: se decide en penales con 50/50.</p>`;
+}
+
 function renderMarketing() {
   const metrics = DATA.metrics;
   const agg = metrics.aggregate || {};
@@ -1171,6 +1365,7 @@ function setupPredict() {
   $("away").addEventListener("change", () => { state.away = $("away").value; resetOdds(); renderPrediction(); });
   $("swap").addEventListener("click", () => setLeague(state.league, state.away, state.home));
   $("neutral").addEventListener("change", () => { state.neutral = $("neutral").checked; renderPrediction(); });
+  $("twoLegs").addEventListener("change", () => { state.twoLegs = $("twoLegs").checked; renderPrediction(); });
   for (const key of ["home", "draw", "away"]) {
     const input = $("odds" + key[0].toUpperCase() + key.slice(1));
     input.addEventListener("input", () => {
@@ -1196,7 +1391,7 @@ async function boot() {
   document.querySelectorAll("th").forEach((th) => { if (!th.scope) th.scope = "col"; });
   setupTabs();
   try {
-    const [leagues, ratings, metrics, labIndex, hybrid, live, sources] = await Promise.all([
+    const [leagues, ratings, metrics, labIndex, hybrid, live, sources, fixtures, colombia] = await Promise.all([
       fetchJSON("data/leagues.json"),
       fetchJSON("data/ratings.json"),
       fetchJSON("data/metrics.json"),
@@ -1204,6 +1399,8 @@ async function boot() {
       fetchJSON("data/hybrid.json").catch(() => null),
       fetchJSON("data/live.json").catch(() => null),
       fetchJSON("data/sources.json").catch(() => null),
+      fetchJSON("data/fixtures.json").catch(() => null),
+      fetchJSON("data/colombia.json").catch(() => null),
     ]);
     DATA.leagues = leagues;
     DATA.ratings = ratings;
@@ -1212,14 +1409,19 @@ async function boot() {
     DATA.hybrid = hybrid;
     DATA.live = live;
     DATA.sources = sources;
+    DATA.fixtures = fixtures;
+    DATA.colombia = colombia;
     $("dataStamp").textContent = `datos hasta ${ratings.data_through}`;
 
     setupPredict();
     setupLab();
     setupMarketing();
+    setupFixtures();
     renderMarketing();
     renderData();
     renderModel();
+    renderFixtures();
+    renderColombia();
     const saved = readStore("pp_lang");
     if (saved && saved !== "es" && readStore("pp_translate_consent") === "1") {
       pendingLang = saved;

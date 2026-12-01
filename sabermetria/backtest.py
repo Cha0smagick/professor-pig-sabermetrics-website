@@ -7,6 +7,7 @@ Baselines:
 
 from __future__ import annotations
 
+from collections import Counter
 from dataclasses import dataclass, field
 from datetime import date as _date
 
@@ -198,6 +199,15 @@ class LeagueResult:
 
 def evaluate_league(matches: list[dict], tune_first: bool = True) -> LeagueResult:
     seasons = ordered_seasons(matches)
+    counts = Counter(match["s"] for match in matches)
+    # Una temporada recién empezada no es un test justo: se usa para entrenar,
+    # pero no ocupa una plaza de validación hasta que tenga al menos la mitad
+    # de una temporada típica (o 20 partidos en ligas pequeñas).
+    typical = sorted(counts[season] for season in seasons)[len(seasons) // 2] if seasons else 0
+    minimum = max(20, int(0.5 * typical))
+    complete = [season for season in seasons if counts[season] >= minimum]
+    if len(complete) >= 2:
+        seasons = complete
     if len(seasons) >= 8:
         test_count = 5
     elif len(seasons) >= 5:

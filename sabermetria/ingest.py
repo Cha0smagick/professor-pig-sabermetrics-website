@@ -179,7 +179,9 @@ def _valid_date(value: str) -> str | None:
 
 
 def _halftime(score: dict | None) -> list[int] | None:
-    ht = (score or {}).get("ht")
+    if not isinstance(score, dict):
+        return None
+    ht = score.get("ht")
     if isinstance(ht, list) and len(ht) == 2:
         try:
             home, away = int(ht[0]), int(ht[1])
@@ -206,7 +208,13 @@ def _parse(raw: Path, rejected: Counter) -> list[dict]:
             rejected["archivo_ilegible"] += 1
             continue
         for item in payload.get("matches", []):
-            score = (item.get("score") or {}).get("ft")
+            raw_score = item.get("score")
+            if isinstance(raw_score, dict):
+                score = raw_score.get("ft")
+            elif isinstance(raw_score, list):
+                score = raw_score
+            else:
+                score = None
             if not (isinstance(score, list) and len(score) == 2):
                 rejected["sin_marcador"] += 1
                 continue
@@ -223,7 +231,7 @@ def _parse(raw: Path, rejected: Counter) -> list[dict]:
             if not day or not home or not away:
                 rejected["campos_incompletos"] += 1
                 continue
-            ht = _halftime(item.get("score"))
+            ht = _halftime(raw_score)
             imputed = False
             # Un 0-0 final implica 0-0 al descanso: imputarlo evita sesgar
             # los goles por parte hacia arriba (los 0-0 sin ht no son aleatorios).

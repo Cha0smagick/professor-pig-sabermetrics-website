@@ -4,24 +4,27 @@ Motor predictivo y laboratorio estadístico de fútbol. Aprende fuerzas de ataqu
 
 ## Estado actual
 
-- **Datos hasta**: 2026-11-29 (histórico base + actualización diaria).
-- **Cobertura**: 87.239 partidos · 39 competiciones · 1.200 equipos · 19 temporadas. Evaluados walk-forward: 26.574 (33 ligas con n>0).
+- **Datos hasta**: 2026-11-29 (histórico base + actualización automática).
+- **Cobertura**: 88.979 partidos · 39 competiciones · 1.200 equipos · 20 temporadas. Evaluados walk-forward: 27.991 (33 ligas con n>0).
 - **Modelo publicado**: híbrido **50% Dixon-Coles + 50% XGBoost**, con el peso fijado a priori. El 1X2 es la mezcla; marcadores, goles y hándicap conservan la forma de Dixon-Coles.
-- **Walk-forward** (n=26.574, 5 temporadas por liga): Brier **0.6130** frente a 0.6513 del baseline; log-loss 1.0221; acierto 48.5%. IC95% del Brier [0.6054–0.6198] por bootstrap de bloques liga-temporada (107 bloques).
-- **Subconjunto con evidencia** (21 de 23 ligas, FDR 5%): Brier **0.6070**, IC95% [0.5989–0.6146], BSS 6,8%, ECE 0,74%, n=22.540. Está seleccionado por resultado: no debe usarse como estimación insesgada.
-- **Comparación a corte fijo** (n=9.600): DC 0.6154 · XGBoost 0.6102 · híbrido 0.6088 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0067, IC95% [0.0046–0.0091], p=0.001. **Aviso**: DC se ajusta con datos anteriores al corte y XGB usa forma de la jornada anterior; la diferencia incluye esa ventaja de información. Híbrido frente a XGBoost: +0.0013, p=0.101 (empate estadístico).
+- **Walk-forward** (n=27.991): Brier **0.6134** frente a 0.6502 del baseline; log-loss 1.0228; acierto 48.5%. IC95% del Brier [0.6065–0.6202] por bootstrap de bloques liga-temporada (99 bloques).
+- **Subconjunto con evidencia** (23 de 24 ligas, FDR 5%): Brier **0.6101**, IC95% [0.6033–0.6172], BSS 6,1%, ECE 0,67%, n=24.877. Está seleccionado por resultado: no debe usarse como estimación insesgada.
+- **Comparación a corte fijo** (n=10.822): DC 0.6168 · XGBoost 0.6108 · híbrido 0.6095 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0073, IC95% [0.0052–0.0095], p=0.001. **Aviso**: DC se ajusta con datos anteriores al corte y XGB usa forma de la jornada anterior; la diferencia incluye esa ventaja de información. Híbrido frente a XGBoost: +0.0012, p=0.093 (empate estadístico).
 - **Inferencia**: intervalos por bootstrap de bloques liga-temporada, p unilateral, Benjamini-Hochberg, descomposición de Brier (con término `within`) y ECE.
 - **Medio tiempo**: 92% observado; los 0-0 finales se imputan como 0-0 al descanso (cobertura con imputación: 99,7%) (base para tiempos y remontadas).
 - **Extra**: 1.332 partidos de Colombia 2022-2024 desde API-Football (marcador, medio tiempo, árbitro y sede).
 
 Las cifras se regeneran en `site/data/metrics.json` con cada build. No hay números escritos a mano en la web.
 
-## Actualización diaria
+Dossier específico de Colombia: **`FUTBOL_COLOMBIA.md`** (formato, 2026, históricos, finales y límites).
 
-- Workflow `daily.yml`: todos los días a las **11:00 UTC = 06:00 America/Bogota** descarga los resultados del día anterior.
-- Fuentes cableadas: openfootball, OpenLigaDB, TheSportsDB, MLB StatsAPI, NHL API y nflverse.
-- Los partidos de fútbol se guardan en `data/live_matches.jsonl` y entran al modelo en el siguiente build.
-- Los eventos de otros deportes se guardan en `data/live_events.jsonl` y se muestran en la pestaña Datos.
+## Actualización automática
+
+- Workflow `daily.yml`: **06:00 y 18:00 America/Bogota** (11:00 y 23:00 UTC). Clona la última versión de openfootball, descarga resultados, reconstruye el modelo y despliega.
+- Al reconocer una temporada o un resultado nuevo, entra al build sin intervención; los calendarios futuros se regeneran desde openfootball 2026-27.
+- La Primera A colombiana se actualiza con un snapshot de ESPN (fase, grupos, calendario y goleadores), porque openfootball no la cubre.
+- Los partidos de fútbol se guardan en `data/live_matches.jsonl`; los eventos de otros deportes en `data/live_events.jsonl`.
+- Si una fuente falla, el build continúa y deja el artefacto vacío con aviso; no publica datos inventados.
 - El commit diario solo toca esos dos ficheros. `pages.yml` reconstruye y publica la web; si no hay resultados nuevos, no hay commit ni deploy.
 - Manual: `python -m sabermetria update --days 2`.
 
@@ -85,8 +88,8 @@ Abre `http://localhost:8000`. No abras `index.html` con `file://`: el navegador 
 
 El repositorio incluye dos workflows:
 
-- `daily.yml`: a las 06:00 de Bogotá descarga resultados, commitea solo `data/live_matches.jsonl` y `data/live_events.jsonl`, reconstruye el modelo y despliega en Pages.
-- `pages.yml`: en cada push publica el snapshot versionado de `site/` (sin rebuild pesado).
+- `daily.yml`: a las 06:00 y 18:00 de Bogotá clona openfootball, descarga resultados, reconstruye el modelo, versiona `site/data` y despliega en Pages.
+- `pages.yml`: en cada push a `site/**` publica el snapshot versionado (sin rebuild pesado).
 
 ```powershell
 git add .
@@ -123,6 +126,7 @@ sabermetria/            motor Python puro
   inference.py          bootstrap de bloques, Brier decomposition, FDR, Wilson
   benchmark.py          XGBoost, comparación de modelos y matriz híbrida
   live.py               actualización diaria multi-fuente
+  fixtures.py           calendario futuro y snapshot de Colombia (openfootball/ESPN)
   sources.py            catálogo de fuentes gratuitas
   stats.py              laboratorio: ligas, equipos, tiempos, árbitros
   export.py             artefactos JSON

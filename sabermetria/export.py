@@ -7,7 +7,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import backtest, benchmark, ingest, live as live_module, ratings, sources, stats
-from .leagues import LEAGUES, SPORTS
+from .leagues import DEFAULT_FORMAT, FORMATS, LEAGUES, SPORTS
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DIR = ROOT / "site" / "data"
@@ -83,6 +83,8 @@ def build(
                 "last": info["last"],
                 "coverage": _round(result.coverage),
                 "validated": bool(league_metrics.get("validated")),
+                "format": FORMATS.get(code, DEFAULT_FORMAT)[0],
+                "format_note": FORMATS.get(code, DEFAULT_FORMAT)[1],
                 "tuning": {"half_life": model.half_life, "l2": model.l2, "alpha": model.extra.get("alpha", 0.0)},
             }
         )
@@ -232,6 +234,16 @@ def build(
         path = out_dir / filename
         path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"  escrito {out_dir.name}/{filename} ({path.stat().st_size / 1024:.0f} KB)", flush=True)
+
+    try:
+        from . import fixtures as fixtures_module
+
+        fixtures_module.build_artifacts(
+            out_dir, {code: sorted(result.model.teams) for code, result in results.items()}, raw_root=raw
+        )
+        print(f"  escrito {out_dir.name}/fixtures.json", flush=True)
+    except Exception as error:  # la web no debe caer porque falle un calendario
+        print(f"  aviso: calendario no disponible ({error})", flush=True)
 
     return {
         "leagues": len(leagues_json),
