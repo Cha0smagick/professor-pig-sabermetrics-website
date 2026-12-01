@@ -564,3 +564,37 @@ button.fixture:hover { border-color: var(--line-strong); background: var(--panel
   .fx-team { white-space: normal; }
   .fx-probs { justify-content: flex-start; }
 }
+
+/* ---------- sabermetria ---------- */
+.sab-hero { background: radial-gradient(120% 140% at 100% 0%, #2a2338, var(--panel) 60%); border-color: #45395a; }
+.sab-hero h2 { font-family: var(--display); font-size: clamp(1.6rem, 3vw, 2.3rem); }
+.sab-select { width: auto; min-width: 190px; }
+.sab-filters { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.elo-cell { display: inline-flex; align-items: center; gap: 6px; justify-content: flex-end; }
+.elo-bar { display: inline-block; width: 46px; height: 5px; border-radius: 99px; background: #1a2431; overflow: hidden; }
+.elo-bar i { display: block; height: 100%; background: var(--primary); border-radius: 99px; }
+.luck { font-family: var(--mono); font-weight: 600; }
+.pos-chip { display: inline-flex; align-items: center; justify-content: center; min-width: 30px; padding: 3px 6px; border-radius: 5px; font: 700 10px/1 var(--mono); }
+.pos-gk { background: color-mix(in srgb, var(--primary) 18%, transparent); color: var(--primary); }
+.pos-df { background: color-mix(in srgb, var(--green) 16%, transparent); color: var(--green); }
+.pos-mf { background: color-mix(in srgb, var(--amber) 16%, transparent); color: var(--amber); }
+.pos-fw { background: color-mix(in srgb, var(--away) 16%, transparent); color: var(--away); }
+.legend-card { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); }
+.legend-card strong { color: var(--text); }
+.legend-card .sw { width: 10px; height: 10px; border-radius: 3px; display: inline-block; margin-right: 4px; }
+.legend-card .sw.pos { background: var(--green); }
+.legend-card .sw.neg { background: var(--red); }
+.legend-card .sw.gk { background: var(--primary); }
+.legend-card .sw.df { background: var(--green); }
+.legend-card .sw.mf { background: var(--amber); }
+.legend-card .sw.fw { background: var(--away); }
+
+/* ajustes de lectura */
+.col-hero { background: radial-gradient(120% 140% at 0% 0%, #1b3a56, var(--panel) 60%); border-color: #2b4a68; }
+.sab-hero { background: radial-gradient(120% 140% at 100% 0%, #1b3a56, var(--panel) 60%); border-color: #2b4a68; }
+.group-table { font-size: 13px; }
+.group-table th, .group-table td { padding: 7px 8px; }
+.group-table td:nth-child(2) { white-space: nowrap; }
+#sabTeamsTable, #sabStyleTable, #sabPlayersTable { font-size: 12.5px; }
+#sabTeamsTable th, #sabTeamsTable td, #sabStyleTable th, #sabStyleTable td, #sabPlayersTable th, #sabPlayersTable td { padding: 7px 6px; }
+#sabTeamsBody .form, #labTeams .form { white-space: nowrap; }

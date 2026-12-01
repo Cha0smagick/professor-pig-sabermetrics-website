@@ -33,8 +33,9 @@ def build(
     aliases: Path | None = None,
     extra: Path | None = ingest.DEFAULT_EXTRA,
     live: Path | None = ingest.DEFAULT_LIVE,
+    wiki: Path | None = None,
 ) -> dict:
-    matches, rejected = ingest.ingest(raw, cache, aliases or ingest.DEFAULT_ALIASES, extra, live)
+    matches, rejected = ingest.ingest(raw, cache, aliases or ingest.DEFAULT_ALIASES, extra, live, wiki)
     if not matches:
         raise RuntimeError("No hay partidos normalizados: revisa la fuente de datos")
 
@@ -244,6 +245,14 @@ def build(
         print(f"  escrito {out_dir.name}/fixtures.json", flush=True)
     except Exception as error:  # la web no debe caer porque falle un calendario
         print(f"  aviso: calendario no disponible ({error})", flush=True)
+
+    try:
+        from . import colombia as colombia_module
+
+        colombia_module.build_history(out_dir)
+        print(f"  escrito {out_dir.name}/colombia_history.json", flush=True)
+    except Exception as error:
+        print(f"  aviso: historia de Colombia no disponible ({error})", flush=True)
 
     return {
         "leagues": len(leagues_json),

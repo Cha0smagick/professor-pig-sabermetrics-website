@@ -1,0 +1,2699 @@
+{
+ "source": "Wikipedia (CC BY-SA), plantillas 2026",
+ "teams": {
+  "Águilas Doradas": [
+   {
+    "name": "Jorge Soto",
+    "position": "GK",
+    "age": 33
+   },
+   {
+    "name": "Héctor Arango",
+    "position": "GK",
+    "age": 24
+   },
+   {
+    "name": "Juan Hurtado",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "John García",
+    "position": "DF",
+    "age": 37
+   },
+   {
+    "name": "Jhon Ontaneda",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Andrés Mosquera Guardia",
+    "position": "DF",
+    "age": 36
+   },
+   {
+    "name": "Jhon Meléndez",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Alberto Higgins",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Dylan Lozano",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Sebastián Rodríguez",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Nicolás Lara",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Javier Mena",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Luis Vasquez",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Iván Rojas",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Andrés Ricaurte",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Junior Noguera",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Ángel Cortés",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Fabián Charales",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Matías Ramírez",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Frank Lozano",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Juan Esteban Ávalo",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Juan Camilo Roa",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Carlos Londoño",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Eduar Arízalas",
+    "position": "FW",
+    "age": 25
+   },
+   {
+    "name": "Antony Vásquez",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Tomás Blandón",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Andrés Carreño",
+    "position": "FW",
+    "age": 23
+   },
+   {
+    "name": "Ricardo Márquez",
+    "position": "FW",
+    "age": 29
+   }
+  ],
+  "Alianza Valledupar": [
+   {
+    "name": "Johan Wallens",
+    "position": "GK",
+    "age": 34
+   },
+   {
+    "name": "Juan Chaverra",
+    "position": "GK",
+    "age": 33
+   },
+   {
+    "name": "Antonio Simancas",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Eduar Esteban",
+    "position": "GK",
+    "age": 26
+   },
+   {
+    "name": "Kevin Moreno",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Kevin Aponzá",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Pedro Franco",
+    "position": "DF",
+    "age": 35
+   },
+   {
+    "name": "Yilson Rosales",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Jesús Figueroa",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Israel Alba",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Eduard Banguero",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Jhildrey Lasso",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Juan Viveros",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Ever Meza",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Jair Castillo",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Déinner Quiñones",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Sergio Aponzá",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Charly Villegas",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Carlos Esparragoza",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Fabian Cantillo",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Josy Pérez",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Yeiner Londoño",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Wiston Fernández",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Leyner Palacios",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Jesús Muñoz",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Cristian Vergara",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Felipe Pardo",
+    "position": "FW",
+    "age": 36
+   },
+   {
+    "name": "Francesco Fiorelli",
+    "position": "FW",
+    "age": 21
+   },
+   {
+    "name": "Jeison Osorio",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Jhon Valoyes",
+    "position": "FW",
+    "age": 17
+   },
+   {
+    "name": "Misael Martínez",
+    "position": "FW",
+    "age": 28
+   },
+   {
+    "name": "Sebastián Ramírez",
+    "position": "FW",
+    "age": 21
+   }
+  ],
+  "América de Cali": [
+   {
+    "name": "Jean Fernandes",
+    "position": "GK",
+    "age": 31
+   },
+   {
+    "name": "Juan Pablo Montoya",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Alexis Sinisterra",
+    "position": "GK",
+    "age": 21
+   },
+   {
+    "name": "Marlon Torres",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Dany Rosero",
+    "position": "DF",
+    "age": 33
+   },
+   {
+    "name": "Mateo Castillo",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Marcos Mina",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Brayan Correa",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Nicolás Hernández",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Cristian Tovar",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Yhorman Hurtado",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Ómar Bertel",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Brayan Córdoba",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Josen Escobar",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "José Cavadía",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Jhon Murillo",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Yeison Guzmán",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Rafael Carrascal",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Jan Lucumí",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Yani Quintero",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Juan Aponzá",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Camilo Amú",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Edson Tortolero",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Daniel Valencia",
+    "position": "FW",
+    "age": 30
+   },
+   {
+    "name": "Adrián Ramos",
+    "position": "FW",
+    "age": 40
+   },
+   {
+    "name": "Tomás Ángel",
+    "position": "FW",
+    "age": 23
+   },
+   {
+    "name": "Luis Quiñones",
+    "position": "FW",
+    "age": 35
+   },
+   {
+    "name": "Jhon Tilman Palacios",
+    "position": "FW",
+    "age": 21
+   }
+  ],
+  "Atlético Bucaramanga": [
+   {
+    "name": "Diego Novoa",
+    "position": "GK",
+    "age": 37
+   },
+   {
+    "name": "Luis Mateus",
+    "position": "GK",
+    "age": 20
+   },
+   {
+    "name": "Cristopher Fiermarin",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Martín Rea",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Jose Garcia",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Adrian Murillo",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Nilson Castrillón",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Freddy Hinestroza",
+    "position": "DF",
+    "age": 36
+   },
+   {
+    "name": "Emmanuel Largacha",
+    "position": "DF",
+    "age": 18
+   },
+   {
+    "name": "Aldair Gutiérrez",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Carlos Romaña",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Jose Ortiz",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Fabián Sambueza",
+    "position": "MF",
+    "age": 38
+   },
+   {
+    "name": "Aldair Zárate",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Félix Charrupí",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Fabry Castro",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Leonardo Flores",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Santiago Velasquez",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Víctor Cantillo",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Nilzo Ramírez",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Kevin Londoño",
+    "position": "FW",
+    "age": 33
+   },
+   {
+    "name": "Brandon Caicedo",
+    "position": "FW",
+    "age": 25
+   },
+   {
+    "name": "Jhon Fredy Salazar",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Keysson Quinto",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Juan Camilo Mosquera",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Emerson Batalla",
+    "position": "FW",
+    "age": 25
+   },
+   {
+    "name": "Luciano Pons",
+    "position": "FW",
+    "age": 36
+   },
+   {
+    "name": "Omar Albornoz",
+    "position": "FW",
+    "age": 31
+   }
+  ],
+  "Atlético Nacional": [
+   {
+    "name": "Luis Marquinez",
+    "position": "GK",
+    "age": 23
+   },
+   {
+    "name": "Franco Armani",
+    "position": "GK",
+    "age": 40
+   },
+   {
+    "name": "Edimer Zea",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Néider Parra",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "César Haydar",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Andrés Felipe Román",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Andrés Reyes",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "William Tesillo",
+    "position": "DF",
+    "age": 36
+   },
+   {
+    "name": "Milton Casco",
+    "position": "DF",
+    "age": 38
+   },
+   {
+    "name": "Yeicar Perlaza",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Samuel Velásquez",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Mateus Uribe",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Edwin Cardona",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Felipe Marín",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Juan Rengifo",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Jorman Campuzano",
+    "position": "MF",
+    "age": 30
+   },
+   {
+    "name": "Elías Cabrera",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "James Rodríguez",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Elkin Rivero",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Xavy Rios",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Matías Lozano",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Luis Landázuri",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Juan Zapata",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Marlos Moreno",
+    "position": "FW",
+    "age": 30
+   },
+   {
+    "name": "Alfredo Morelos",
+    "position": "FW",
+    "age": 30
+   },
+   {
+    "name": "Nico Rodríguez",
+    "position": "FW",
+    "age": 22
+   },
+   {
+    "name": "Cristian Arango",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Juan Rosa",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Andrés Sarmiento",
+    "position": "FW",
+    "age": 28
+   },
+   {
+    "name": "Kevin Parra",
+    "position": "FW",
+    "age": 23
+   },
+   {
+    "name": "Ian Poveda",
+    "position": "FW",
+    "age": 26
+   }
+  ],
+  "Boyacá Chicó": [
+   {
+    "name": "David Agudelo",
+    "position": "GK",
+    "age": 29
+   },
+   {
+    "name": "Branndon Zapata",
+    "position": "GK",
+    "age": null
+   },
+   {
+    "name": "David Quintero",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Rogerio Caicedo",
+    "position": "GK",
+    "age": 32
+   },
+   {
+    "name": "Daniel Polanco",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Jefferson Mena",
+    "position": "DF",
+    "age": 37
+   },
+   {
+    "name": "Jhonier Alomía",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Yaliston Martínez",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Cristian Blanco",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Sander Navarro",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Cristian Mosquera",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Juan Palma",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Jesús Campo",
+    "position": "DF",
+    "age": 18
+   },
+   {
+    "name": "Arlen Banguero",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Camilo Quiceno",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Juan Díaz",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Sebastián Salazar",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Yesus Cabrera",
+    "position": "MF",
+    "age": 36
+   },
+   {
+    "name": "Delio Ramírez",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Santiago Mera",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Estiven Sarria",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Junior Palacios",
+    "position": "MF",
+    "age": 30
+   },
+   {
+    "name": "Sebastián Viveros",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Juan Peñaloza",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Andrés Aedo",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Jhon Romaña",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Felipe Cifuentes",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Isaac Camargo",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Óscar Caicedo",
+    "position": "FW",
+    "age": 20
+   },
+   {
+    "name": "Julián Castillo",
+    "position": "FW",
+    "age": 20
+   },
+   {
+    "name": "Jacobo Pimentel",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Alejandro Maya",
+    "position": "FW",
+    "age": 23
+   }
+  ],
+  "Cúcuta Deportivo": [
+   {
+    "name": "Juan David Ramirez",
+    "position": "GK",
+    "age": 29
+   },
+   {
+    "name": "Federico Abadía",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Diego Muñoz Martínez",
+    "position": "GK",
+    "age": 18
+   },
+   {
+    "name": "Hernán Lopes",
+    "position": "DF",
+    "age": 35
+   },
+   {
+    "name": "Diego Calcaterra",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Jhon Alexander Quiñones",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Kevin Tamayo",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Leison Ochoa",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Joao Abonía",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Mauricio Duarte",
+    "position": "DF",
+    "age": 34
+   },
+   {
+    "name": "Brayan Montaño",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Víctor Mejía",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Jader Manyoma",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Diego Ceballos",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Léider Berdugo",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Santiago Vásquez",
+    "position": "MF",
+    "age": 16
+   },
+   {
+    "name": "Kevin Londoño",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Dayan Pérez",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Marlon Carabali",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Samir Mayo",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Lucas Ríos",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Sebastián Támara",
+    "position": "MF",
+    "age": 30
+   },
+   {
+    "name": "Carlos Rentería",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Jaime Peralta",
+    "position": "FW",
+    "age": 21
+   },
+   {
+    "name": "Gustavo Torres",
+    "position": "FW",
+    "age": 30
+   },
+   {
+    "name": "Breyner Rodríguez",
+    "position": "FW",
+    "age": 20
+   },
+   {
+    "name": "Jesús Díaz",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Jonathan Agudelo",
+    "position": "FW",
+    "age": 33
+   },
+   {
+    "name": "Hassler Beltrán",
+    "position": "FW",
+    "age": 20
+   }
+  ],
+  "Deportes Tolima": [
+   {
+    "name": "Neto Volpi",
+    "position": "GK",
+    "age": 34
+   },
+   {
+    "name": "Gali José Balanta",
+    "position": "GK",
+    "age": 24
+   },
+   {
+    "name": "Miguel Ortega",
+    "position": "GK",
+    "age": 31
+   },
+   {
+    "name": "Anderson Angulo",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Jan Carlos Angulo",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Daniel Pedrozo",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Juan José Mera",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Cristian Arrieta",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Junior Hernández",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Shean Paul Barbosa",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Jherson Mosquera",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Yordan Osorio",
+    "position": "DF",
+    "age": 32
+   },
+   {
+    "name": "Cristian Trujillo",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Luis Sánchez",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Homer Martínez",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Víctor Manuel Reyes",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Santiago Joven",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Neifer Sánchez",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Sebastián Guzmán",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Bryan Rovira",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Jorge Hurtado",
+    "position": "FW",
+    "age": 23
+   },
+   {
+    "name": "Ever Valencia",
+    "position": "FW",
+    "age": 29
+   },
+   {
+    "name": "Luis Sandoval",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Jáder Valencia",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Sergio Aguayo",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Kelvin Flórez",
+    "position": "FW",
+    "age": 22
+   },
+   {
+    "name": "Adrián Parra",
+    "position": "FW",
+    "age": 29
+   },
+   {
+    "name": "Edwar López",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Yoimar Moreno",
+    "position": "FW",
+    "age": 19
+   }
+  ],
+  "Deportivo Cali": [
+   {
+    "name": "Pedro Gallese",
+    "position": "GK",
+    "age": 36
+   },
+   {
+    "name": "José Moya",
+    "position": "DF",
+    "age": 34
+   },
+   {
+    "name": "Fernando Álvarez",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Gustavo Cuéllar",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Daniel Giraldo",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Juan Ignacio Dinenno",
+    "position": "FW",
+    "age": 32
+   },
+   {
+    "name": "Emanuel Reynoso",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "José Caldera",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Ronaldo Pájaro",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Alexis Manyoma",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Leyser Chaverra",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Keimer Sandoval",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Avilés Hurtado",
+    "position": "FW",
+    "age": 39
+   },
+   {
+    "name": "Johan Martínez",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Eduard Bello",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Nicolás Benedetti",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Steven Rodríguez",
+    "position": "FW",
+    "age": 28
+   },
+   {
+    "name": "Kalazán Suárez",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Juan José Tello",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Fabián Viáfara",
+    "position": "DF",
+    "age": 34
+   },
+   {
+    "name": "Edwin Velasco",
+    "position": "DF",
+    "age": 35
+   },
+   {
+    "name": "Kevin Suarez",
+    "position": "FW",
+    "age": 18
+   },
+   {
+    "name": "Joan Gomez",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Santiago Mondragón",
+    "position": "GK",
+    "age": 18
+   },
+   {
+    "name": "Juan Gómez Miranda",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Santiago Vallecilla",
+    "position": "DF",
+    "age": 17
+   },
+   {
+    "name": "Miguel Correa",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Alejandro Rodríguez",
+    "position": "GK",
+    "age": 25
+   },
+   {
+    "name": "Ronaldo Riascos",
+    "position": "FW",
+    "age": 18
+   },
+   {
+    "name": "Mateo Benitez",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Luigi Ortiz",
+    "position": "GK",
+    "age": 17
+   },
+   {
+    "name": "Santiago Martinez",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Matias Botero",
+    "position": "DF",
+    "age": 18
+   },
+   {
+    "name": "Carlos Bacca",
+    "position": "FW",
+    "age": 40
+   },
+   {
+    "name": "Santiago Colonia",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Alejandro Rojo",
+    "position": "GK",
+    "age": 20
+   }
+  ],
+  "Deportivo Pasto": [
+   {
+    "name": "Ederson Cabezas",
+    "position": "GK",
+    "age": 26
+   },
+   {
+    "name": "Luis Marquinez",
+    "position": "GK",
+    "age": 18
+   },
+   {
+    "name": "Heiler Moreno",
+    "position": "DF",
+    "age": 18
+   },
+   {
+    "name": "Hervin Goyes",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Frank Martínez",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Ramiro Morales",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Jonathan Perlaza",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Patrick Preciado",
+    "position": "FW",
+    "age": 21
+   },
+   {
+    "name": "Luther Rueda",
+    "position": "FW",
+    "age": 20
+   }
+  ],
+  "Deportivo Pereira": [
+   {
+    "name": "Jorge Martínez",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Juan Betancourth",
+    "position": "GK",
+    "age": 22
+   },
+   {
+    "name": "Yimmy Gómez",
+    "position": "GK",
+    "age": 27
+   },
+   {
+    "name": "Sebastián Urrea",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Julián Bazán",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Danilo Ortiz",
+    "position": "DF",
+    "age": 34
+   },
+   {
+    "name": "Santiago Aguilar",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Eber Moreno",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Richard Renteria",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Jordy Monroy",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Walmer Pacheco",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Fabio Delgado",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Tobías Bovone",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Nicolás Rengifo",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Jorge Bermúdez",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Felipe Mosquera",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Sebastián Acosta",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Jhon Largacha",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Ederson Moreno",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Miguel Aguirre",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Yúber Quiñones",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Anderson Plata",
+    "position": "FW",
+    "age": 36
+   },
+   {
+    "name": "Marco Pérez",
+    "position": "FW",
+    "age": 36
+   },
+   {
+    "name": "Luis Palacios",
+    "position": "FW",
+    "age": 22
+   },
+   {
+    "name": "Manuel Díaz",
+    "position": "FW",
+    "age": null
+   },
+   {
+    "name": "Andrés Calderón",
+    "position": "FW",
+    "age": 18
+   }
+  ],
+  "Fortaleza": [
+   {
+    "name": "Williams Barlasina",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Michael Barragán",
+    "position": "GK",
+    "age": 22
+   },
+   {
+    "name": "Cristian Santander",
+    "position": "GK",
+    "age": 23
+   },
+   {
+    "name": "Andrés Copete",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "David Ramírez",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Santiago Cabezas",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Yesid Díaz",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Santiago Cuero",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Joan Cajares",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Harold Balanta",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Juan Castillo",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Jonathan Marulanda",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Sebastián Navarro",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Jhon Velásquez",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Andy Batioja",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Leonardo Pico",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Kevin Balanta",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Jerónimo Barrera",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Richardson Rivas",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Santiago Vivas",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Jhon Solís",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Jerónimo Velásquez",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Mariano Vázquez",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Ítalo Montaño",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Sebastián Herrera",
+    "position": "FW",
+    "age": 32
+   },
+   {
+    "name": "Franco Pulicastro",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Jhonier Blanco",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Jhoiner Salas",
+    "position": "FW",
+    "age": 23
+   },
+   {
+    "name": "Teun Wilke",
+    "position": "FW",
+    "age": 24
+   }
+  ],
+  "Independiente Medellín": [
+   {
+    "name": "Salvador Ichazo",
+    "position": "GK",
+    "age": 34
+   },
+   {
+    "name": "Simón Romero",
+    "position": "GK",
+    "age": 20
+   },
+   {
+    "name": "Eder Chaux",
+    "position": "GK",
+    "age": 34
+   },
+   {
+    "name": "Kevin Mantilla",
+    "position": "DF",
+    "age": 23
+   },
+   {
+    "name": "Joaquín Varela",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Jhan Mena",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Frank Fabra",
+    "position": "DF",
+    "age": 35
+   },
+   {
+    "name": "Alfonso Simarra",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Esneyder Mena",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Hayen Palacios",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Luis Escorcia",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Didier Moreno",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Léider Berrío",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Juan Fernando Quintero",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Daniel Cataño",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Baldomero Perlaza",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Luis Maturana",
+    "position": "MF",
+    "age": 17
+   },
+   {
+    "name": "Halam Loboa",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Gerónimo Mancilla",
+    "position": "MF",
+    "age": 17
+   },
+   {
+    "name": "Agustín Martegani",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Diego Moreno",
+    "position": "MF",
+    "age": 30
+   },
+   {
+    "name": "Keiner Klinger",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Juan José Córdoba",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Jeison Medina",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Yony González",
+    "position": "FW",
+    "age": 32
+   },
+   {
+    "name": "Jackson Martínez",
+    "position": "FW",
+    "age": 40
+   },
+   {
+    "name": "John Montaño",
+    "position": "FW",
+    "age": 20
+   },
+   {
+    "name": "Andrés Dávila",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Carlos Lucumí",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Enzo Larrosa",
+    "position": "FW",
+    "age": 25
+   }
+  ],
+  "Internacional de Bogotá": [],
+  "Jaguares": [
+   {
+    "name": "Franklin Mosquera",
+    "position": "GK",
+    "age": 27
+   },
+   {
+    "name": "Jonathan Lovera",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Nicolás Giraldo",
+    "position": "DF",
+    "age": 33
+   },
+   {
+    "name": "Juan Arcila",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Yan Mosquera",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Royscer Colpa",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Johan Hinestroza",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Jader Maza",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Esteban Beltrán",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Rafael Bustamante",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Johar Mejía",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Andrés Rentería",
+    "position": "FW",
+    "age": 33
+   },
+   {
+    "name": "Darwin López",
+    "position": "FW",
+    "age": 34
+   },
+   {
+    "name": "Santiago Cubides",
+    "position": "FW",
+    "age": 26
+   }
+  ],
+  "Junior": [
+   {
+    "name": "Mauro Silveira",
+    "position": "GK",
+    "age": 26
+   },
+   {
+    "name": "Jaime Acosta",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Danny Castro SUB-20",
+    "position": "GK",
+    "age": 20
+   },
+   {
+    "name": "Edwin Herrera",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Daniel Rivera",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Carlos Pérez SUB-20",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Pablo Ortiz",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Jean Pestaña",
+    "position": "FW",
+    "age": 29
+   },
+   {
+    "name": "Yeison Suárez",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Daniel Socarrás SUB-20",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Jermein Peña",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Dilan Villarreal SUB-20",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Juan David Ríos",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Kevin Pérez",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Jannenson Sarmiento",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Jesús Rivas",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Guillermo Celis",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Andrés Shmalbach SUB-20",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Fabián Ángel",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Guillermo Paiva",
+    "position": "FW",
+    "age": 29
+   },
+   {
+    "name": "Luis Muriel",
+    "position": "FW",
+    "age": 35
+   },
+   {
+    "name": "José Munive SUB-20",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Joel Canchimbo",
+    "position": "FW",
+    "age": 21
+   },
+   {
+    "name": "Déiber Caicedo",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Cristian Barrios",
+    "position": "FW",
+    "age": 28
+   },
+   {
+    "name": "Bryan Castrillón",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Sebastián Araújo",
+    "position": "GK",
+    "age": 29
+   }
+  ],
+  "Llaneros": [
+   {
+    "name": "Juan Loaiza",
+    "position": "GK",
+    "age": 24
+   },
+   {
+    "name": "Roameth Romaña",
+    "position": "GK",
+    "age": 29
+   },
+   {
+    "name": "Victor Vidal",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Juan Pertuz",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Jhojan Escobar",
+    "position": "DF",
+    "age": 26
+   },
+   {
+    "name": "Francisco Meza",
+    "position": "DF",
+    "age": 35
+   },
+   {
+    "name": "Emilio Pardo",
+    "position": "DF",
+    "age": null
+   },
+   {
+    "name": "Daniel Quiñones",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Geovan Montes",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Eyder Restrepo",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Marlon Ricardo Sierra",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Juan José Ramírez",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Néider Ospina",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Juan Castilla",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Daniel Mantilla",
+    "position": "MF",
+    "age": 29
+   },
+   {
+    "name": "Julián Beltrán",
+    "position": "MF",
+    "age": null
+   },
+   {
+    "name": "Frank Castañeda",
+    "position": "MF",
+    "age": 32
+   },
+   {
+    "name": "Kelvin Osorio",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Joel Contreras",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Duvan Mosquera",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Duban Ayala",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Bryan Urueña",
+    "position": "MF",
+    "age": 34
+   },
+   {
+    "name": "Luis Miranda",
+    "position": "FW",
+    "age": 29
+   },
+   {
+    "name": "Yorleys Mena",
+    "position": "FW",
+    "age": 35
+   },
+   {
+    "name": "Kevin Rincón",
+    "position": "FW",
+    "age": 20
+   }
+  ],
+  "Millonarios": [
+   {
+    "name": "Javier Burrai",
+    "position": "GK",
+    "age": 36
+   },
+   {
+    "name": "James Aguirre",
+    "position": "GK",
+    "age": 34
+   },
+   {
+    "name": "Carlos Sarabia",
+    "position": "DF",
+    "age": 21
+   },
+   {
+    "name": "Samuel Martín",
+    "position": "DF",
+    "age": 20
+   },
+   {
+    "name": "Stiven Barreiro 6.º",
+    "position": "DF",
+    "age": 32
+   },
+   {
+    "name": "Sergio Mosquera",
+    "position": "DF",
+    "age": 32
+   },
+   {
+    "name": "Jorge Arias 4.º",
+    "position": "DF",
+    "age": 34
+   },
+   {
+    "name": "Danovis Banguero",
+    "position": "DF",
+    "age": 37
+   },
+   {
+    "name": "Sebastián Valencia",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Andrés Llinás 3.º",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Álex Moreno",
+    "position": "DF",
+    "age": 24
+   },
+   {
+    "name": "Jhomier Guerrero",
+    "position": "DF",
+    "age": 25
+   },
+   {
+    "name": "Darwin Cortés",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Juan Guillermo Cuadrado",
+    "position": "MF",
+    "age": 38
+   },
+   {
+    "name": "Daniel Ruiz",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "David Mackalister Silva 2.º",
+    "position": "MF",
+    "age": 39
+   },
+   {
+    "name": "Rodrigo Ureña",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Mateo García",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Darwin Quintero",
+    "position": "MF",
+    "age": 39
+   },
+   {
+    "name": "Stiven Vega 7.º",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Sebastián del Castillo",
+    "position": "MF",
+    "age": 21
+   },
+   {
+    "name": "Leonai Souza",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Juan Carlos Pereira",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Andrey Estupiñán",
+    "position": "FW",
+    "age": 32
+   },
+   {
+    "name": "Francisco Chaverra",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Leonardo Castro 5.º",
+    "position": "FW",
+    "age": 34
+   },
+   {
+    "name": "Julián Angulo",
+    "position": "FW",
+    "age": 24
+   },
+   {
+    "name": "Rodrigo Contreras",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Sebastián Mosquera",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Santiago Giordana",
+    "position": "FW",
+    "age": 31
+   },
+   {
+    "name": "Jhostin Díaz",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Iván Diaz",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Criss Angel Macías",
+    "position": "DF",
+    "age": 18
+   },
+   {
+    "name": "Cristian Uparela",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Romario Espín",
+    "position": "MF",
+    "age": 18
+   },
+   {
+    "name": "Yeiner Romero",
+    "position": "FW",
+    "age": 18
+   }
+  ],
+  "Once Caldas": [
+   {
+    "name": "Juan Gallego",
+    "position": "GK",
+    "age": 22
+   },
+   {
+    "name": "Joan Parra",
+    "position": "GK",
+    "age": 26
+   },
+   {
+    "name": "Jesús Camargo",
+    "position": "GK",
+    "age": 28
+   },
+   {
+    "name": "Jorge Cardona",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Andrés Correa",
+    "position": "DF",
+    "age": 32
+   },
+   {
+    "name": "Efraín Navarro",
+    "position": "DF",
+    "age": 27
+   },
+   {
+    "name": "Juan Felipe Castaño",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Jáider Riquett",
+    "position": "DF",
+    "age": 36
+   },
+   {
+    "name": "Juan David Cuesta",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Daniel Londoño",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Juan Patiño",
+    "position": "DF",
+    "age": 28
+   },
+   {
+    "name": "Hian Rincon",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Daniel Marmolejo",
+    "position": "DF",
+    "age": 22
+   },
+   {
+    "name": "Juan Pablo Nieto",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Michael Barrios",
+    "position": "MF",
+    "age": 35
+   },
+   {
+    "name": "Jaime Alvarado",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Tomás García",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Andrés Roa",
+    "position": "MF",
+    "age": 33
+   },
+   {
+    "name": "Andrés Colorado",
+    "position": "MF",
+    "age": 28
+   },
+   {
+    "name": "Kevin Villada",
+    "position": "MF",
+    "age": 19
+   },
+   {
+    "name": "Mateo Zuleta",
+    "position": "MF",
+    "age": 24
+   },
+   {
+    "name": "Rafael Acuña",
+    "position": "MF",
+    "age": 20
+   },
+   {
+    "name": "Jáder Quiñones",
+    "position": "MF",
+    "age": 25
+   },
+   {
+    "name": "Pipe Gómez",
+    "position": "FW",
+    "age": 27
+   },
+   {
+    "name": "Jefry Zapata",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Dayro Moreno",
+    "position": "FW",
+    "age": 41
+   },
+   {
+    "name": "Helieyker Guzmán",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Edwin Torres",
+    "position": "FW",
+    "age": 29
+   }
+  ],
+  "Santa Fe": [
+   {
+    "name": "Andrés Mosquera",
+    "position": "GK",
+    "age": 35
+   },
+   {
+    "name": "Weimar Asprilla",
+    "position": "GK",
+    "age": 27
+   },
+   {
+    "name": "Emiliano Contreras",
+    "position": "GK",
+    "age": 19
+   },
+   {
+    "name": "Juan Espitia",
+    "position": "GK",
+    "age": 26
+   },
+   {
+    "name": "Carlos Nemocón",
+    "position": "GK",
+    "age": 18
+   },
+   {
+    "name": "Jhoyler Andrades",
+    "position": "GK",
+    "age": 22
+   },
+   {
+    "name": "Juan Quintero",
+    "position": "DF",
+    "age": 31
+   },
+   {
+    "name": "Víctor Moreno",
+    "position": "DF",
+    "age": 32
+   },
+   {
+    "name": "Mateo Puerta",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Helibelton Palacios",
+    "position": "DF",
+    "age": 33
+   },
+   {
+    "name": "Iván Scarpeta",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Emanuel Olivera",
+    "position": "DF",
+    "age": 36
+   },
+   {
+    "name": "Jeison Angulo",
+    "position": "DF",
+    "age": 30
+   },
+   {
+    "name": "Christian Mafla",
+    "position": "DF",
+    "age": 33
+   },
+   {
+    "name": "Kevin Balanta",
+    "position": "DF",
+    "age": 29
+   },
+   {
+    "name": "Jean Carlos Caicedo",
+    "position": "DF",
+    "age": 19
+   },
+   {
+    "name": "Kilian Toscano",
+    "position": "MF",
+    "age": 22
+   },
+   {
+    "name": "Jhojan Torres",
+    "position": "MF",
+    "age": 23
+   },
+   {
+    "name": "Franco Fagúndez",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Alexis Zapata",
+    "position": "MF",
+    "age": 31
+   },
+   {
+    "name": "Daniel Torres",
+    "position": "MF",
+    "age": 37
+   },
+   {
+    "name": "Maximiliano Lovera",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Yílmar Velásquez",
+    "position": "MF",
+    "age": 27
+   },
+   {
+    "name": "Ewil Murillo",
+    "position": "MF",
+    "age": 26
+   },
+   {
+    "name": "Omar Fernández",
+    "position": "FW",
+    "age": 33
+   },
+   {
+    "name": "Hugo Rodallega",
+    "position": "FW",
+    "age": 41
+   },
+   {
+    "name": "Luis Palacios",
+    "position": "FW",
+    "age": 25
+   },
+   {
+    "name": "Nahuel Bustos",
+    "position": "FW",
+    "age": 28
+   },
+   {
+    "name": "Emerson Rodríguez",
+    "position": "FW",
+    "age": 26
+   },
+   {
+    "name": "Marlon Balanta",
+    "position": "FW",
+    "age": 18
+   },
+   {
+    "name": "Cristhian Portocarrero",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Martín Palacios",
+    "position": "FW",
+    "age": 19
+   },
+   {
+    "name": "Yan Carlos Vega",
+    "position": "FW",
+    "age": 21
+   },
+   {
+    "name": "Jáder Obrian",
+    "position": "FW",
+    "age": 31
+   }
+  ]
+ }
+}

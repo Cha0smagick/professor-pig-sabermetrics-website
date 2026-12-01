@@ -20,6 +20,8 @@ const state = {
   neutral: false,
   twoLegs: false,
   fixtureLeague: "en.1",
+  sabLeague: "co.1",
+  sabTeam: "",
   odds: { home: null, draw: null, away: null },
   lab: null,
   labCode: null,
@@ -31,7 +33,7 @@ const state = {
   team: null,
   rival: null,
 };
-const DATA = { leagues: [], ratings: null, metrics: null, labIndex: null, hybrid: null, live: null, sources: null, fixtures: null, colombia: null };
+const DATA = { leagues: [], ratings: null, metrics: null, labIndex: null, hybrid: null, live: null, sources: null, fixtures: null, colombia: null, colombiaHistory: null };
 
 /* ---------- matemática del modelo ---------- */
 const poisson = (k, lam) => Math.exp(-lam + k * Math.log(lam) - LOGFACT[k]);
@@ -361,6 +363,7 @@ function setupTabs() {
   const tabs = [
     ["tab-predict", "panel-predict", "#predecir"],
     ["tab-colombia", "panel-colombia", "#colombia"],
+    ["tab-sabermetrics", "panel-sabermetrics", "#sabermetria"],
     ["tab-lab", "panel-lab", "#laboratorio"],
     ["tab-data", "panel-data", "#datos"],
     ["tab-model", "panel-model", "#modelo"],
@@ -719,7 +722,7 @@ function renderLabTeams(lab) {
       <td><strong>${team.pts}</strong></td><td>${num(team.ppg, 2)}</td>
       <td>${pct(team.over25_rate)}</td><td>${pct(team.btts_rate)}</td>
       <td>${team.elo}</td><td class="${team.luck >= 0 ? "pos" : "neg"}">${signed(team.luck, 1)}</td>
-      <td><span class="form">${team.form.split("").map((r) => `<i class="${esc(r)}">${esc(formEs(r))}</i>`).join("")}</span></td>
+      <td><span class="form" translate="no">${(team.form || "").slice(-5).split("").map((r) => `<i class="${esc(r)}">${esc(formEs(r))}</i>`).join("")}</span></td>
     </tr>`).join("") || `<tr><td colspan="16" class="muted">Sin resultados</td></tr>`;
 }
 
@@ -1234,15 +1237,51 @@ function renderColombia() {
   $("colGroups").innerHTML = (data.groups || []).map((group) => `
     <div class="card">
       <h2>${esc(group.name)}</h2>
-      <div class="table-scroll"><table class="data"><caption class="sr-only">${esc(group.name)}</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead><tbody>
-        ${group.standings.map((row, index) => `<tr><td class="rank">${index + 1}</td><td><span class="team-name" translate="no">${crest(row.team)}${esc(row.team)}</span></td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.goals_for}</td><td>${row.goals_against}</td><td>${row.goal_diff > 0 ? "+" : ""}${row.goal_diff}</td><td><strong>${row.points}</strong></td></tr>`).join("")}
+      <div class="table-scroll"><table class="data group-table"><caption class="sr-only">${esc(group.name)}</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>DG</th><th>Pts</th></tr></thead><tbody>
+        ${group.standings.map((row, index) => `<tr><td class="rank">${index + 1}</td><td><span class="team-name" translate="no">${crest(row.team)}${esc(row.team)}</span></td><td>${row.played}</td><td>${row.goal_diff > 0 ? "+" : ""}${row.goal_diff}</td><td><strong>${row.points}</strong></td></tr>`).join("")}
       </tbody></table></div>
     </div>`).join("");
   renderFixtureRows("co.1", data.fixtures, $("colFixtures"));
+  const history = DATA.colombiaHistory;
+  if (history && history.seasons) {
+    const rows = Object.entries(history.seasons)
+      .filter(([, season]) => season.champion || season.key?.startsWith("202"))
+      .sort(([a], [b]) => a.localeCompare(b));
+    $("colPalmares").innerHTML = rows.map(([key, season]) => {
+      const scorer = (season.top_scorers || [])[0];
+      return `<tr><td>${esc(season.name || key)}</td><td>${season.champion ? `<span class="team-name" translate="no">${crest(season.champion)}${esc(season.champion)}</span>` : "—"}</td><td>${season.runner_up ? esc(season.runner_up) : "—"}</td><td>${esc(season.final_score || "—")}</td><td>${scorer ? `${esc(scorer.player)} (${scorer.goles})` : "—"}</td></tr>`;
+    }).join("") || `<tr><td colspan="5" class="muted">Sin palmarés disponible.</td></tr>`;
+  }
   $("colScorers").innerHTML = (data.top_scorers || []).map((row) => `<li><span>${esc(row.player)}</span><span class="muted">${esc(row.team || "")}</span><strong>${row.goals}</strong></li>`).join("") || `<li class="muted">Sin goleadores en el snapshot.</li>`;
+  if (history && history.seasons) {
+    const keys = Object.keys(history.seasons).sort();
+    const select = $("colSeason");
+    if (select) {
+      select.innerHTML = keys.map((key) => `<option value="${esc(key)}">${esc(history.seasons[key].name || key)}</option>`).join("");
+      const preferred = keys.includes("2026-F") ? "2026-F" : keys[keys.length - 1];
+      select.value = preferred;
+      select.onchange = () => renderColStandings(select.value);
+      renderColStandings(preferred);
+    }
+  }
   loadLab("co.1").then(renderColHistory).catch(() => {
     $("colHistory").innerHTML = `<p class="note">Histórico no disponible.</p>`;
   });
+}
+
+function renderColStandings(key) {
+  const season = DATA.colombiaHistory?.seasons?.[key];
+  if (!season || !season.standings || !season.standings.length) {
+    $("colStandings").innerHTML = `<tr><td colspan="10" class="muted">Sin tabla para este torneo.</td></tr>`;
+    return;
+  }
+  $("colStandings").innerHTML = season.standings.map((row) => `<tr>
+    <td class="rank">${row.pos}</td>
+    <td><span class="team-name" translate="no">${crest(row.team)}${esc(row.team)}</span></td>
+    <td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td>
+    <td>${row.goals_for}</td><td>${row.goals_against}</td>
+    <td>${row.goal_diff > 0 ? "+" : ""}${row.goal_diff}</td><td><strong>${row.points}</strong></td>
+  </tr>`).join("");
 }
 
 function renderColHistory(lab) {
@@ -1309,6 +1348,112 @@ function renderSeries() {
     <div class="series-team"><span>${crest(state.home)}${esc(state.home)}</span><strong>${pct(probs.home)}</strong></div>
     <div class="series-team"><span>${crest(state.away)}${esc(state.away)}</span><strong>${pct(probs.away)}</strong></div>
     <p class="note">Empate global ${pct(probs.tie)}: se decide en penales con 50/50.</p>`;
+}
+
+/* ---------- sabermetría ---------- */
+function setupSabermetrics() {
+  const select = $("sabLeague");
+  const list = (DATA.labIndex && DATA.labIndex.leagues ? DATA.labIndex.leagues : [])
+    .slice()
+    .sort((a, b) => (a.priority || 999) - (b.priority || 999));
+  select.innerHTML = list.map((league) => `<option value="${esc(league.code)}"${league.code === "co.1" ? " selected" : ""}>${esc(league.country)} · ${esc(league.name)}</option>`).join("");
+  if (!list.some((league) => league.code === state.sabLeague)) state.sabLeague = list[0]?.code || "co.1";
+  select.value = state.sabLeague;
+  select.addEventListener("change", () => {
+    state.sabLeague = select.value;
+    renderSabermetrics();
+  });
+  const teams = [...new Set((DATA.colombiaHistory?.players || []).map((player) => player.team))].sort((a, b) => a.localeCompare(b, "es"));
+  $("sabTeamFilter").innerHTML = `<option value="">Todos los equipos</option>` + teams.map((team) => `<option value="${esc(team)}">${esc(team)}</option>`).join("");
+  $("sabTeamFilter").addEventListener("change", () => {
+    state.sabTeam = $("sabTeamFilter").value;
+    renderSabPlayers();
+  });
+}
+
+function renderSabermetrics() {
+  const code = state.sabLeague;
+  loadLab(code)
+    .then((lab) => {
+      if (lab.code === state.sabLeague) renderSabTeams(lab);
+    })
+    .catch(() => {
+      $("sabTeamsBody").innerHTML = `<tr><td colspan="17" class="muted">No se pudieron cargar las métricas de esta competición.</td></tr>`;
+    });
+  renderSabPlayers();
+}
+
+function renderSabTeams(lab) {
+  const teams = (lab.teams || []).filter((team) => team.m > 0).sort((a, b) => b.pts - a.pts);
+  if (!teams.length) {
+    $("sabTeamsBody").innerHTML = `<tr><td colspan="12" class="muted">Sin equipos.</td></tr>`;
+    $("sabStyleBody").innerHTML = `<tr><td colspan="6" class="muted">Sin equipos.</td></tr>`;
+    return;
+  }
+  const elos = teams.map((team) => team.elo);
+  const minElo = Math.min(...elos);
+  const maxElo = Math.max(...elos);
+  const span = Math.max(maxElo - minElo, 1);
+  $("sabTeamsBody").innerHTML = teams.map((team, index) => {
+    const luck = team.luck || 0;
+    const rawForm = (team.form || "").slice(-5);
+    const form = formEs(rawForm);
+    const width = Math.round(8 + 92 * ((team.elo - minElo) / span));
+    return `<tr>
+      <td class="rank">${index + 1}</td>
+      <td><span class="team-name" translate="no">${crest(team.name)}${esc(team.name)}</span></td>
+      <td>${team.m}</td><td><strong>${team.pts}</strong></td><td>${num(team.ppg, 2)}</td>
+      <td><span class="elo-cell"><span class="elo-bar"><i style="width:${width}%"></i></span><b>${team.elo}</b></span></td>
+      <td>${num(team.pyth, 1)}</td>
+      <td><span class="luck ${luck >= 0 ? "pos" : "neg"}">${signed(luck, 1)}</span></td>
+      <td>${num(team.gf / team.m, 2)}</td><td>${num(team.ga / team.m, 2)}</td>
+      <td>${num(team.gd / team.m, 2)}</td>
+      <td><span class="form" translate="no">${form.split("").map((letter, i) => `<i class="${esc(rawForm[i] || "")}">${esc(letter)}</i>`).join("")}</span></td>
+    </tr>`;
+  }).join("");
+  $("sabStyleBody").innerHTML = teams.map((team) => `<tr>
+    <td><span class="team-name" translate="no">${crest(team.name)}${esc(team.name)}</span></td>
+    <td>${pct(team.home.m ? team.home.w / team.home.m : 0, 0)}</td>
+    <td>${pct(team.away.m ? team.away.w / team.away.m : 0, 0)}</td>
+    <td>${pct(team.d / team.m, 0)}</td>
+    <td>${pct(team.over25_rate || 0, 0)}</td>
+    <td>${pct(team.btts_rate || 0, 0)}</td>
+    <td>${pct(team.cs_rate || 0, 0)}</td>
+    <td>${pct(team.comeback_rate || 0, 0)}</td>
+    <td>${pct(team.collapse_rate || 0, 0)}</td>
+  </tr>`).join("");
+  $("sabTeamNote").textContent = `${teams.length} equipos · ${lab.totals?.matches || 0} partidos · ${lab.name || lab.code} · Elo, xPts y suerte calculados con el histórico disponible.`;
+}
+
+function renderSabPlayers() {
+  const all = DATA.colombiaHistory?.players || [];
+  const filtered = state.sabTeam ? all.filter((player) => player.team === state.sabTeam) : all;
+  const rows = filtered
+    .slice()
+    .sort((a, b) => (b.goals_2026 - a.goals_2026) || (a.name || "").localeCompare(b.name || "", "es"))
+    .filter((player) => state.sabTeam || player.goals_2026 > 0)
+    .slice(0, 40);
+  if (!rows.length) {
+    $("sabPlayersBody").innerHTML = `<tr><td colspan="11" class="muted">Sin jugadores con goles en 2026 para este filtro.</td></tr>`;
+    $("sabPlayerNote").textContent = all.length ? `${all.length} jugadores activos en plantillas 2026.` : "Plantillas activas no disponibles.";
+    return;
+  }
+  $("sabPlayersBody").innerHTML = rows.map((player, index) => `<tr>
+    <td class="rank">${index + 1}</td>
+    <td><strong>${esc(player.name)}</strong></td>
+    <td><span class="team-name" translate="no">${crest(player.team)}${esc(player.team)}</span></td>
+    <td><span class="pos-chip pos-${esc((player.position || "").toLowerCase())}" translate="no">${esc(player.position || "—")}</span></td>
+    <td>${player.age ?? "—"}</td>
+    <td><strong>${player.goals_2026 || 0}</strong></td>
+    <td>${player.assists_2026 ?? "—"}</td>
+    <td>${player.apps_2026 ?? "—"}</td>
+    <td>${player.goals_per_match != null ? num(player.goals_per_match, 2) : "—"}</td>
+    <td>${player.contributions_per_match != null ? num(player.contributions_per_match, 2) : "—"}</td>
+    <td>${player.goal_share != null ? pct(player.goal_share, 1) : "—"}</td>
+  </tr>`).join("");
+  const total = all.length;
+  const withGoals = all.filter((player) => player.goals_2026 > 0).length;
+  $("sabPlayerNote").textContent = `${total} jugadores activos en plantillas 2026-II · ${withGoals} con goles en la Finalización · solo se muestran jugadores en plantilla; los históricos inactivos quedan fuera.`;
 }
 
 function renderMarketing() {
@@ -1391,7 +1536,7 @@ async function boot() {
   document.querySelectorAll("th").forEach((th) => { if (!th.scope) th.scope = "col"; });
   setupTabs();
   try {
-    const [leagues, ratings, metrics, labIndex, hybrid, live, sources, fixtures, colombia] = await Promise.all([
+    const [leagues, ratings, metrics, labIndex, hybrid, live, sources, fixtures, colombia, colombiaHistory] = await Promise.all([
       fetchJSON("data/leagues.json"),
       fetchJSON("data/ratings.json"),
       fetchJSON("data/metrics.json"),
@@ -1401,6 +1546,7 @@ async function boot() {
       fetchJSON("data/sources.json").catch(() => null),
       fetchJSON("data/fixtures.json").catch(() => null),
       fetchJSON("data/colombia.json").catch(() => null),
+      fetchJSON("data/colombia_history.json").catch(() => null),
     ]);
     DATA.leagues = leagues;
     DATA.ratings = ratings;
@@ -1411,17 +1557,20 @@ async function boot() {
     DATA.sources = sources;
     DATA.fixtures = fixtures;
     DATA.colombia = colombia;
+    DATA.colombiaHistory = colombiaHistory;
     $("dataStamp").textContent = `datos hasta ${ratings.data_through}`;
 
     setupPredict();
     setupLab();
     setupMarketing();
     setupFixtures();
+    setupSabermetrics();
     renderMarketing();
     renderData();
     renderModel();
     renderFixtures();
     renderColombia();
+    renderSabermetrics();
     const saved = readStore("pp_lang");
     if (saved && saved !== "es" && readStore("pp_translate_consent") === "1") {
       pendingLang = saved;

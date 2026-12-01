@@ -1,0 +1,170 @@
+{
+ "Águilas Doradas": {
+  "name": "Águilas Doradas",
+  "coach": "Jhan Carlos López (E)",
+  "city": "Rionegro",
+  "stadium": "Alberto Grisales",
+  "capacity": "14 000"
+ },
+ "Alianza Valledupar": {
+  "name": "Alianza Valledupar",
+  "coach": "Hubert Bodhert",
+  "city": "Valledupar",
+  "stadium": "Armando Maestre Pavajeau",
+  "capacity": "11 500"
+ },
+ "América de Cali": {
+  "name": "América de Cali",
+  "coach": "Jorge da Silva",
+  "city": "Cali",
+  "stadium": "Olímpico Pascual Guerrero",
+  "capacity": "37 899"
+ },
+ "Atlético Bucaramanga": {
+  "name": "Atlético Bucaramanga",
+  "coach": "Leonel Álvarez",
+  "city": "Bucaramanga Floridablanca",
+  "stadium": "Américo Montanini Álvaro Gómez Hurtado",
+  "capacity": "25 000 12 000"
+ },
+ "Atlético Nacional": {
+  "name": "Atlético Nacional",
+  "coach": "Javier Gandolfi",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "46 000"
+ },
+ "Boyacá Chicó": {
+  "name": "Boyacá Chicó",
+  "coach": "Flabio Torres",
+  "city": "Tunja",
+  "stadium": "La Independencia",
+  "capacity": "20 630"
+ },
+ "Deportes Tolima": {
+  "name": "Deportes Tolima",
+  "coach": "Ismael Rescalvo",
+  "city": "Ibagué",
+  "stadium": "Manuel Murillo Toro",
+  "capacity": "28 100"
+ },
+ "Deportivo Cali": {
+  "name": "Deportivo Cali",
+  "coach": "Alfredo Arias",
+  "city": "Palmira",
+  "stadium": "Deportivo Cali",
+  "capacity": "44 000"
+ },
+ "Deportivo Pasto": {
+  "name": "Deportivo Pasto",
+  "coach": "Camilo Ayala",
+  "city": "Pasto",
+  "stadium": "Departamental Libertad",
+  "capacity": "18 000"
+ },
+ "Deportivo Pereira": {
+  "name": "Deportivo Pereira",
+  "coach": "Rafael Dudamel",
+  "city": "Pereira",
+  "stadium": "Hernán Ramírez Villegas",
+  "capacity": "30 290"
+ },
+ "Envigado F. C.": {
+  "name": "Envigado F. C.",
+  "coach": "Andrés Orozco",
+  "city": "Envigado",
+  "stadium": "Polideportivo Sur",
+  "capacity": "14 000"
+ },
+ "Fortaleza CEIF": {
+  "name": "Fortaleza CEIF",
+  "coach": "Sebastián Oliveros",
+  "city": "Bogotá",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "10 000"
+ },
+ "Independiente Medellín": {
+  "name": "Independiente Medellín",
+  "coach": "Alejandro Restrepo",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "46 000"
+ },
+ "Junior": {
+  "name": "Junior",
+  "coach": "César Farías",
+  "city": "Barranquilla",
+  "stadium": "Metropolitano Roberto Meléndez",
+  "capacity": "46 690"
+ },
+ "La Equidad": {
+  "name": "La Equidad",
+  "coach": "Juan Mahecha (E)",
+  "city": "Bogotá",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "10 000"
+ },
+ "Llaneros": {
+  "name": "Llaneros",
+  "coach": "José Luis García",
+  "city": "Villavicencio",
+  "stadium": "Bello Horizonte - Rey Pelé",
+  "capacity": "18 000"
+ },
+ "Millonarios": {
+  "name": "Millonarios",
+  "coach": "David González",
+  "city": "Bogotá",
+  "stadium": "Nemesio Camacho El Campín",
+  "capacity": "36 340"
+ },
+ "Once Caldas": {
+  "name": "Once Caldas",
+  "coach": "Hernán Darío Herrera",
+  "city": "Manizales",
+  "stadium": "Palogrande",
+  "capacity": "28 678"
+ },
+ "Santa Fe": {
+  "name": "Santa Fe",
+  "coach": "Jorge Bava",
+  "city": "Bogotá",
+  "stadium": "Nemesio Camacho El Campín",
+  "capacity": "36 340"
+ },
+ "Unión Magdalena": {
+  "name": "Unión Magdalena",
+  "coach": "Alexis García",
+  "city": "Santa Marta",
+  "stadium": "Sierra Nevada",
+  "capacity": "16 000"
+ },
+ "Cúcuta Deportivo": {
+  "name": "Cúcuta Deportivo",
+  "coach": "Richard Páez",
+  "city": "Cúcuta",
+  "stadium": "General Santander",
+  "capacity": "42 000"
+ },
+ "Fortaleza": {
+  "name": "Fortaleza",
+  "coach": "Sebastián Oliveros",
+  "city": "Bogotá",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "10 000"
+ },
+ "Internacional de Bogotá": {
+  "name": "Internacional de Bogotá",
+  "coach": "Ricardo Valiño",
+  "city": "Bogotá",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "10 000"
+ },
+ "Jaguares": {
+  "name": "Jaguares",
+  "coach": "Hubert Bodhert",
+  "city": "Montería",
+  "stadium": "Jaraguay",
+  "capacity": "12 000"
+ }
+}

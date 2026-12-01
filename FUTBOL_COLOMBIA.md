@@ -4,7 +4,7 @@ Generado: 2026-12-01 · Fuentes: openfootball (CC BY-SA), API-Football 2022-2024
 
 ## Resumen
 
-- **1.499 partidos** con marcador entre 2022 y 2025; **25 equipos**; datos hasta **2025-05-04**.
+- **1.499 partidos** con marcador entre 2022 y 2025; **25 equipos**; datos hasta **2026-11-28**.
 - **Formato**: Apertura y Finalización, cada uno con fase regular, cuadrangulares/semifinales y final. La liga no es una tabla única de puntos.
 - **2026 en curso**: Semifinales · formato: Apertura y Finalización, cuadrangulares y final (ESPN).
 - **Modelo**: el motor histórico llega a 2025-05; las probabilidades de partidos 2026 son una extrapolación del modelo, no una validación de la temporada actual.
@@ -62,14 +62,14 @@ Generado: 2026-12-01 · Fuentes: openfootball (CC BY-SA), API-Football 2022-2024
 
 | Métrica | Valor |
 |---|---|
-| Partidos | 1499 |
-| Goles | 3313 (2.21 por partido) |
-| Victoria local | 47.2% (IC95 45%–50%) |
-| Empate | 30.0% |
-| Victoria visitante | 22.8% |
-| Más de 2,5 goles | 37.8% |
-| Ambos marcan | 46.0% |
-| 0-0 | 10.9% |
+| Partidos | 2148 |
+| Goles | 4937 (2.30 por partido) |
+| Victoria local | 47.3% (IC95 45%–49%) |
+| Empate | 29.3% |
+| Victoria visitante | 23.4% |
+| Más de 2,5 goles | 40.8% |
+| Ambos marcan | 47.7% |
+| 0-0 | 10.1% |
 | Remontadas | 6.5% de los partidos con líder al descanso |
 | Ventajas perdidas | 24.5% |
 | Empate al descanso | 44.8% |
@@ -83,7 +83,10 @@ Generado: 2026-12-01 · Fuentes: openfootball (CC BY-SA), API-Football 2022-2024
 | 2022 | 451 | 2.25 | 47.4% | 29.3% | 23.3% | 38.4% | 48.3% |
 | 2023 | 450 | 2.26 | 48.2% | 32.7% | 19.1% | 38.7% | 49.1% |
 | 2024 | 431 | 2.16 | 46.4% | 26.7% | 26.9% | 37.6% | 42.7% |
-| 2025 | 167 | 2.07 | 45.5% | 33.5% | 21.0% | 34.1% | 39.5% |
+| 2025 | 213 | 2.19 | 46.9% | 29.1% | 23.9% | 38.5% | 42.7% |
+| 2025-F | 214 | 2.45 | 47.2% | 26.6% | 26.2% | 47.7% | 49.1% |
+| 2026-A | 193 | 2.53 | 49.7% | 29.5% | 20.7% | 48.2% | 52.8% |
+| 2026-F | 196 | 2.50 | 44.9% | 30.6% | 24.5% | 46.4% | 53.1% |
 
 ### Finales 2022-2024 (API-Football)
 
@@ -100,40 +103,40 @@ Las finales son a dos partidos. Cuando el global empata, el título se decide po
 
 ### Rendimiento agregado por equipo (todas las fases)
 
-| # | Equipo | PJ | G | E | P | GF | GC | DG | Pts | PPG | Elo |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Millonarios | 171 | 84 | 46 | 41 | 220 | 144 | +76 | 298 | 1.74 | 1637.6 |
-| 2 | Atlético Nacional | 164 | 76 | 51 | 37 | 239 | 152 | +87 | 279 | 1.70 | 1628.5 |
-| 3 | Deportes Tolima | 162 | 77 | 44 | 41 | 218 | 154 | +64 | 275 | 1.70 | 1600.7 |
-| 4 | Independiente Medellín | 160 | 70 | 52 | 38 | 210 | 158 | +52 | 262 | 1.64 | 1612.2 |
-| 5 | Atlético Junior | 166 | 67 | 46 | 53 | 204 | 165 | +39 | 247 | 1.49 | 1579.7 |
-| 6 | América de Cali | 160 | 65 | 47 | 48 | 204 | 153 | +51 | 242 | 1.51 | 1588.9 |
-| 7 | Santa Fe | 154 | 64 | 43 | 47 | 193 | 170 | +23 | 235 | 1.53 | 1564.7 |
-| 8 | Águilas Doradas | 153 | 56 | 51 | 46 | 176 | 165 | +11 | 219 | 1.43 | 1456.8 |
-| 9 | Atlético Bucaramanga | 148 | 57 | 37 | 54 | 157 | 149 | +8 | 208 | 1.41 | 1524.4 |
-| 10 | Deportivo Pasto | 153 | 54 | 42 | 57 | 151 | 156 | -5 | 204 | 1.33 | 1527.1 |
-| 11 | Deportivo Pereira | 147 | 54 | 40 | 53 | 175 | 173 | +2 | 202 | 1.37 | 1532.0 |
-| 12 | Once Caldas | 146 | 51 | 48 | 47 | 147 | 143 | +4 | 201 | 1.38 | 1551.5 |
-| 13 | Internacional de Bogotá | 130 | 40 | 54 | 36 | 140 | 142 | -2 | 174 | 1.34 | 1487.5 |
-| 14 | Alianza Valledupar | 141 | 44 | 38 | 59 | 144 | 176 | -32 | 170 | 1.21 | 1465.6 |
-| 15 | Deportivo Cali | 141 | 33 | 49 | 59 | 138 | 188 | -50 | 148 | 1.05 | 1479.4 |
+| # | Equipo | PJ | G | E | P | GF | GC | DG | Pts | PPG | Elo | xPts | Suerte | GF/P | GA/P |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Atlético Nacional | 234 | 115 | 66 | 53 | 364 | 226 | +138 | 411 | 1.76 | 1664.5 | 428.2 | -17.2 | 1.56 | 0.97 |
+| 2 | Deportes Tolima | 235 | 112 | 61 | 62 | 318 | 227 | +91 | 397 | 1.69 | 1581.9 | 422.0 | -25.0 | 1.35 | 0.97 |
+| 3 | Millonarios | 236 | 109 | 68 | 59 | 315 | 216 | +99 | 395 | 1.67 | 1590.1 | 423.5 | -28.5 | 1.33 | 0.92 |
+| 4 | Independiente Medellín | 232 | 105 | 65 | 62 | 324 | 248 | +76 | 380 | 1.64 | 1595.8 | 400.7 | -20.7 | 1.40 | 1.07 |
+| 5 | Atlético Junior | 238 | 100 | 62 | 76 | 315 | 255 | +60 | 362 | 1.52 | 1574.6 | 389.2 | -27.2 | 1.32 | 1.07 |
+| 6 | Santa Fe | 229 | 99 | 64 | 66 | 299 | 244 | +55 | 361 | 1.58 | 1611.4 | 381.8 | -20.8 | 1.31 | 1.07 |
+| 7 | América de Cali | 223 | 95 | 63 | 65 | 290 | 209 | +81 | 348 | 1.56 | 1614.0 | 377.8 | -29.8 | 1.30 | 0.94 |
+| 8 | Atlético Bucaramanga | 212 | 85 | 59 | 68 | 257 | 215 | +42 | 314 | 1.48 | 1579.2 | 339.5 | -25.5 | 1.21 | 1.01 |
+| 9 | Águilas Doradas | 214 | 79 | 69 | 66 | 253 | 241 | +12 | 306 | 1.43 | 1518.5 | 340.4 | -34.4 | 1.18 | 1.13 |
+| 10 | Once Caldas | 212 | 74 | 72 | 66 | 230 | 222 | +8 | 294 | 1.39 | 1569.3 | 328.8 | -34.8 | 1.08 | 1.05 |
+| 11 | Deportivo Pasto | 214 | 73 | 56 | 85 | 222 | 243 | -21 | 275 | 1.28 | 1472.7 | 310.3 | -35.3 | 1.04 | 1.14 |
+| 12 | Deportivo Pereira | 209 | 64 | 62 | 83 | 229 | 271 | -42 | 254 | 1.22 | 1423.7 | 285.1 | -31.1 | 1.10 | 1.30 |
+| 13 | Alianza Valledupar | 202 | 62 | 54 | 86 | 208 | 261 | -53 | 240 | 1.19 | 1450.9 | 267.5 | -27.5 | 1.03 | 1.29 |
+| 14 | Deportivo Cali | 203 | 54 | 70 | 79 | 209 | 250 | -41 | 232 | 1.14 | 1560.2 | 271.6 | -39.6 | 1.03 | 1.23 |
+| 15 | Internacional de Bogotá | 168 | 52 | 69 | 47 | 191 | 193 | -2 | 225 | 1.34 | 1505.3 | 253.1 | -28.1 | 1.14 | 1.15 |
 
-La tabla suma Apertura, Finalización, cuadrangulares y finales; **no es una tabla oficial** de un torneo.
+La tabla suma Apertura, Finalización, cuadrangulares y finales; **no es una tabla oficial** de un torneo. xPts = puntos esperados por goles (Pythagorean); Suerte = Pts − xPts.
 
 ### Marcadores más frecuentes
 
 | Marcador | Veces |
 |---|---|
-| 1-0 | 228 |
-| 1-1 | 221 |
-| 0-0 | 164 |
-| 2-1 | 157 |
-| 0-1 | 135 |
-| 2-0 | 128 |
-| 1-2 | 77 |
-| 3-1 | 59 |
-| 3-0 | 58 |
-| 2-2 | 58 |
+| 1-0 | 308 |
+| 1-1 | 304 |
+| 2-1 | 230 |
+| 0-0 | 216 |
+| 2-0 | 184 |
+| 0-1 | 180 |
+| 1-2 | 124 |
+| 2-2 | 99 |
+| 3-0 | 87 |
+| 3-1 | 82 |
 
 ### Árbitros con más partidos
 
@@ -149,6 +152,62 @@ La tabla suma Apertura, Finalización, cuadrangulares y finales; **no es una tab
 | B. Santiago | 57 | 35.1% | 28.1% | 33.3% | 2.28 |
 | D. Ulloa | 54 | 40.7% | 40.7% | 27.8% | 1.89 |
 | L. Delgado | 51 | 62.7% | 13.7% | 45.1% | 2.27 |
+
+### Palmarés 2010-2026
+
+| Torneo | Campeón | Subcampeón | Final | Goleador |
+|---|---|---|---|---|
+| Finalización 2010 | Once Caldas | Deportes Tolima | 4-3 | Wilder Medina 16 |
+| Apertura 2011 | Atlético Nacional | La Equidad | 3-3 (penales) | Carlos Rentería 12 |
+| Apertura 2012 | Santa Fe | Deportivo Pasto | 2-1 | Robin Ramírez 13 |
+| Apertura 2013 | Atlético Nacional | Santa Fe | 2-0 | Wilder Medina 12 |
+| Finalización 2013 | Atlético Nacional | Deportivo Cali | 2-0 | Luis Carlos Ruiz 16 |
+| Apertura 2014 | Atlético Nacional | Junior | 2-2 (penales) | Dayro Moreno 13 |
+| Finalización 2014 | Santa Fe | Independiente Medellín | 3-2 | Germán Cano 16 |
+| Apertura 2015 | Deportivo Cali | Independiente Medellín | 2-1 | Fernando Uribe 15 |
+| Finalización 2015 | Atlético Nacional | Junior | 2-2 (penales) | Jefferson Duque 15 |
+| Apertura 2016 | Independiente Medellín | Junior | 3-1 | Miguel Borja 19 |
+| Finalización 2016 | Santa Fe | Deportes Tolima | 1-0 | Ayron del Valle 12 |
+| Apertura 2017 | Atlético Nacional | Deportivo Cali | 5-3 | Dayro Moreno 14 |
+| Finalización 2017 | Millonarios | Santa Fe | 3-2 | Yimmi Chará 11 |
+| Apertura 2018 | Deportes Tolima | Atlético Nacional | 2-2 (penales) | Germán Cano 12 |
+| Finalización 2018 | Junior | Independiente Medellín | 5-4 | Germán Cano 20 |
+| Apertura 2019 | Junior | Deportivo Pasto | 1-1 (penales) | Germán Cano 21 |
+| Finalización 2019 | América de Cali | Junior | 2-0 | Germán Cano 13 |
+| Apertura 2020 | América de Cali | Millonarios | — | Miguel Borja 14 |
+| Apertura 2021 | Deportes Tolima | Millonarios | 3-2 | Jefferson Duque 11 |
+| Finalización 2021 | Deportivo Cali | Deportes Tolima | 3-2 | Harold Preciado 13 |
+| Apertura 2025 | Santa Fe | Independiente Medellín | 2-1 | Hugo Rodallega 16 |
+| Finalización 2025 | Junior | Deportes Tolima | 4-0 | Francisco Fydriszewski 12 |
+| Apertura 2026 | Junior | Atlético Nacional | 3-1 | Andrey Estupiñán 13 |
+| Finalización 2026 | — | — | — | Luciano Pons 11 |
+
+### Jugadores activos 2026 (solo plantillas vigentes)
+
+| Jugador | Equipo | Pos. | Edad | Goles F-2026 |
+|---|---|---|---|---|
+| Luciano Pons | Atlético Bucaramanga | FW | 36 | 11 |
+| Yeison Guzmán | América de Cali | MF | 28 | 10 |
+| Franco Fagúndez | Santa Fe | MF | 26 | 8 |
+| Emerson Batalla | Atlético Bucaramanga | FW | 25 | 8 |
+| Nahuel Bustos | Santa Fe | FW | 28 | 7 |
+| Dayro Moreno | Once Caldas | FW | 41 | 7 |
+| Andrés Sarmiento | Atlético Nacional | FW | 28 | 7 |
+| Alfredo Morelos | Atlético Nacional | FW | 30 | 7 |
+| Edwin Cardona | Atlético Nacional | MF | 33 | 6 |
+| Andrés Rentería | Jaguares | FW | 33 | 6 |
+| Óscar Caicedo | Boyacá Chicó | FW | 20 | 0 |
+| Ómar Bertel | América de Cali | DF | 30 | 0 |
+| Ítalo Montaño | Fortaleza | FW | 27 | 0 |
+| Ángel Cortés | Águilas Doradas | MF | 20 | 0 |
+| Álex Moreno | Millonarios | DF | 24 | 0 |
+| Yúber Quiñones | Deportivo Pereira | MF | 24 | 0 |
+| Yílmar Velásquez | Santa Fe | MF | 27 | 0 |
+| Yorleys Mena | Llaneros | FW | 35 | 0 |
+| Yordan Osorio | Deportes Tolima | DF | 32 | 0 |
+| Yony González | Independiente Medellín | FW | 32 | 0 |
+
+Plantillas activas: 531 jugadores. Los goleadores históricos que ya no están en plantilla se excluyen.
 
 ## Límites de estos datos
 

@@ -158,6 +158,10 @@ Hecho y verificado:
 - UX: lectura rápida en el hero, 3 columnas en móvil, etiquetas de cuota, ECE visible, pestaña Colombia.
 - **Calendario futuro**: openfootball 2026-27 para Inglaterra, España e Italia; ESPN para Colombia. Se muestra en «Próximas fechas» y en la pestaña Colombia.
 - **Formato**: `leagues.json` marca `league` o `league+playoffs`; Colombia muestra Semifinales/Grupo A/B; el predictor tiene serie ida/vuelta con penales 50/50.
+- **Sabermetría**: pestaña con Elo, xPts, suerte, GF/GA/GD por partido, local/visitante, empates, +2.5, BTTS, porterías a cero, remontadas, colapsos y forma; tabla de estilo separada.
+- **Jugadores activos**: 531 jugadores de plantillas 2026-II desde Wikipedia; goles, PJ, goles/partido y % de goles del equipo. Los históricos inactivos se descartan. Asistencias 2026 = «—» porque la fuente no las publica.
+- **Colombia histórica**: 27 torneos (2010-2021 y 2025-2026) con palmarés, tablas por torneo, goleadores y finales; 2.148 partidos colombianos en el modelo hasta 2026-11-28. 2020-F no existe; 2022-2024 está en Laboratorio con API-Football.
+- **Colores**: azul para fuerza/Elo, verde/rojo para suerte, ámbar medio, naranja delantero, azul portero; leyenda explícita.
 - **Auto-actualización**: `daily.yml` corre a las 06:00 y 18:00 de Bogotá, clona openfootball master, descarga resultados, reconstruye, versiona `site/data` y despliega. Los JSON se revalidan con `cache: no-cache`.
 - CI: `pytest` antes de datos, aviso de frescura, snapshot, `pages.yml` solo con cambios en `site/**`, credenciales no persistentes.
 
@@ -165,6 +169,8 @@ Pendiente / bloqueado:
 - Rotación de claves y purga del repo antiguo: solo el dueño.
 - Comparación justa DC reajustado por jornada (C2) y `excluded` numérico del benchmark (E7).
 - Separar Apertura/Finalización/cuadrangulares en el entrenamiento de Colombia (requiere conservar `round` en el caché y reentrenar).
+- Completar 2020-F, las tarjetas 2022-2024 y las plantillas de Pasto/Jaguares/Internacional; colores reales de club.
+- Asistencias 2026 de jugadores: Wikipedia no las publica para esos torneos.
 - 2025-2026 colombiano completo y modelo 2026: el snapshot ESPN es contexto; el modelo sigue en 2025-05.
 - Lock con hashes, branch protection y alerta si el cron falla.
 - Escudos con licencia y datos de jugadores.

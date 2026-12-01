@@ -1,0 +1,9378 @@
+{
+ "2025-A": {
+  "key": "2025-A",
+  "name": "Apertura 2025",
+  "year": 2025,
+  "teams": [
+   {
+    "name": "Águilas Doradas",
+    "coach": "Jhan Carlos López (E)",
+    "city": "Rionegro",
+    "stadium": "Alberto Grisales",
+    "capacity": "14 000"
+   },
+   {
+    "name": "Alianza Valledupar",
+    "coach": "Hubert Bodhert",
+    "city": "Valledupar",
+    "stadium": "Armando Maestre Pavajeau",
+    "capacity": "11 500"
+   },
+   {
+    "name": "América de Cali",
+    "coach": "Jorge da Silva",
+    "city": "Cali",
+    "stadium": "Olímpico Pascual Guerrero",
+    "capacity": "37 899"
+   },
+   {
+    "name": "Atlético Bucaramanga",
+    "coach": "Leonel Álvarez",
+    "city": "Bucaramanga Floridablanca",
+    "stadium": "Américo Montanini Álvaro Gómez Hurtado",
+    "capacity": "25 000 12 000"
+   },
+   {
+    "name": "Atlético Nacional",
+    "coach": "Javier Gandolfi",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Boyacá Chicó",
+    "coach": "Flabio Torres",
+    "city": "Tunja",
+    "stadium": "La Independencia",
+    "capacity": "20 630"
+   },
+   {
+    "name": "Deportes Tolima",
+    "coach": "Ismael Rescalvo",
+    "city": "Ibagué",
+    "stadium": "Manuel Murillo Toro",
+    "capacity": "28 100"
+   },
+   {
+    "name": "Deportivo Cali",
+    "coach": "Alfredo Arias",
+    "city": "Palmira",
+    "stadium": "Deportivo Cali",
+    "capacity": "44 000"
+   },
+   {
+    "name": "Deportivo Pasto",
+    "coach": "Camilo Ayala",
+    "city": "Pasto",
+    "stadium": "Departamental Libertad",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Deportivo Pereira",
+    "coach": "Rafael Dudamel",
+    "city": "Pereira",
+    "stadium": "Hernán Ramírez Villegas",
+    "capacity": "30 290"
+   },
+   {
+    "name": "Envigado F. C.",
+    "coach": "Andrés Orozco",
+    "city": "Envigado",
+    "stadium": "Polideportivo Sur",
+    "capacity": "14 000"
+   },
+   {
+    "name": "Fortaleza CEIF",
+    "coach": "Sebastián Oliveros",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Independiente Medellín",
+    "coach": "Alejandro Restrepo",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Junior",
+    "coach": "César Farías",
+    "city": "Barranquilla",
+    "stadium": "Metropolitano Roberto Meléndez",
+    "capacity": "46 690"
+   },
+   {
+    "name": "La Equidad",
+    "coach": "Juan Mahecha (E)",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Llaneros",
+    "coach": "José Luis García",
+    "city": "Villavicencio",
+    "stadium": "Bello Horizonte - Rey Pelé",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Millonarios",
+    "coach": "David González",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Once Caldas",
+    "coach": "Hernán Darío Herrera",
+    "city": "Manizales",
+    "stadium": "Palogrande",
+    "capacity": "28 678"
+   },
+   {
+    "name": "Santa Fe",
+    "coach": "Jorge Bava",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Unión Magdalena",
+    "coach": "Alexis García",
+    "city": "Santa Marta",
+    "stadium": "Sierra Nevada",
+    "capacity": "16 000"
+   }
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "América de Cali",
+    "points": 39,
+    "played": 20,
+    "wins": 11,
+    "draws": 6,
+    "losses": 3,
+    "goals_for": 29,
+    "goals_against": 12,
+    "goal_diff": 17
+   },
+   {
+    "pos": 2,
+    "team": "Millonarios",
+    "points": 38,
+    "played": 20,
+    "wins": 11,
+    "draws": 5,
+    "losses": 4,
+    "goals_for": 30,
+    "goals_against": 17,
+    "goal_diff": 13
+   },
+   {
+    "pos": 3,
+    "team": "Junior",
+    "points": 37,
+    "played": 20,
+    "wins": 10,
+    "draws": 7,
+    "losses": 3,
+    "goals_for": 26,
+    "goals_against": 16,
+    "goal_diff": 10
+   },
+   {
+    "pos": 4,
+    "team": "Deportes Tolima",
+    "points": 36,
+    "played": 20,
+    "wins": 10,
+    "draws": 6,
+    "losses": 4,
+    "goals_for": 30,
+    "goals_against": 19,
+    "goal_diff": 11
+   },
+   {
+    "pos": 5,
+    "team": "Atlético Nacional",
+    "points": 35,
+    "played": 20,
+    "wins": 10,
+    "draws": 5,
+    "losses": 5,
+    "goals_for": 37,
+    "goals_against": 21,
+    "goal_diff": 16
+   },
+   {
+    "pos": 6,
+    "team": "Santa Fe",
+    "points": 33,
+    "played": 20,
+    "wins": 9,
+    "draws": 6,
+    "losses": 5,
+    "goals_for": 28,
+    "goals_against": 23,
+    "goal_diff": 5
+   },
+   {
+    "pos": 7,
+    "team": "Once Caldas",
+    "points": 33,
+    "played": 20,
+    "wins": 10,
+    "draws": 3,
+    "losses": 7,
+    "goals_for": 26,
+    "goals_against": 22,
+    "goal_diff": 4
+   },
+   {
+    "pos": 8,
+    "team": "Independiente Medellín",
+    "points": 32,
+    "played": 20,
+    "wins": 8,
+    "draws": 8,
+    "losses": 4,
+    "goals_for": 19,
+    "goals_against": 11,
+    "goal_diff": 8
+   },
+   {
+    "pos": 9,
+    "team": "Atlético Bucaramanga",
+    "points": 29,
+    "played": 20,
+    "wins": 8,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 24,
+    "goals_against": 20,
+    "goal_diff": 4
+   },
+   {
+    "pos": 10,
+    "team": "Alianza Valledupar",
+    "points": 29,
+    "played": 20,
+    "wins": 8,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 23,
+    "goals_against": 21,
+    "goal_diff": 2
+   },
+   {
+    "pos": 11,
+    "team": "Deportivo Pasto",
+    "points": 29,
+    "played": 20,
+    "wins": 8,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 20,
+    "goals_against": 20,
+    "goal_diff": 0
+   },
+   {
+    "pos": 12,
+    "team": "Deportivo Pereira",
+    "points": 28,
+    "played": 20,
+    "wins": 7,
+    "draws": 7,
+    "losses": 6,
+    "goals_for": 22,
+    "goals_against": 21,
+    "goal_diff": 1
+   },
+   {
+    "pos": 13,
+    "team": "Deportivo Cali",
+    "points": 24,
+    "played": 20,
+    "wins": 5,
+    "draws": 9,
+    "losses": 6,
+    "goals_for": 14,
+    "goals_against": 17,
+    "goal_diff": -3
+   },
+   {
+    "pos": 14,
+    "team": "Águilas Doradas",
+    "points": 21,
+    "played": 20,
+    "wins": 4,
+    "draws": 9,
+    "losses": 7,
+    "goals_for": 17,
+    "goals_against": 19,
+    "goal_diff": -2
+   },
+   {
+    "pos": 15,
+    "team": "Llaneros",
+    "points": 20,
+    "played": 20,
+    "wins": 6,
+    "draws": 2,
+    "losses": 12,
+    "goals_for": 20,
+    "goals_against": 28,
+    "goal_diff": -8
+   },
+   {
+    "pos": 16,
+    "team": "Fortaleza CEIF",
+    "points": 20,
+    "played": 20,
+    "wins": 5,
+    "draws": 5,
+    "losses": 10,
+    "goals_for": 15,
+    "goals_against": 25,
+    "goal_diff": -10
+   },
+   {
+    "pos": 17,
+    "team": "Boyacá Chicó",
+    "points": 20,
+    "played": 20,
+    "wins": 4,
+    "draws": 8,
+    "losses": 8,
+    "goals_for": 14,
+    "goals_against": 31,
+    "goal_diff": -17
+   },
+   {
+    "pos": 18,
+    "team": "Envigado F. C.",
+    "points": 18,
+    "played": 20,
+    "wins": 5,
+    "draws": 3,
+    "losses": 12,
+    "goals_for": 16,
+    "goals_against": 29,
+    "goal_diff": -13
+   },
+   {
+    "pos": 19,
+    "team": "Unión Magdalena",
+    "points": 11,
+    "played": 20,
+    "wins": 1,
+    "draws": 8,
+    "losses": 11,
+    "goals_for": 14,
+    "goals_against": 30,
+    "goal_diff": -16
+   },
+   {
+    "pos": 20,
+    "team": "La Equidad",
+    "points": 10,
+    "played": 20,
+    "wins": 2,
+    "draws": 4,
+    "losses": 14,
+    "goals_for": 13,
+    "goals_against": 35,
+    "goal_diff": -22
+   }
+  ],
+  "matches": [
+   {
+    "date": "2025-01-24",
+    "home": "Boyacá Chicó",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-25",
+    "home": "América de Cali",
+    "away": "Llaneros",
+    "hg": 4,
+    "ag": 3,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-25",
+    "home": "Atlético Nacional",
+    "away": "Once Caldas",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-26",
+    "home": "Santa Fe",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-26",
+    "home": "Junior",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-26",
+    "home": "Alianza Valledupar",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-27",
+    "home": "Águilas Doradas",
+    "away": "La Equidad",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-27",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-28",
+    "home": "Fortaleza CEIF",
+    "away": "Envigado F. C.",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-20",
+    "home": "Unión Magdalena",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-01-31",
+    "home": "Santa Fe",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-01",
+    "home": "Once Caldas",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-01",
+    "home": "Deportivo Pasto",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-01",
+    "home": "Junior",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-02",
+    "home": "La Equidad",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-02",
+    "home": "Deportivo Cali",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-02",
+    "home": "Independiente Medellín",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-02",
+    "home": "Atlético Bucaramanga",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 4,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-03",
+    "home": "Deportivo Pereira",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-03",
+    "home": "Llaneros",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-07",
+    "home": "Águilas Doradas",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-07",
+    "home": "Deportes Tolima",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-08",
+    "home": "Boyacá Chicó",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-08",
+    "home": "América de Cali",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-08",
+    "home": "Unión Magdalena",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-08",
+    "home": "Millonarios",
+    "away": "La Equidad",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-09",
+    "home": "Envigado F. C.",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-09",
+    "home": "Once Caldas",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-09",
+    "home": "Fortaleza CEIF",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-09",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Pereira",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-11",
+    "home": "Llaneros",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-12",
+    "home": "Deportivo Pasto",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-12",
+    "home": "Independiente Medellín",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-12",
+    "home": "Santa Fe",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-13",
+    "home": "La Equidad",
+    "away": "Envigado F. C.",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-13",
+    "home": "Junior",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-13",
+    "home": "Deportivo Pereira",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-14",
+    "home": "Deportivo Cali",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-26",
+    "home": "Alianza Valledupar",
+    "away": "Fortaleza CEIF",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-30",
+    "home": "Águilas Doradas",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-15",
+    "home": "América de Cali",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-15",
+    "home": "Millonarios",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-16",
+    "home": "Unión Magdalena",
+    "away": "La Equidad",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-17",
+    "home": "Envigado F. C.",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-17",
+    "home": "Fortaleza CEIF",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-18",
+    "home": "Atlético Bucaramanga",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Álvaro Gómez Hurtado",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-18",
+    "home": "Llaneros",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-18",
+    "home": "Boyacá Chicó",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-19",
+    "home": "Once Caldas",
+    "away": "Deportivo Pereira",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-19",
+    "home": "Atlético Nacional",
+    "away": "Deportes Tolima",
+    "hg": 4,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-21",
+    "home": "La Equidad",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-22",
+    "home": "Águilas Doradas",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-22",
+    "home": "Deportivo Pereira",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-23",
+    "home": "Alianza Valledupar",
+    "away": "Atlético Nacional",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-23",
+    "home": "Deportivo Cali",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-23",
+    "home": "Deportes Tolima",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-24",
+    "home": "Junior",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-25",
+    "home": "Deportivo Pasto",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-27",
+    "home": "Independiente Medellín",
+    "away": "Llaneros",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-19",
+    "home": "Santa Fe",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-28",
+    "home": "Envigado F. C.",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 7,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-02-28",
+    "home": "Boyacá Chicó",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-01",
+    "home": "Atlético Bucaramanga",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Álvaro Gómez Hurtado",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-01",
+    "home": "América de Cali",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-02",
+    "home": "Once Caldas",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-02",
+    "home": "Millonarios",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-03",
+    "home": "Unión Magdalena",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-03",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-04",
+    "home": "Llaneros",
+    "away": "La Equidad",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-04",
+    "home": "Fortaleza CEIF",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 5,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-07",
+    "home": "Águilas Doradas",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-08",
+    "home": "Deportivo Pereira",
+    "away": "Envigado F. C.",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-08",
+    "home": "Alianza Valledupar",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-08",
+    "home": "Deportivo Pasto",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-08",
+    "home": "La Equidad",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-09",
+    "home": "Santa Fe",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-09",
+    "home": "Junior",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-09",
+    "home": "Atlético Nacional",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-10",
+    "home": "Deportivo Cali",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-10",
+    "home": "Deportes Tolima",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-14",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Pereira",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-14",
+    "home": "Deportivo Pasto",
+    "away": "La Equidad",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-15",
+    "home": "Envigado F. C.",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-15",
+    "home": "Fortaleza CEIF",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-15",
+    "home": "América de Cali",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-15",
+    "home": "Once Caldas",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-16",
+    "home": "Millonarios",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-16",
+    "home": "Unión Magdalena",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-16",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-16",
+    "home": "Llaneros",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-22",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-22",
+    "home": "La Equidad",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-22",
+    "home": "Deportivo Pereira",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-22",
+    "home": "Santa Fe",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-23",
+    "home": "Alianza Valledupar",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-23",
+    "home": "Atlético Nacional",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-23",
+    "home": "Águilas Doradas",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-24",
+    "home": "Deportes Tolima",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-24",
+    "home": "Deportivo Cali",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-26",
+    "home": "Junior",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-28",
+    "home": "Atlético Bucaramanga",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-29",
+    "home": "Deportivo Pasto",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-29",
+    "home": "Independiente Medellín",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-30",
+    "home": "Millonarios",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-30",
+    "home": "Unión Magdalena",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-30",
+    "home": "América de Cali",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-31",
+    "home": "La Equidad",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-01",
+    "home": "Llaneros",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-01",
+    "home": "Boyacá Chicó",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 4,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-01",
+    "home": "Envigado F. C.",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-04",
+    "home": "Alianza Valledupar",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-04",
+    "home": "Santa Fe",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-05",
+    "home": "Atlético Nacional",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-05",
+    "home": "Deportivo Cali",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-05",
+    "home": "Once Caldas",
+    "away": "América de Cali",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-05",
+    "home": "Deportes Tolima",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-06",
+    "home": "Deportivo Pereira",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-06",
+    "home": "Fortaleza CEIF",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-06",
+    "home": "Junior",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-06",
+    "home": "Águilas Doradas",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-10",
+    "home": "La Equidad",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-11",
+    "home": "Llaneros",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Parque Estadio Olaya Herrera",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-11",
+    "home": "Deportivo Cali",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-12",
+    "home": "Envigado F. C.",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-12",
+    "home": "Unión Magdalena",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-12",
+    "home": "Deportivo Pasto",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-12",
+    "home": "Boyacá Chicó",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-13",
+    "home": "Millonarios",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-13",
+    "home": "Atlético Bucaramanga",
+    "away": "Fortaleza CEIF",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-15",
+    "home": "Independiente Medellín",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-14",
+    "home": "Santa Fe",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-15",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-15",
+    "home": "Deportivo Pereira",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-15",
+    "home": "Deportes Tolima",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-16",
+    "home": "Águilas Doradas",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-16",
+    "home": "Once Caldas",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-16",
+    "home": "Atlético Nacional",
+    "away": "Boyacá Chicó",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-16",
+    "home": "América de Cali",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-17",
+    "home": "Atlético Bucaramanga",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-17",
+    "home": "Fortaleza CEIF",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-19",
+    "home": "La Equidad",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-19",
+    "home": "Junior",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-19",
+    "home": "Independiente Medellín",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-20",
+    "home": "Envigado F. C.",
+    "away": "Deportes Tolima",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-20",
+    "home": "Unión Magdalena",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-20",
+    "home": "Deportivo Cali",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-21",
+    "home": "Boyacá Chicó",
+    "away": "Fortaleza CEIF",
+    "hg": 0,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-21",
+    "home": "Deportivo Pasto",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-30",
+    "home": "Llaneros",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-08",
+    "home": "Millonarios",
+    "away": "Deportivo Pereira",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-27",
+    "home": "Once Caldas",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-26",
+    "home": "Envigado F. C.",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-26",
+    "home": "Alianza Valledupar",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-26",
+    "home": "Deportes Tolima",
+    "away": "La Equidad",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-26",
+    "home": "Deportivo Pereira",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-27",
+    "home": "Santa Fe",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-27",
+    "home": "Fortaleza CEIF",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-27",
+    "home": "América de Cali",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-27",
+    "home": "Atlético Bucaramanga",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-04-29",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Pasto",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-26",
+    "home": "Millonarios",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-02",
+    "home": "La Equidad",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-03",
+    "home": "Llaneros",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-03",
+    "home": "Deportivo Cali",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-03",
+    "home": "Junior",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-04",
+    "home": "Deportivo Pasto",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-04",
+    "home": "Independiente Medellín",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-04",
+    "home": "Unión Magdalena",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-04",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Pereira",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-05",
+    "home": "Boyacá Chicó",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-03-27",
+    "home": "América de Cali",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-09",
+    "home": "Deportes Tolima",
+    "away": "Unión Magdalena",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-09",
+    "home": "Atlético Bucaramanga",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-10",
+    "home": "Envigado F. C.",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-10",
+    "home": "Fortaleza CEIF",
+    "away": "La Equidad",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-10",
+    "home": "Santa Fe",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-11",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-11",
+    "home": "Atlético Nacional",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-11",
+    "home": "Once Caldas",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-13",
+    "home": "Deportivo Pereira",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-16",
+    "home": "Junior",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-16",
+    "home": "Millonarios",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-17",
+    "home": "La Equidad",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 4,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-17",
+    "home": "Deportivo Cali",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-17",
+    "home": "Boyacá Chicó",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-18",
+    "home": "Águilas Doradas",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-18",
+    "home": "Deportivo Pasto",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-18",
+    "home": "Unión Magdalena",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-19",
+    "home": "Llaneros",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-19",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-23",
+    "home": "Deportivo Pereira",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-24",
+    "home": "Envigado F. C.",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-24",
+    "home": "Fortaleza CEIF",
+    "away": "Unión Magdalena",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Atlético Nacional",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "América de Cali",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Millonarios",
+    "away": "Boyacá Chicó",
+    "hg": 4,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Alianza Valledupar",
+    "away": "Santa Fe",
+    "hg": 6,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Once Caldas",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-25",
+    "home": "Deportes Tolima",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-05-31",
+    "home": "Junior",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-04",
+    "home": "Deportes Tolima",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Manuel Murillo Toro",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-07",
+    "home": "Deportes Tolima",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-11",
+    "home": "Independiente Medellín",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-15",
+    "home": "Independiente Medellín",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-19",
+    "home": "Deportes Tolima",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-06-01",
+    "home": "Santa Fe",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-06-05",
+    "home": "Once Caldas",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-06-08",
+    "home": "Atlético Nacional",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-06-11",
+    "home": "Millonarios",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-06-11",
+    "home": "Santa Fe",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "16 de junio",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-06-19",
+    "home": "Once Caldas",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-02-28",
+    "home": "Envigado F. C.",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 7,
+    "venue": null,
+    "round": "Tripletes o más"
+   }
+  ],
+  "top_scorers": [
+   {
+    "player": "Hugo Rodallega",
+    "team": "Santa Fe",
+    "goles": 16,
+    "played": 26
+   },
+   {
+    "player": "Dayro Moreno",
+    "team": "Once Caldas",
+    "goles": 11,
+    "played": 26
+   },
+   {
+    "player": "Gonzalo Lencina",
+    "team": "Deportes Tolima",
+    "goles": 10,
+    "played": 24
+   },
+   {
+    "player": "Edwin Cardona",
+    "team": "Atlético Nacional",
+    "goles": 9,
+    "played": 16
+   },
+   {
+    "player": "Alfredo Morelos",
+    "team": "Atlético Nacional",
+    "goles": 8,
+    "played": 23
+   },
+   {
+    "player": "Jairo Molina",
+    "team": "Boyacá Chicó",
+    "goles": 7,
+    "played": 18
+   },
+   {
+    "player": "Rodrigo Holgado",
+    "team": "América de Cali",
+    "goles": 7,
+    "played": 19
+   },
+   {
+    "player": "Duván Vergara",
+    "team": "América de Cali",
+    "goles": 7,
+    "played": 22
+   },
+   {
+    "player": "Leonardo Castro",
+    "team": "Millonarios",
+    "goles": 6,
+    "played": 10
+   },
+   {
+    "player": "Radamel Falcao",
+    "team": "Millonarios",
+    "goles": 6,
+    "played": 12
+   }
+  ],
+  "top_assists": [
+   {
+    "player": "Alfredo Morelos",
+    "team": "Atlético Nacional",
+    "asistencias": 8,
+    "played": 23
+   },
+   {
+    "player": "Edwin Cardona",
+    "team": "Atlético Nacional",
+    "asistencias": 6,
+    "played": 16
+   },
+   {
+    "player": "Bryan Urueña",
+    "team": "Llaneros",
+    "asistencias": 6,
+    "played": 20
+   },
+   {
+    "player": "Santiago Mosquera",
+    "team": "Santa Fe",
+    "asistencias": 6,
+    "played": 22
+   },
+   {
+    "player": "Omar Fernández",
+    "team": "Santa Fe",
+    "asistencias": 6,
+    "played": 25
+   },
+   {
+    "player": "Marcos Mina",
+    "team": "América de Cali",
+    "asistencias": 5,
+    "played": 17
+   },
+   {
+    "player": "Bryan Rovira",
+    "team": "Deportes Tolima",
+    "asistencias": 5,
+    "played": 20
+   },
+   {
+    "player": "Mateo Zuleta",
+    "team": "Once Caldas",
+    "asistencias": 5,
+    "played": 22
+   },
+   {
+    "player": "Andrés Sarmiento",
+    "team": "Atlético Nacional",
+    "asistencias": 4,
+    "played": 16
+   },
+   {
+    "player": "Darwin Quintero",
+    "team": "Deportivo Pereira",
+    "asistencias": 4,
+    "played": 16
+   }
+  ],
+  "finals": {
+   "legs": [
+    {
+     "date": "2025-06-24",
+     "home": "Santa Fe",
+     "away": "Independiente Medellín",
+     "hg": 0,
+     "ag": 0,
+     "score_text": "0:0",
+     "venue": "Estadio Nemesio Camacho El Campín , Bogotá"
+    },
+    {
+     "date": "2025-06-29",
+     "home": "Independiente Medellín",
+     "away": "Santa Fe",
+     "hg": 1,
+     "ag": 2,
+     "score_text": "1:2 (1:1) (Global 1:2 )",
+     "venue": "Estadio Atanasio Girardot , Medellín"
+    }
+   ],
+   "aggregate": {
+    "Santa Fe": 2,
+    "Independiente Medellín": 1
+   },
+   "winner": "Santa Fe",
+   "tied": false
+  }
+ },
+ "2025-F": {
+  "key": "2025-F",
+  "name": "Finalización 2025",
+  "year": 2025,
+  "teams": [
+   {
+    "name": "Águilas Doradas",
+    "coach": "Jonathan Risueño",
+    "city": "Rionegro",
+    "stadium": "Alberto Grisales",
+    "capacity": "14 000"
+   },
+   {
+    "name": "Alianza Valledupar",
+    "coach": "Hubert Bodhert",
+    "city": "Valledupar",
+    "stadium": "Armando Maestre Pavajeau",
+    "capacity": "11 500"
+   },
+   {
+    "name": "América de Cali",
+    "coach": "David González",
+    "city": "Cali",
+    "stadium": "Olímpico Pascual Guerrero",
+    "capacity": "37 899"
+   },
+   {
+    "name": "Atlético Bucaramanga",
+    "coach": "Leonel Álvarez",
+    "city": "Bucaramanga",
+    "stadium": "Américo Montanini",
+    "capacity": "25 000"
+   },
+   {
+    "name": "Atlético Nacional",
+    "coach": "Diego Arias",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Boyacá Chicó",
+    "coach": "Flabio Torres",
+    "city": "Tunja",
+    "stadium": "La Independencia",
+    "capacity": "20 630"
+   },
+   {
+    "name": "Deportes Tolima",
+    "coach": "Lucas González",
+    "city": "Ibagué",
+    "stadium": "Manuel Murillo Toro",
+    "capacity": "28 100"
+   },
+   {
+    "name": "Deportivo Cali",
+    "coach": "Alberto Gamero",
+    "city": "Palmira",
+    "stadium": "Deportivo Cali",
+    "capacity": "44 000"
+   },
+   {
+    "name": "Deportivo Pasto",
+    "coach": "René Rosero (E)",
+    "city": "Pasto",
+    "stadium": "Departamental Libertad",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Deportivo Pereira",
+    "coach": "Cristian Galíndez (E)",
+    "city": "Pereira Armenia",
+    "stadium": "Hernán Ramírez Villegas Centenario de Armenia",
+    "capacity": "30 290 20 716"
+   },
+   {
+    "name": "Envigado F. C.",
+    "coach": "Andrés Orozco",
+    "city": "Envigado",
+    "stadium": "Polideportivo Sur",
+    "capacity": "14 000"
+   },
+   {
+    "name": "Fortaleza CEIF",
+    "coach": "Sebastián Oliveros",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Independiente Medellín",
+    "coach": "Alejandro Restrepo",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Junior",
+    "coach": "Alfredo Arias",
+    "city": "Barranquilla",
+    "stadium": "Metropolitano Roberto Meléndez",
+    "capacity": "46 690"
+   },
+   {
+    "name": "La Equidad",
+    "coach": "Daniel Gómez (E)",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Llaneros",
+    "coach": "José Luis García",
+    "city": "Villavicencio",
+    "stadium": "Bello Horizonte - Rey Pelé",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Millonarios",
+    "coach": "Hernán Torres",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Once Caldas",
+    "coach": "Hernán Darío Herrera",
+    "city": "Manizales",
+    "stadium": "Palogrande",
+    "capacity": "28 678"
+   },
+   {
+    "name": "Santa Fe",
+    "coach": "Francisco López (E) Grigori Méndez (E)",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Unión Magdalena",
+    "coach": "Carlos Silva",
+    "city": "Santa Marta",
+    "stadium": "Sierra Nevada",
+    "capacity": "16 000"
+   }
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Independiente Medellín",
+    "points": 40,
+    "played": 20,
+    "wins": 12,
+    "draws": 4,
+    "losses": 4,
+    "goals_for": 46,
+    "goals_against": 28,
+    "goal_diff": 18
+   },
+   {
+    "pos": 2,
+    "team": "Deportes Tolima",
+    "points": 38,
+    "played": 20,
+    "wins": 12,
+    "draws": 2,
+    "losses": 6,
+    "goals_for": 29,
+    "goals_against": 17,
+    "goal_diff": 12
+   },
+   {
+    "pos": 3,
+    "team": "Atlético Nacional",
+    "points": 37,
+    "played": 20,
+    "wins": 10,
+    "draws": 7,
+    "losses": 3,
+    "goals_for": 38,
+    "goals_against": 24,
+    "goal_diff": 14
+   },
+   {
+    "pos": 4,
+    "team": "Atlético Bucaramanga",
+    "points": 37,
+    "played": 20,
+    "wins": 11,
+    "draws": 4,
+    "losses": 5,
+    "goals_for": 31,
+    "goals_against": 20,
+    "goal_diff": 11
+   },
+   {
+    "pos": 5,
+    "team": "Junior",
+    "points": 35,
+    "played": 20,
+    "wins": 10,
+    "draws": 5,
+    "losses": 5,
+    "goals_for": 35,
+    "goals_against": 25,
+    "goal_diff": 10
+   },
+   {
+    "pos": 6,
+    "team": "Fortaleza CEIF",
+    "points": 35,
+    "played": 20,
+    "wins": 9,
+    "draws": 8,
+    "losses": 3,
+    "goals_for": 25,
+    "goals_against": 19,
+    "goal_diff": 6
+   },
+   {
+    "pos": 7,
+    "team": "Santa Fe",
+    "points": 31,
+    "played": 20,
+    "wins": 8,
+    "draws": 7,
+    "losses": 5,
+    "goals_for": 21,
+    "goals_against": 17,
+    "goal_diff": 4
+   },
+   {
+    "pos": 8,
+    "team": "América de Cali",
+    "points": 29,
+    "played": 20,
+    "wins": 8,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 23,
+    "goals_against": 19,
+    "goal_diff": 4
+   },
+   {
+    "pos": 9,
+    "team": "Alianza Valledupar",
+    "points": 29,
+    "played": 20,
+    "wins": 8,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 24,
+    "goals_against": 22,
+    "goal_diff": 2
+   },
+   {
+    "pos": 10,
+    "team": "Águilas Doradas",
+    "points": 27,
+    "played": 20,
+    "wins": 7,
+    "draws": 6,
+    "losses": 7,
+    "goals_for": 29,
+    "goals_against": 27,
+    "goal_diff": 2
+   },
+   {
+    "pos": 11,
+    "team": "Once Caldas",
+    "points": 27,
+    "played": 20,
+    "wins": 7,
+    "draws": 6,
+    "losses": 7,
+    "goals_for": 21,
+    "goals_against": 24,
+    "goal_diff": -3
+   },
+   {
+    "pos": 12,
+    "team": "Millonarios",
+    "points": 26,
+    "played": 20,
+    "wins": 7,
+    "draws": 5,
+    "losses": 8,
+    "goals_for": 23,
+    "goals_against": 26,
+    "goal_diff": -3
+   },
+   {
+    "pos": 13,
+    "team": "Llaneros",
+    "points": 25,
+    "played": 20,
+    "wins": 7,
+    "draws": 4,
+    "losses": 9,
+    "goals_for": 17,
+    "goals_against": 25,
+    "goal_diff": -8
+   },
+   {
+    "pos": 14,
+    "team": "Deportivo Cali",
+    "points": 21,
+    "played": 20,
+    "wins": 5,
+    "draws": 6,
+    "losses": 9,
+    "goals_for": 22,
+    "goals_against": 28,
+    "goal_diff": -6
+   },
+   {
+    "pos": 15,
+    "team": "Unión Magdalena",
+    "points": 21,
+    "played": 20,
+    "wins": 6,
+    "draws": 3,
+    "losses": 11,
+    "goals_for": 22,
+    "goals_against": 32,
+    "goal_diff": -10
+   },
+   {
+    "pos": 16,
+    "team": "Envigado F. C.",
+    "points": 20,
+    "played": 20,
+    "wins": 4,
+    "draws": 8,
+    "losses": 8,
+    "goals_for": 18,
+    "goals_against": 22,
+    "goal_diff": -4
+   },
+   {
+    "pos": 17,
+    "team": "Deportivo Pasto",
+    "points": 19,
+    "played": 20,
+    "wins": 4,
+    "draws": 7,
+    "losses": 9,
+    "goals_for": 26,
+    "goals_against": 28,
+    "goal_diff": -2
+   },
+   {
+    "pos": 18,
+    "team": "Deportivo Pereira",
+    "points": 18,
+    "played": 20,
+    "wins": 4,
+    "draws": 6,
+    "losses": 10,
+    "goals_for": 19,
+    "goals_against": 36,
+    "goal_diff": -17
+   },
+   {
+    "pos": 19,
+    "team": "Boyacá Chicó",
+    "points": 16,
+    "played": 20,
+    "wins": 3,
+    "draws": 7,
+    "losses": 10,
+    "goals_for": 14,
+    "goals_against": 29,
+    "goal_diff": -15
+   },
+   {
+    "pos": 20,
+    "team": "La Equidad",
+    "points": 14,
+    "played": 20,
+    "wins": 3,
+    "draws": 5,
+    "losses": 12,
+    "goals_for": 14,
+    "goals_against": 29,
+    "goal_diff": -15
+   }
+  ],
+  "matches": [
+   {
+    "date": "2025-07-11",
+    "home": "Llaneros",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-11",
+    "home": "Once Caldas",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-12",
+    "home": "Deportivo Pasto",
+    "away": "Deportes Tolima",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-12",
+    "home": "Envigado F. C.",
+    "away": "Fortaleza CEIF",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-12",
+    "home": "Atlético Bucaramanga",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-12",
+    "home": "Deportivo Cali",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-13",
+    "home": "Independiente Medellín",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-13",
+    "home": "Deportivo Pereira",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-13",
+    "home": "La Equidad",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-20",
+    "home": "Millonarios",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-18",
+    "home": "Unión Magdalena",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-18",
+    "home": "Deportes Tolima",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-19",
+    "home": "Águilas Doradas",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-19",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-19",
+    "home": "Atlético Nacional",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-19",
+    "home": "Boyacá Chicó",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-20",
+    "home": "Envigado F. C.",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-20",
+    "home": "Fortaleza CEIF",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-10",
+    "home": "Millonarios",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-16",
+    "home": "América de Cali",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-22",
+    "home": "Alianza Valledupar",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-22",
+    "home": "Santa Fe",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-22",
+    "home": "Deportivo Pereira",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-23",
+    "home": "Llaneros",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-23",
+    "home": "Junior",
+    "away": "Unión Magdalena",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-23",
+    "home": "La Equidad",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-24",
+    "home": "Independiente Medellín",
+    "away": "Envigado F. C.",
+    "hg": 3,
+    "ag": 4,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-24",
+    "home": "Deportivo Cali",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-09",
+    "home": "Atlético Bucaramanga",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-24",
+    "home": "Deportivo Pasto",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-25",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-25",
+    "home": "Atlético Nacional",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-26",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-26",
+    "home": "Once Caldas",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-26",
+    "home": "América de Cali",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-27",
+    "home": "Envigado F. C.",
+    "away": "La Equidad",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-27",
+    "home": "Unión Magdalena",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-27",
+    "home": "Fortaleza CEIF",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-28",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-07-28",
+    "home": "Millonarios",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-01",
+    "home": "La Equidad",
+    "away": "Unión Magdalena",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-02",
+    "home": "Deportivo Cali",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-02",
+    "home": "Junior",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-02",
+    "home": "Deportes Tolima",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-02",
+    "home": "Santa Fe",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-03",
+    "home": "Deportivo Pereira",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-03",
+    "home": "Alianza Valledupar",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-03",
+    "home": "Independiente Medellín",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-03",
+    "home": "Águilas Doradas",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-14",
+    "home": "Deportivo Pasto",
+    "away": "Envigado F. C.",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-07",
+    "home": "Unión Magdalena",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-08",
+    "home": "Atlético Nacional",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-08",
+    "home": "Millonarios",
+    "away": "Deportivo Cali",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-09",
+    "home": "Once Caldas",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-09",
+    "home": "América de Cali",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-09",
+    "home": "Atlético Bucaramanga",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-10",
+    "home": "Envigado F. C.",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-10",
+    "home": "Fortaleza CEIF",
+    "away": "Deportivo Pereira",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-10",
+    "home": "Llaneros",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-11",
+    "home": "Boyacá Chicó",
+    "away": "La Equidad",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-13",
+    "home": "Deportivo Cali",
+    "away": "Unión Magdalena",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-14",
+    "home": "Deportivo Pereira",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-15",
+    "home": "Alianza Valledupar",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-16",
+    "home": "La Equidad",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-16",
+    "home": "Águilas Doradas",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-16",
+    "home": "Atlético Nacional",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-17",
+    "home": "Deportes Tolima",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-18",
+    "home": "Junior",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-18",
+    "home": "Deportivo Pasto",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-19",
+    "home": "Santa Fe",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-22",
+    "home": "Llaneros",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-23",
+    "home": "Independiente Medellín",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-23",
+    "home": "Envigado F. C.",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-23",
+    "home": "Fortaleza CEIF",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-23",
+    "home": "Millonarios",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-24",
+    "home": "Once Caldas",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-24",
+    "home": "Unión Magdalena",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-24",
+    "home": "América de Cali",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-24",
+    "home": "Atlético Bucaramanga",
+    "away": "Águilas Doradas",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-25",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-29",
+    "home": "Junior",
+    "away": "Llaneros",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-29",
+    "home": "Águilas Doradas",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-30",
+    "home": "Boyacá Chicó",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-30",
+    "home": "Deportivo Pereira",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-30",
+    "home": "Deportivo Cali",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-31",
+    "home": "Atlético Nacional",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-31",
+    "home": "Alianza Valledupar",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-31",
+    "home": "Deportes Tolima",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-08-31",
+    "home": "La Equidad",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-01",
+    "home": "Santa Fe",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-05",
+    "home": "Deportivo Pasto",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-05",
+    "home": "Once Caldas",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-06",
+    "home": "Atlético Bucaramanga",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-06",
+    "home": "Llaneros",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-06",
+    "home": "Unión Magdalena",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-06",
+    "home": "Millonarios",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-07",
+    "home": "Envigado F. C.",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-07",
+    "home": "América de Cali",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-07",
+    "home": "Independiente Medellín",
+    "away": "Atlético Nacional",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-07",
+    "home": "Fortaleza CEIF",
+    "away": "La Equidad",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-12",
+    "home": "Junior",
+    "away": "La Equidad",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-13",
+    "home": "Fortaleza CEIF",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-13",
+    "home": "Alianza Valledupar",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-13",
+    "home": "Once Caldas",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-13",
+    "home": "Atlético Nacional",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-14",
+    "home": "Santa Fe",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-14",
+    "home": "Deportivo Cali",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-14",
+    "home": "Deportivo Pereira",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-14",
+    "home": "Deportes Tolima",
+    "away": "Boyacá Chicó",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-08",
+    "home": "Águilas Doradas",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-19",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-19",
+    "home": "América de Cali",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-20",
+    "home": "Envigado F. C.",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-20",
+    "home": "Llaneros",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-20",
+    "home": "Deportivo Pasto",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-20",
+    "home": "La Equidad",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 4,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-21",
+    "home": "Millonarios",
+    "away": "Fortaleza CEIF",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-21",
+    "home": "Unión Magdalena",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-21",
+    "home": "Independiente Medellín",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-21",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-26",
+    "home": "Once Caldas",
+    "away": "Boyacá Chicó",
+    "hg": 5,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-26",
+    "home": "Fortaleza CEIF",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-27",
+    "home": "Deportivo Pereira",
+    "away": "Unión Magdalena",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-27",
+    "home": "Alianza Valledupar",
+    "away": "Llaneros",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-27",
+    "home": "Deportes Tolima",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-27",
+    "home": "Atlético Nacional",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-28",
+    "home": "América de Cali",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-28",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Cali",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-28",
+    "home": "Santa Fe",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-09-28",
+    "home": "Junior",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-03",
+    "home": "Deportivo Cali",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-04",
+    "home": "Envigado F. C.",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-04",
+    "home": "Unión Magdalena",
+    "away": "Águilas Doradas",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-04",
+    "home": "Llaneros",
+    "away": "Fortaleza CEIF",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-05",
+    "home": "Deportivo Pasto",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-05",
+    "home": "Junior",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-05",
+    "home": "Boyacá Chicó",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-06",
+    "home": "La Equidad",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-07",
+    "home": "Millonarios",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-20",
+    "home": "Independiente Medellín",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-11",
+    "home": "Deportes Tolima",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-11",
+    "home": "América de Cali",
+    "away": "La Equidad",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-12",
+    "home": "Santa Fe",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-12",
+    "home": "Alianza Valledupar",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-12",
+    "home": "Atlético Bucaramanga",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-12",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-13",
+    "home": "Once Caldas",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 5,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-13",
+    "home": "Fortaleza CEIF",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-14",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-15",
+    "home": "Deportivo Pereira",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-17",
+    "home": "Independiente Medellín",
+    "away": "Fortaleza CEIF",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-17",
+    "home": "Unión Magdalena",
+    "away": "Envigado F. C.",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-17",
+    "home": "Boyacá Chicó",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-18",
+    "home": "Deportivo Pasto",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-18",
+    "home": "Águilas Doradas",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-18",
+    "home": "Junior",
+    "away": "Deportivo Pereira",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-18",
+    "home": "Deportivo Cali",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-19",
+    "home": "Llaneros",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-20",
+    "home": "La Equidad",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-21",
+    "home": "Millonarios",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-24",
+    "home": "Alianza Valledupar",
+    "away": "La Equidad",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-24",
+    "home": "Fortaleza CEIF",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-24",
+    "home": "Deportivo Pereira",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 5,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-24",
+    "home": "América de Cali",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Francisco Rivera Escobar",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-25",
+    "home": "Envigado F. C.",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-25",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-25",
+    "home": "Atlético Bucaramanga",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-25",
+    "home": "Santa Fe",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-25",
+    "home": "Once Caldas",
+    "away": "Unión Magdalena",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-26",
+    "home": "Atlético Nacional",
+    "away": "Independiente Medellín",
+    "hg": 5,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-27",
+    "home": "Deportivo Pasto",
+    "away": "Deportivo Pereira",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-28",
+    "home": "Águilas Doradas",
+    "away": "Envigado F. C.",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-28",
+    "home": "Deportivo Cali",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-29",
+    "home": "La Equidad",
+    "away": "Fortaleza CEIF",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-29",
+    "home": "Junior",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-29",
+    "home": "Independiente Medellín",
+    "away": "Atlético Bucaramanga",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-29",
+    "home": "Millonarios",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-30",
+    "home": "Unión Magdalena",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-10-30",
+    "home": "Llaneros",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-06",
+    "home": "Boyacá Chicó",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-07",
+    "home": "Envigado F. C.",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Polideportivo Sur",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-07",
+    "home": "Deportivo Pereira",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 4,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-07",
+    "home": "Deportes Tolima",
+    "away": "Llaneros",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-08",
+    "home": "Fortaleza CEIF",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-08",
+    "home": "Atlético Nacional",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-08",
+    "home": "Atlético Bucaramanga",
+    "away": "La Equidad",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-09",
+    "home": "Once Caldas",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-09",
+    "home": "Alianza Valledupar",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-09",
+    "home": "América de Cali",
+    "away": "Unión Magdalena",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-09",
+    "home": "Santa Fe",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-12",
+    "home": "La Equidad",
+    "away": "Deportivo Pereira",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-12",
+    "home": "Boyacá Chicó",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Independiente Medellín",
+    "away": "América de Cali",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Llaneros",
+    "away": "Envigado F. C.",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Santa Fe",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Deportivo Pasto",
+    "away": "Atlético Bucaramanga",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Águilas Doradas",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Alberto Grisales",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Junior",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Unión Magdalena",
+    "away": "Fortaleza CEIF",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Sierra Nevada",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-13",
+    "home": "Deportivo Cali",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2025-11-19",
+    "home": "Junior",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-11-19",
+    "home": "Independiente Medellín",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 0,
+    "venue": "23 de noviembre",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-11-26",
+    "home": "Atlético Nacional",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-11-30",
+    "home": "Junior",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-11-30",
+    "home": "Atlético Nacional",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 1,
+    "venue": "4 de diciembre",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-12-08",
+    "home": "Independiente Medellín",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2025-11-18",
+    "home": "Fortaleza CEIF",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-11-22",
+    "home": "Santa Fe",
+    "away": "Fortaleza CEIF",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-11-25",
+    "home": "Santa Fe",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-11-29",
+    "home": "Deportes Tolima",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-11-29",
+    "home": "Fortaleza CEIF",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "3 de diciembre",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-12-08",
+    "home": "Deportes Tolima",
+    "away": "Fortaleza CEIF",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2025-07-24",
+    "home": "Independiente Medellín",
+    "away": "Envigado F. C.",
+    "hg": 3,
+    "ag": 4,
+    "venue": null,
+    "round": "Tripletes o más"
+   },
+   {
+    "date": "2025-09-21",
+    "home": "Millonarios",
+    "away": "Fortaleza CEIF",
+    "hg": 3,
+    "ag": 2,
+    "venue": null,
+    "round": "Tripletes o más"
+   },
+   {
+    "date": "2025-11-22",
+    "home": "Santa Fe",
+    "away": "Fortaleza CEIF",
+    "hg": 3,
+    "ag": 0,
+    "venue": null,
+    "round": "Tripletes o más"
+   }
+  ],
+  "top_scorers": [
+   {
+    "player": "Francisco Fydriszewski",
+    "team": "Independiente Medellín",
+    "goles": 12,
+    "played": 21
+   },
+   {
+    "player": "Luciano Pons",
+    "team": "Atlético Bucaramanga",
+    "goles": 12,
+    "played": 23
+   },
+   {
+    "player": "Carlos Lucumí",
+    "team": "Alianza Valledupar",
+    "goles": 10,
+    "played": 15
+   },
+   {
+    "player": "Brayan León",
+    "team": "Independiente Medellín",
+    "goles": 10,
+    "played": 19
+   },
+   {
+    "player": "Yoshan Valois",
+    "team": "Deportivo Pasto",
+    "goles": 10,
+    "played": 19
+   },
+   {
+    "player": "Alfredo Morelos",
+    "team": "Atlético Nacional",
+    "goles": 8,
+    "played": 23
+   },
+   {
+    "player": "José Enamorado",
+    "team": "Junior",
+    "goles": 8,
+    "played": 25
+   },
+   {
+    "player": "Hugo Rodallega",
+    "team": "Santa Fe",
+    "goles": 7,
+    "played": 17
+   },
+   {
+    "player": "Jefry Zapata",
+    "team": "Once Caldas",
+    "goles": 7,
+    "played": 17
+   },
+   {
+    "player": "Jairo Molina",
+    "team": "Boyacá Chicó",
+    "goles": 7,
+    "played": 19
+   }
+  ],
+  "top_assists": [
+   {
+    "player": "Matías Ramírez",
+    "team": "Águilas Doradas",
+    "asistencias": 6,
+    "played": 16
+   },
+   {
+    "player": "Fabián Sambueza",
+    "team": "Atlético Bucaramanga",
+    "asistencias": 6,
+    "played": 23
+   },
+   {
+    "player": "Guillermo Paiva",
+    "team": "Junior",
+    "asistencias": 6,
+    "played": 25
+   },
+   {
+    "player": "Yimmi Chará",
+    "team": "Junior",
+    "asistencias": 6,
+    "played": 27
+   },
+   {
+    "player": "Brayan León",
+    "team": "Independiente Medellín",
+    "asistencias": 5,
+    "played": 19
+   },
+   {
+    "player": "Luis Felipe Gómez",
+    "team": "Once Caldas",
+    "asistencias": 5,
+    "played": 17
+   },
+   {
+    "player": "Julián Angulo",
+    "team": "Llaneros",
+    "asistencias": 5,
+    "played": 18
+   },
+   {
+    "player": "Kevin Pérez",
+    "team": "Deportes Tolima",
+    "asistencias": 5,
+    "played": 23
+   },
+   {
+    "player": "Edwin Cardona",
+    "team": "Atlético Nacional",
+    "asistencias": 5,
+    "played": 25
+   },
+   {
+    "player": "Juan David Valencia",
+    "team": "La Equidad",
+    "asistencias": 4,
+    "played": 13
+   }
+  ],
+  "finals": {
+   "legs": [
+    {
+     "date": "2025-12-12",
+     "home": "Junior",
+     "away": "Deportes Tolima",
+     "hg": 3,
+     "ag": 0,
+     "score_text": "3:0 (3:0)",
+     "venue": "Estadio Metropolitano Roberto Meléndez , Barranquilla"
+    },
+    {
+     "date": "2025-12-16",
+     "home": "Deportes Tolima",
+     "away": "Junior",
+     "hg": 0,
+     "ag": 1,
+     "score_text": "0:1 (0:1) (Global 0:4 )",
+     "venue": "Estadio Manuel Murillo Toro , Ibagué"
+    }
+   ],
+   "aggregate": {
+    "Junior": 4,
+    "Deportes Tolima": 0
+   },
+   "winner": "Junior",
+   "tied": false
+  }
+ },
+ "2026-A": {
+  "key": "2026-A",
+  "name": "Apertura 2026",
+  "year": 2026,
+  "teams": [
+   {
+    "name": "Águilas Doradas",
+    "coach": "Juan David Niño",
+    "city": "Medellín",
+    "stadium": "Cincuentenario",
+    "capacity": "4000"
+   },
+   {
+    "name": "Alianza Valledupar",
+    "coach": "Camilo Ayala",
+    "city": "Valledupar",
+    "stadium": "Armando Maestre Pavajeau",
+    "capacity": "11 500"
+   },
+   {
+    "name": "América de Cali",
+    "coach": "David González",
+    "city": "Cali",
+    "stadium": "Olímpico Pascual Guerrero",
+    "capacity": "37 899"
+   },
+   {
+    "name": "Atlético Bucaramanga",
+    "coach": "Wilbert Perea (E)",
+    "city": "Bucaramanga",
+    "stadium": "Américo Montanini",
+    "capacity": "25 000"
+   },
+   {
+    "name": "Atlético Nacional",
+    "coach": "Diego Arias",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Boyacá Chicó",
+    "coach": "Jhon Jaime Gómez (E)",
+    "city": "Tunja",
+    "stadium": "La Independencia",
+    "capacity": "20 630"
+   },
+   {
+    "name": "Cúcuta Deportivo",
+    "coach": "Richard Páez",
+    "city": "Cúcuta",
+    "stadium": "General Santander",
+    "capacity": "42 000"
+   },
+   {
+    "name": "Deportes Tolima",
+    "coach": "Lucas González",
+    "city": "Ibagué",
+    "stadium": "Manuel Murillo Toro",
+    "capacity": "28 100"
+   },
+   {
+    "name": "Deportivo Cali",
+    "coach": "Rafael Dudamel",
+    "city": "Palmira",
+    "stadium": "Deportivo Cali",
+    "capacity": "44 000"
+   },
+   {
+    "name": "Deportivo Pasto",
+    "coach": "Jonathan Risueño",
+    "city": "Pasto",
+    "stadium": "Departamental Libertad",
+    "capacity": "20 665"
+   },
+   {
+    "name": "Deportivo Pereira",
+    "coach": "Arturo Reyes",
+    "city": "Armenia Yopal",
+    "stadium": "Centenario de Armenia Santiago de las Atalayas",
+    "capacity": "20 716 10 000"
+   },
+   {
+    "name": "Fortaleza",
+    "coach": "Sebastián Oliveros",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Independiente Medellín",
+    "coach": "Sebastián Botero (E)",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Internacional de Bogotá",
+    "coach": "Ricardo Valiño",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Jaguares",
+    "coach": "Hubert Bodhert",
+    "city": "Montería",
+    "stadium": "Jaraguay",
+    "capacity": "12 000"
+   },
+   {
+    "name": "Junior",
+    "coach": "Alfredo Arias",
+    "city": "Barranquilla",
+    "stadium": "Metropolitano Roberto Meléndez Municipal Romelio Martínez",
+    "capacity": "46 690 8600"
+   },
+   {
+    "name": "Llaneros",
+    "coach": "José Luis García",
+    "city": "Villavicencio",
+    "stadium": "Bello Horizonte - Rey Pelé",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Millonarios",
+    "coach": "Fabián Bustos",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Once Caldas",
+    "coach": "Hernán Darío Herrera",
+    "city": "Manizales",
+    "stadium": "Palogrande",
+    "capacity": "28 678"
+   },
+   {
+    "name": "Santa Fe",
+    "coach": "Pablo Repetto",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   }
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Atlético Nacional",
+    "points": 40,
+    "played": 19,
+    "wins": 13,
+    "draws": 1,
+    "losses": 5,
+    "goals_for": 35,
+    "goals_against": 15,
+    "goal_diff": 20
+   },
+   {
+    "pos": 2,
+    "team": "Junior",
+    "points": 35,
+    "played": 19,
+    "wins": 11,
+    "draws": 2,
+    "losses": 6,
+    "goals_for": 31,
+    "goals_against": 24,
+    "goal_diff": 7
+   },
+   {
+    "pos": 3,
+    "team": "Deportivo Pasto",
+    "points": 34,
+    "played": 19,
+    "wins": 10,
+    "draws": 4,
+    "losses": 5,
+    "goals_for": 29,
+    "goals_against": 25,
+    "goal_diff": 4
+   },
+   {
+    "pos": 4,
+    "team": "América de Cali",
+    "points": 33,
+    "played": 19,
+    "wins": 10,
+    "draws": 3,
+    "losses": 6,
+    "goals_for": 25,
+    "goals_against": 15,
+    "goal_diff": 10
+   },
+   {
+    "pos": 5,
+    "team": "Once Caldas",
+    "points": 33,
+    "played": 19,
+    "wins": 8,
+    "draws": 9,
+    "losses": 2,
+    "goals_for": 31,
+    "goals_against": 22,
+    "goal_diff": 9
+   },
+   {
+    "pos": 6,
+    "team": "Deportes Tolima",
+    "points": 31,
+    "played": 19,
+    "wins": 8,
+    "draws": 7,
+    "losses": 4,
+    "goals_for": 27,
+    "goals_against": 17,
+    "goal_diff": 10
+   },
+   {
+    "pos": 7,
+    "team": "Santa Fe",
+    "points": 29,
+    "played": 19,
+    "wins": 7,
+    "draws": 8,
+    "losses": 4,
+    "goals_for": 29,
+    "goals_against": 22,
+    "goal_diff": 7
+   },
+   {
+    "pos": 8,
+    "team": "Internacional de Bogotá",
+    "points": 28,
+    "played": 19,
+    "wins": 7,
+    "draws": 7,
+    "losses": 5,
+    "goals_for": 26,
+    "goals_against": 26,
+    "goal_diff": 0
+   },
+   {
+    "pos": 9,
+    "team": "Deportivo Cali",
+    "points": 27,
+    "played": 19,
+    "wins": 7,
+    "draws": 6,
+    "losses": 6,
+    "goals_for": 20,
+    "goals_against": 16,
+    "goal_diff": 4
+   },
+   {
+    "pos": 10,
+    "team": "Millonarios",
+    "points": 26,
+    "played": 19,
+    "wins": 7,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 31,
+    "goals_against": 23,
+    "goal_diff": 8
+   },
+   {
+    "pos": 11,
+    "team": "Independiente Medellín",
+    "points": 26,
+    "played": 19,
+    "wins": 7,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 26,
+    "goals_against": 24,
+    "goal_diff": 2
+   },
+   {
+    "pos": 12,
+    "team": "Águilas Doradas",
+    "points": 26,
+    "played": 19,
+    "wins": 7,
+    "draws": 5,
+    "losses": 7,
+    "goals_for": 20,
+    "goals_against": 25,
+    "goal_diff": -5
+   },
+   {
+    "pos": 13,
+    "team": "Atlético Bucaramanga",
+    "points": 23,
+    "played": 19,
+    "wins": 5,
+    "draws": 8,
+    "losses": 6,
+    "goals_for": 26,
+    "goals_against": 20,
+    "goal_diff": 6
+   },
+   {
+    "pos": 14,
+    "team": "Llaneros",
+    "points": 22,
+    "played": 19,
+    "wins": 4,
+    "draws": 10,
+    "losses": 5,
+    "goals_for": 17,
+    "goals_against": 20,
+    "goal_diff": -3
+   },
+   {
+    "pos": 15,
+    "team": "Fortaleza",
+    "points": 22,
+    "played": 19,
+    "wins": 5,
+    "draws": 7,
+    "losses": 7,
+    "goals_for": 22,
+    "goals_against": 27,
+    "goal_diff": -5
+   },
+   {
+    "pos": 16,
+    "team": "Jaguares",
+    "points": 18,
+    "played": 19,
+    "wins": 5,
+    "draws": 3,
+    "losses": 11,
+    "goals_for": 20,
+    "goals_against": 33,
+    "goal_diff": -13
+   },
+   {
+    "pos": 17,
+    "team": "Alianza Valledupar",
+    "points": 17,
+    "played": 19,
+    "wins": 3,
+    "draws": 8,
+    "losses": 8,
+    "goals_for": 13,
+    "goals_against": 27,
+    "goal_diff": -14
+   },
+   {
+    "pos": 18,
+    "team": "Boyacá Chicó",
+    "points": 17,
+    "played": 19,
+    "wins": 5,
+    "draws": 2,
+    "losses": 12,
+    "goals_for": 15,
+    "goals_against": 32,
+    "goal_diff": -17
+   },
+   {
+    "pos": 19,
+    "team": "Cúcuta Deportivo",
+    "points": 16,
+    "played": 19,
+    "wins": 3,
+    "draws": 7,
+    "losses": 9,
+    "goals_for": 22,
+    "goals_against": 35,
+    "goal_diff": -13
+   },
+   {
+    "pos": 20,
+    "team": "Deportivo Pereira",
+    "points": 10,
+    "played": 19,
+    "wins": 1,
+    "draws": 7,
+    "losses": 11,
+    "goals_for": 15,
+    "goals_against": 32,
+    "goal_diff": -17
+   }
+  ],
+  "matches": [
+   {
+    "date": "2026-01-16",
+    "home": "Deportivo Pereira",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-16",
+    "home": "Fortaleza",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-17",
+    "home": "América de Cali",
+    "away": "Internacional de Bogotá",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-17",
+    "home": "Atlético Nacional",
+    "away": "Boyacá Chicó",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-17",
+    "home": "Atlético Bucaramanga",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-18",
+    "home": "Deportivo Pasto",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-18",
+    "home": "Jaguares",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-18",
+    "home": "Junior",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano Roberto Meléndez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-18",
+    "home": "Santa Fe",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-19",
+    "home": "Cúcuta Deportivo",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-23",
+    "home": "Internacional de Bogotá",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-23",
+    "home": "Deportes Tolima",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-24",
+    "home": "Deportivo Pereira",
+    "away": "Fortaleza",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-24",
+    "home": "Llaneros",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-24",
+    "home": "Deportivo Cali",
+    "away": "Independiente Medellín",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-24",
+    "home": "Boyacá Chicó",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-25",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-25",
+    "home": "Millonarios",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-25",
+    "home": "Once Caldas",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-06",
+    "home": "Atlético Nacional",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-27",
+    "home": "Cúcuta Deportivo",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-27",
+    "home": "Fortaleza",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-27",
+    "home": "Independiente Medellín",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-28",
+    "home": "Alianza Valledupar",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-28",
+    "home": "Santa Fe",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-28",
+    "home": "Deportivo Pasto",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-29",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-29",
+    "home": "Jaguares",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-29",
+    "home": "América de Cali",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-10",
+    "home": "Junior",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 4,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-31",
+    "home": "Cúcuta Deportivo",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 1,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-01-31",
+    "home": "Boyacá Chicó",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-01",
+    "home": "Atlético Bucaramanga",
+    "away": "Alianza Valledupar",
+    "hg": 5,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-01",
+    "home": "Deportivo Cali",
+    "away": "Deportivo Pasto",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-01",
+    "home": "Once Caldas",
+    "away": "Jaguares",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-01",
+    "home": "Millonarios",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-01",
+    "home": "Llaneros",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-02",
+    "home": "Internacional de Bogotá",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-02",
+    "home": "Deportivo Pereira",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-04",
+    "home": "Atlético Nacional",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-06",
+    "home": "Deportivo Pasto",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-06",
+    "home": "Independiente Medellín",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-07",
+    "home": "Águilas Doradas",
+    "away": "Cúcuta Deportivo",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-07",
+    "home": "Deportes Tolima",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-07",
+    "home": "Junior",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-08",
+    "home": "Alianza Valledupar",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-08",
+    "home": "Deportivo Cali",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-08",
+    "home": "Jaguares",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-25",
+    "home": "Santa Fe",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-25",
+    "home": "Fortaleza",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 2,
+    "venue": "22 de abril",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-10",
+    "home": "Cúcuta Deportivo",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 3,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-10",
+    "home": "Llaneros",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-10",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-11",
+    "home": "Millonarios",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-11",
+    "home": "Internacional de Bogotá",
+    "away": "Deportivo Cali",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-12",
+    "home": "Boyacá Chicó",
+    "away": "Jaguares",
+    "hg": 5,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-12",
+    "home": "Once Caldas",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-12",
+    "home": "Atlético Nacional",
+    "away": "Fortaleza",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-13",
+    "home": "América de Cali",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-06",
+    "home": "Deportivo Pereira",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-14",
+    "home": "Millonarios",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-14",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-14",
+    "home": "Deportivo Pasto",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-15",
+    "home": "Deportes Tolima",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-15",
+    "home": "Deportivo Cali",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-15",
+    "home": "Fortaleza",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-17",
+    "home": "Alianza Valledupar",
+    "away": "Cúcuta Deportivo",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-17",
+    "home": "Jaguares",
+    "away": "Santa Fe",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-18",
+    "home": "Junior",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-07",
+    "home": "Águilas Doradas",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-20",
+    "home": "Llaneros",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-20",
+    "home": "Deportivo Pereira",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Centenario de Armenia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-21",
+    "home": "Once Caldas",
+    "away": "Fortaleza",
+    "hg": 4,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-21",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-21",
+    "home": "Atlético Nacional",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-21",
+    "home": "Internacional de Bogotá",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-22",
+    "home": "Santa Fe",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-22",
+    "home": "Boyacá Chicó",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-22",
+    "home": "América de Cali",
+    "away": "Jaguares",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-23",
+    "home": "Cúcuta Deportivo",
+    "away": "Deportes Tolima",
+    "hg": 3,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-07",
+    "home": "Fortaleza",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-26",
+    "home": "Millonarios",
+    "away": "Deportivo Pereira",
+    "hg": 5,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-27",
+    "home": "Once Caldas",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-28",
+    "home": "Alianza Valledupar",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-28",
+    "home": "Jaguares",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-02-28",
+    "home": "Independiente Medellín",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-01",
+    "home": "Deportivo Pasto",
+    "away": "Cúcuta Deportivo",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-01",
+    "home": "Águilas Doradas",
+    "away": "Internacional de Bogotá",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-01",
+    "home": "Deportes Tolima",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-12",
+    "home": "Deportivo Cali",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-04",
+    "home": "Fortaleza",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-05",
+    "home": "Llaneros",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-05",
+    "home": "Junior",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-06",
+    "home": "Deportivo Cali",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-07",
+    "home": "Águilas Doradas",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-09",
+    "home": "Millonarios",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-09",
+    "home": "Deportivo Pasto",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-10",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Pereira",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-04",
+    "home": "Deportes Tolima",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-22",
+    "home": "Independiente Medellín",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-13",
+    "home": "Once Caldas",
+    "away": "Deportivo Pasto",
+    "hg": 4,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-13",
+    "home": "Atlético Nacional",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-14",
+    "home": "Internacional de Bogotá",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-14",
+    "home": "Cúcuta Deportivo",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-14",
+    "home": "Boyacá Chicó",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-14",
+    "home": "Santa Fe",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-15",
+    "home": "Deportivo Pereira",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-15",
+    "home": "América de Cali",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-15",
+    "home": "Jaguares",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-15",
+    "home": "Junior",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-17",
+    "home": "Llaneros",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-17",
+    "home": "Millonarios",
+    "away": "Atlético Nacional",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-18",
+    "home": "Deportivo Pasto",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-18",
+    "home": "Internacional de Bogotá",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-18",
+    "home": "Atlético Bucaramanga",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-18",
+    "home": "Deportivo Cali",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-19",
+    "home": "Alianza Valledupar",
+    "away": "Jaguares",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-19",
+    "home": "Deportes Tolima",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-19",
+    "home": "Independiente Medellín",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-20",
+    "home": "Águilas Doradas",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-21",
+    "home": "Once Caldas",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 4,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-21",
+    "home": "Atlético Nacional",
+    "away": "Internacional de Bogotá",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-22",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-23",
+    "home": "Boyacá Chicó",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-23",
+    "home": "Santa Fe",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-23",
+    "home": "Jaguares",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-24",
+    "home": "Deportivo Pereira",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-24",
+    "home": "Junior",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-24",
+    "home": "Fortaleza",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-25",
+    "home": "América de Cali",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-27",
+    "home": "Águilas Doradas",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-27",
+    "home": "Atlético Bucaramanga",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-28",
+    "home": "Cúcuta Deportivo",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-28",
+    "home": "Deportes Tolima",
+    "away": "Jaguares",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-28",
+    "home": "Deportivo Cali",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-29",
+    "home": "Internacional de Bogotá",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-29",
+    "home": "Deportivo Pasto",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-29",
+    "home": "Llaneros",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-30",
+    "home": "Independiente Medellín",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-30",
+    "home": "Millonarios",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-31",
+    "home": "Deportes Tolima",
+    "away": "Águilas Doradas",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-01",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-01",
+    "home": "Santa Fe",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-01",
+    "home": "Atlético Nacional",
+    "away": "Cúcuta Deportivo",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-02",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-02",
+    "home": "América de Cali",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-02",
+    "home": "Jaguares",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-02",
+    "home": "Once Caldas",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-03",
+    "home": "Fortaleza",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-03",
+    "home": "Junior",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-01",
+    "home": "Deportivo Cali",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-09",
+    "home": "Llaneros",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-05",
+    "home": "Cúcuta Deportivo",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-10",
+    "home": "Deportivo Pereira",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-10",
+    "home": "Deportivo Pasto",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-11",
+    "home": "Águilas Doradas",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-11",
+    "home": "Independiente Medellín",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-12",
+    "home": "Millonarios",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-12",
+    "home": "Atlético Bucaramanga",
+    "away": "Boyacá Chicó",
+    "hg": 5,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-12",
+    "home": "Internacional de Bogotá",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-17",
+    "home": "Jaguares",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-17",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-18",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-18",
+    "home": "Fortaleza",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-19",
+    "home": "Santa Fe",
+    "away": "Cúcuta Deportivo",
+    "hg": 5,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-19",
+    "home": "Alianza Valledupar",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-19",
+    "home": "Junior",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-19",
+    "home": "América de Cali",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-20",
+    "home": "Once Caldas",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-20",
+    "home": "Atlético Nacional",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-23",
+    "home": "Deportivo Pasto",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-23",
+    "home": "Millonarios",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-24",
+    "home": "Cúcuta Deportivo",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-25",
+    "home": "Atlético Bucaramanga",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-25",
+    "home": "Deportivo Pereira",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-25",
+    "home": "Deportivo Cali",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-25",
+    "home": "Independiente Medellín",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-26",
+    "home": "Águilas Doradas",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-26",
+    "home": "Llaneros",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-04-26",
+    "home": "Internacional de Bogotá",
+    "away": "Boyacá Chicó",
+    "hg": 4,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-01",
+    "home": "Once Caldas",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-02",
+    "home": "Boyacá Chicó",
+    "away": "Llaneros",
+    "hg": 3,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-02",
+    "home": "Jaguares",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Alianza Valledupar",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Independiente Medellín",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Fortaleza",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Santa Fe",
+    "away": "Internacional de Bogotá",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "América de Cali",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-05-03",
+    "home": "Junior",
+    "away": "Deportivo Pasto",
+    "hg": 4,
+    "ag": 3,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-03-31",
+    "home": "Deportes Tolima",
+    "away": "Águilas Doradas",
+    "hg": 4,
+    "ag": 1,
+    "venue": null,
+    "round": "Tripletes o más"
+   },
+   {
+    "date": "2026-05-12",
+    "home": "Santa Fe",
+    "away": "América de Cali",
+    "hg": 4,
+    "ag": 0,
+    "venue": null,
+    "round": "Tripletes o más"
+   }
+  ],
+  "top_scorers": [
+   {
+    "player": "Andrey Estupiñán",
+    "team": "Deportivo Pasto",
+    "goles": 13,
+    "played": 19
+   },
+   {
+    "player": "Luis Muriel",
+    "team": "Junior",
+    "goles": 13,
+    "played": 23
+   },
+   {
+    "player": "Hugo Rodallega",
+    "team": "Santa Fe",
+    "goles": 12,
+    "played": 23
+   },
+   {
+    "player": "Jorge Rivaldo",
+    "team": "Águilas Doradas",
+    "goles": 11,
+    "played": 19
+   },
+   {
+    "player": "Alfredo Morelos",
+    "team": "Atlético Nacional",
+    "goles": 11,
+    "played": 21
+   },
+   {
+    "player": "Yeison Guzmán",
+    "team": "América de Cali",
+    "goles": 10,
+    "played": 18
+   },
+   {
+    "player": "Dayro Moreno",
+    "team": "Once Caldas",
+    "goles": 10,
+    "played": 21
+   },
+   {
+    "player": "Andrés Arroyo",
+    "team": "Fortaleza",
+    "goles": 9,
+    "played": 19
+   },
+   {
+    "player": "Rodrigo Contreras",
+    "team": "Millonarios",
+    "goles": 8,
+    "played": 15
+   },
+   {
+    "player": "Leonardo Castro",
+    "team": "Millonarios",
+    "goles": 7,
+    "played": 16
+   }
+  ],
+  "top_assists": [],
+  "finals": {
+   "legs": [
+    {
+     "date": "2026-06-02",
+     "home": "Junior",
+     "away": "Atlético Nacional",
+     "hg": 3,
+     "ag": 0,
+     "score_text": "3:0 (2:0)",
+     "venue": "Estadio Romelio Martínez , Barranquilla"
+    },
+    {
+     "date": "2026-06-08",
+     "home": "Atlético Nacional",
+     "away": "Junior",
+     "hg": 1,
+     "ag": 0,
+     "score_text": "1:0 (0:0) (Global 1:3 )",
+     "venue": "Estadio Atanasio Girardot , Medellín"
+    }
+   ],
+   "aggregate": {
+    "Junior": 3,
+    "Atlético Nacional": 1
+   },
+   "winner": "Junior",
+   "tied": false
+  }
+ },
+ "2026-F": {
+  "key": "2026-F",
+  "name": "Finalización 2026",
+  "year": 2026,
+  "teams": [
+   {
+    "name": "Águilas Doradas",
+    "coach": "Flavio Robatto",
+    "city": "Medellín",
+    "stadium": "Cincuentenario",
+    "capacity": "4000"
+   },
+   {
+    "name": "Alianza Valledupar",
+    "coach": "Flabio Torres",
+    "city": "Valledupar",
+    "stadium": "Armando Maestre Pavajeau",
+    "capacity": "11 500"
+   },
+   {
+    "name": "América de Cali",
+    "coach": "David González",
+    "city": "Cali",
+    "stadium": "Olímpico Pascual Guerrero",
+    "capacity": "37 899"
+   },
+   {
+    "name": "Atlético Bucaramanga",
+    "coach": "Pablo Peirano",
+    "city": "Bucaramanga",
+    "stadium": "Américo Montanini",
+    "capacity": "25 000"
+   },
+   {
+    "name": "Atlético Nacional",
+    "coach": "Lucas González",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Boyacá Chicó",
+    "coach": "Jhon Jaime Gómez",
+    "city": "Tunja",
+    "stadium": "La Independencia",
+    "capacity": "20 630"
+   },
+   {
+    "name": "Cúcuta Deportivo",
+    "coach": "Nicolás Chiesa",
+    "city": "Cúcuta",
+    "stadium": "General Santander",
+    "capacity": "42 000"
+   },
+   {
+    "name": "Deportes Tolima",
+    "coach": "Luis Fernando Suárez",
+    "city": "Ibagué",
+    "stadium": "Manuel Murillo Toro",
+    "capacity": "28 100"
+   },
+   {
+    "name": "Deportivo Cali",
+    "coach": "Rafael Dudamel",
+    "city": "Palmira",
+    "stadium": "Deportivo Cali",
+    "capacity": "44 000"
+   },
+   {
+    "name": "Deportivo Pasto",
+    "coach": "Diego Merino",
+    "city": "Pasto",
+    "stadium": "Departamental Libertad",
+    "capacity": "20 665"
+   },
+   {
+    "name": "Deportivo Pereira",
+    "coach": "Alexis Márquez",
+    "city": "Pereira Palmira Yopal",
+    "stadium": "Hernán Ramírez Villegas Deportivo Cali Santiago de las Atalayas",
+    "capacity": "30 297 44 000 10 000"
+   },
+   {
+    "name": "Fortaleza",
+    "coach": "Diego Arias",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Independiente Medellín",
+    "coach": "Luis Amaranto Perea",
+    "city": "Medellín",
+    "stadium": "Atanasio Girardot",
+    "capacity": "46 000"
+   },
+   {
+    "name": "Internacional de Bogotá",
+    "coach": "Ricardo Valiño",
+    "city": "Bogotá",
+    "stadium": "Metropolitano de Techo",
+    "capacity": "10 000"
+   },
+   {
+    "name": "Jaguares",
+    "coach": "Julio Méndez (E)",
+    "city": "Montería",
+    "stadium": "Jaraguay",
+    "capacity": "12 000"
+   },
+   {
+    "name": "Junior",
+    "coach": "Sebastián Viera",
+    "city": "Barranquilla",
+    "stadium": "Metropolitano Roberto Meléndez Municipal Romelio Martínez",
+    "capacity": "46 690 8600"
+   },
+   {
+    "name": "Llaneros",
+    "coach": "Wilmer Sandoval (E)",
+    "city": "Villavicencio",
+    "stadium": "Bello Horizonte - Rey Pelé",
+    "capacity": "18 000"
+   },
+   {
+    "name": "Millonarios",
+    "coach": "Alberto Gamero",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   },
+   {
+    "name": "Once Caldas",
+    "coach": "Carlos Valencia (E)",
+    "city": "Manizales",
+    "stadium": "Palogrande",
+    "capacity": "28 678"
+   },
+   {
+    "name": "Santa Fe",
+    "coach": "Pablo Repetto",
+    "city": "Bogotá",
+    "stadium": "Nemesio Camacho El Campín",
+    "capacity": "36 340"
+   }
+  ],
+  "standings": [
+   {
+    "pos": 1,
+    "team": "Atlético Nacional",
+    "points": 40,
+    "played": 19,
+    "wins": 12,
+    "draws": 4,
+    "losses": 3,
+    "goals_for": 38,
+    "goals_against": 18,
+    "goal_diff": 20
+   },
+   {
+    "pos": 2,
+    "team": "América de Cali",
+    "points": 36,
+    "played": 19,
+    "wins": 10,
+    "draws": 6,
+    "losses": 3,
+    "goals_for": 31,
+    "goals_against": 15,
+    "goal_diff": 16
+   },
+   {
+    "pos": 3,
+    "team": "Deportivo Cali",
+    "points": 35,
+    "played": 19,
+    "wins": 9,
+    "draws": 8,
+    "losses": 2,
+    "goals_for": 28,
+    "goals_against": 12,
+    "goal_diff": 16
+   },
+   {
+    "pos": 4,
+    "team": "Atlético Bucaramanga",
+    "points": 35,
+    "played": 19,
+    "wins": 9,
+    "draws": 8,
+    "losses": 2,
+    "goals_for": 31,
+    "goals_against": 17,
+    "goal_diff": 14
+   },
+   {
+    "pos": 5,
+    "team": "Santa Fe",
+    "points": 34,
+    "played": 19,
+    "wins": 10,
+    "draws": 4,
+    "losses": 5,
+    "goals_for": 30,
+    "goals_against": 18,
+    "goal_diff": 12
+   },
+   {
+    "pos": 6,
+    "team": "Independiente Medellín",
+    "points": 32,
+    "played": 19,
+    "wins": 10,
+    "draws": 2,
+    "losses": 7,
+    "goals_for": 29,
+    "goals_against": 25,
+    "goal_diff": 4
+   },
+   {
+    "pos": 7,
+    "team": "Millonarios",
+    "points": 30,
+    "played": 19,
+    "wins": 7,
+    "draws": 9,
+    "losses": 3,
+    "goals_for": 27,
+    "goals_against": 16,
+    "goal_diff": 11
+   },
+   {
+    "pos": 8,
+    "team": "Once Caldas",
+    "points": 28,
+    "played": 19,
+    "wins": 7,
+    "draws": 7,
+    "losses": 5,
+    "goals_for": 23,
+    "goals_against": 19,
+    "goal_diff": 4
+   },
+   {
+    "pos": 9,
+    "team": "Deportes Tolima",
+    "points": 27,
+    "played": 19,
+    "wins": 7,
+    "draws": 6,
+    "losses": 6,
+    "goals_for": 25,
+    "goals_against": 23,
+    "goal_diff": 2
+   },
+   {
+    "pos": 10,
+    "team": "Cúcuta Deportivo",
+    "points": 27,
+    "played": 19,
+    "wins": 8,
+    "draws": 3,
+    "losses": 8,
+    "goals_for": 21,
+    "goals_against": 26,
+    "goal_diff": -5
+   },
+   {
+    "pos": 11,
+    "team": "Águilas Doradas",
+    "points": 25,
+    "played": 19,
+    "wins": 6,
+    "draws": 7,
+    "losses": 6,
+    "goals_for": 22,
+    "goals_against": 22,
+    "goal_diff": 0
+   },
+   {
+    "pos": 12,
+    "team": "Llaneros",
+    "points": 24,
+    "played": 19,
+    "wins": 7,
+    "draws": 3,
+    "losses": 9,
+    "goals_for": 21,
+    "goals_against": 24,
+    "goal_diff": -3
+   },
+   {
+    "pos": 13,
+    "team": "Internacional de Bogotá",
+    "points": 23,
+    "played": 19,
+    "wins": 5,
+    "draws": 8,
+    "losses": 6,
+    "goals_for": 25,
+    "goals_against": 25,
+    "goal_diff": 0
+   },
+   {
+    "pos": 14,
+    "team": "Junior",
+    "points": 22,
+    "played": 19,
+    "wins": 5,
+    "draws": 7,
+    "losses": 7,
+    "goals_for": 26,
+    "goals_against": 27,
+    "goal_diff": -1
+   },
+   {
+    "pos": 15,
+    "team": "Boyacá Chicó",
+    "points": 20,
+    "played": 19,
+    "wins": 5,
+    "draws": 5,
+    "losses": 9,
+    "goals_for": 15,
+    "goals_against": 29,
+    "goal_diff": -14
+   },
+   {
+    "pos": 16,
+    "team": "Alianza Valledupar",
+    "points": 18,
+    "played": 19,
+    "wins": 5,
+    "draws": 3,
+    "losses": 11,
+    "goals_for": 18,
+    "goals_against": 33,
+    "goal_diff": -15
+   },
+   {
+    "pos": 17,
+    "team": "Deportivo Pereira",
+    "points": 17,
+    "played": 19,
+    "wins": 3,
+    "draws": 8,
+    "losses": 8,
+    "goals_for": 16,
+    "goals_against": 28,
+    "goal_diff": -12
+   },
+   {
+    "pos": 18,
+    "team": "Deportivo Pasto",
+    "points": 15,
+    "played": 19,
+    "wins": 4,
+    "draws": 3,
+    "losses": 12,
+    "goals_for": 13,
+    "goals_against": 30,
+    "goal_diff": -17
+   },
+   {
+    "pos": 19,
+    "team": "Jaguares",
+    "points": 13,
+    "played": 19,
+    "wins": 3,
+    "draws": 4,
+    "losses": 12,
+    "goals_for": 17,
+    "goals_against": 37,
+    "goal_diff": -20
+   },
+   {
+    "pos": 20,
+    "team": "Fortaleza",
+    "points": 12,
+    "played": 19,
+    "wins": 1,
+    "draws": 9,
+    "losses": 9,
+    "goals_for": 17,
+    "goals_against": 29,
+    "goal_diff": -12
+   }
+  ],
+  "matches": [
+   {
+    "date": "2026-07-24",
+    "home": "Llaneros",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-24",
+    "home": "Deportivo Cali",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-25",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Pasto",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-25",
+    "home": "Millonarios",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-25",
+    "home": "Deportes Tolima",
+    "away": "Junior",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-26",
+    "home": "Internacional de Bogotá",
+    "away": "América de Cali",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-26",
+    "home": "Águilas Doradas",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-26",
+    "home": "Alianza Valledupar",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-26",
+    "home": "Once Caldas",
+    "away": "Cúcuta Deportivo",
+    "hg": 5,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Boyacá Chicó",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 4,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-30",
+    "home": "Atlético Bucaramanga",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-07-31",
+    "home": "Fortaleza",
+    "away": "Deportivo Pereira",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-01",
+    "home": "Deportivo Pasto",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-01",
+    "home": "Alianza Valledupar",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-01",
+    "home": "Independiente Medellín",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-01",
+    "home": "Junior",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-02",
+    "home": "Jaguares",
+    "away": "Atlético Nacional",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-02",
+    "home": "América de Cali",
+    "away": "Boyacá Chicó",
+    "hg": 7,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-02",
+    "home": "Santa Fe",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-19",
+    "home": "Cúcuta Deportivo",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 1,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-03",
+    "home": "Atlético Bucaramanga",
+    "away": "Cúcuta Deportivo",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-04",
+    "home": "Llaneros",
+    "away": "Fortaleza",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-04",
+    "home": "Deportes Tolima",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-04",
+    "home": "Millonarios",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-05",
+    "home": "Internacional de Bogotá",
+    "away": "Jaguares",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-05",
+    "home": "Once Caldas",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-15",
+    "home": "Boyacá Chicó",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 2,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-27",
+    "home": "Deportivo Cali",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-29",
+    "home": "Deportivo Pereira",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-30",
+    "home": "Atlético Nacional",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-08",
+    "home": "Santa Fe",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-08",
+    "home": "Fortaleza",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-08",
+    "home": "Deportes Tolima",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-08",
+    "home": "Deportivo Pasto",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-09",
+    "home": "Alianza Valledupar",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-09",
+    "home": "Jaguares",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-09",
+    "home": "América de Cali",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-19",
+    "home": "Águilas Doradas",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-29",
+    "home": "Independiente Medellín",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-14",
+    "home": "Junior",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-07",
+    "home": "Llaneros",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-10",
+    "home": "Millonarios",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-27",
+    "home": "Cúcuta Deportivo",
+    "away": "Águilas Doradas",
+    "hg": 0,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-27",
+    "home": "Boyacá Chicó",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-28",
+    "home": "Once Caldas",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-28",
+    "home": "Internacional de Bogotá",
+    "away": "Independiente Medellín",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-29",
+    "home": "América de Cali",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-29",
+    "home": "Atlético Nacional",
+    "away": "Santa Fe",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-30",
+    "home": "Deportivo Pereira",
+    "away": "Jaguares",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-30",
+    "home": "Atlético Bucaramanga",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-21",
+    "home": "Jaguares",
+    "away": "Boyacá Chicó",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-21",
+    "home": "Alianza Valledupar",
+    "away": "Deportivo Pereira",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-22",
+    "home": "Águilas Doradas",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-22",
+    "home": "Deportes Tolima",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-22",
+    "home": "Santa Fe",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-22",
+    "home": "Independiente Medellín",
+    "away": "Cúcuta Deportivo",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-23",
+    "home": "Fortaleza",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-23",
+    "home": "Deportivo Pasto",
+    "away": "Llaneros",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-23",
+    "home": "Deportivo Cali",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-23",
+    "home": "Junior",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-25",
+    "home": "Cúcuta Deportivo",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-26",
+    "home": "Boyacá Chicó",
+    "away": "Fortaleza",
+    "hg": 0,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-26",
+    "home": "América de Cali",
+    "away": "Junior",
+    "hg": 4,
+    "ag": 2,
+    "venue": "Francisco Rivera Escobar",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-26",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Cali",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-27",
+    "home": "Llaneros",
+    "away": "Millonarios",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-27",
+    "home": "Internacional de Bogotá",
+    "away": "Deportivo Pasto",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-03",
+    "home": "Deportivo Pereira",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-16",
+    "home": "Once Caldas",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-13",
+    "home": "Atlético Bucaramanga",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-21",
+    "home": "Santa Fe",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-29",
+    "home": "Jaguares",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-29",
+    "home": "Junior",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-29",
+    "home": "Alianza Valledupar",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 5,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-30",
+    "home": "Águilas Doradas",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-30",
+    "home": "Independiente Medellín",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-30",
+    "home": "Millonarios",
+    "away": "Internacional de Bogotá",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-30",
+    "home": "Deportivo Cali",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-31",
+    "home": "Deportivo Pasto",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-08-31",
+    "home": "Deportes Tolima",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-01",
+    "home": "Fortaleza",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-03",
+    "home": "América de Cali",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-05",
+    "home": "Boyacá Chicó",
+    "away": "Once Caldas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-05",
+    "home": "Cúcuta Deportivo",
+    "away": "Deportivo Pasto",
+    "hg": 2,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-05",
+    "home": "Santa Fe",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-05",
+    "home": "Junior",
+    "away": "Jaguares",
+    "hg": 3,
+    "ag": 3,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-06",
+    "home": "Internacional de Bogotá",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-06",
+    "home": "Deportivo Pereira",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-17",
+    "home": "Atlético Bucaramanga",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-08",
+    "home": "Atlético Nacional",
+    "away": "Deportes Tolima",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-21",
+    "home": "Llaneros",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-11",
+    "home": "Jaguares",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-11",
+    "home": "Santa Fe",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-12",
+    "home": "Internacional de Bogotá",
+    "away": "Llaneros",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-12",
+    "home": "Boyacá Chicó",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-12",
+    "home": "Alianza Valledupar",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-13",
+    "home": "Deportivo Pereira",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-13",
+    "home": "Atlético Nacional",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-13",
+    "home": "Once Caldas",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-13",
+    "home": "Cúcuta Deportivo",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 2,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-14",
+    "home": "América de Cali",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-18",
+    "home": "Águilas Doradas",
+    "away": "Deportivo Pereira",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-19",
+    "home": "Millonarios",
+    "away": "Boyacá Chicó",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-19",
+    "home": "Alianza Valledupar",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 4,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-19",
+    "home": "Deportivo Cali",
+    "away": "Cúcuta Deportivo",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-19",
+    "home": "Deportivo Pasto",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-20",
+    "home": "Fortaleza",
+    "away": "Junior",
+    "hg": 1,
+    "ag": 4,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-20",
+    "home": "Atlético Bucaramanga",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-20",
+    "home": "Deportes Tolima",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-20",
+    "home": "Llaneros",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-22",
+    "home": "Independiente Medellín",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-22",
+    "home": "Santa Fe",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-23",
+    "home": "América de Cali",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-24",
+    "home": "Atlético Nacional",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-25",
+    "home": "Boyacá Chicó",
+    "away": "Deportivo Pasto",
+    "hg": 3,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-25",
+    "home": "Once Caldas",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-26",
+    "home": "Deportivo Pereira",
+    "away": "Internacional de Bogotá",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-26",
+    "home": "Cúcuta Deportivo",
+    "away": "Llaneros",
+    "hg": 2,
+    "ag": 1,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-26",
+    "home": "Junior",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-27",
+    "home": "Jaguares",
+    "away": "Alianza Valledupar",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-27",
+    "home": "Fortaleza",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-16",
+    "home": "Internacional de Bogotá",
+    "away": "Atlético Nacional",
+    "hg": 2,
+    "ag": 3,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-02",
+    "home": "Deportivo Cali",
+    "away": "Alianza Valledupar",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-03",
+    "home": "Águilas Doradas",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-03",
+    "home": "Deportes Tolima",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-04",
+    "home": "Deportivo Pasto",
+    "away": "Fortaleza",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-04",
+    "home": "Cúcuta Deportivo",
+    "away": "Deportivo Pereira",
+    "hg": 4,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-04",
+    "home": "Atlético Bucaramanga",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-04",
+    "home": "Llaneros",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-05",
+    "home": "Independiente Medellín",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Metropolitano Ciudad de Itagüí",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-20",
+    "home": "Millonarios",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-08",
+    "home": "Fortaleza",
+    "away": "Millonarios",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-09",
+    "home": "Alianza Valledupar",
+    "away": "Águilas Doradas",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-09",
+    "home": "Once Caldas",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-10",
+    "home": "Deportivo Pereira",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-10",
+    "home": "Junior",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-11",
+    "home": "Jaguares",
+    "away": "Deportes Tolima",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-11",
+    "home": "Boyacá Chicó",
+    "away": "Cúcuta Deportivo",
+    "hg": 0,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-11",
+    "home": "América de Cali",
+    "away": "Independiente Medellín",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-22",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Pasto",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-26",
+    "home": "Santa Fe",
+    "away": "Atlético Bucaramanga",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Millonarios",
+    "away": "Jaguares",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Independiente Medellín",
+    "away": "Once Caldas",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Águilas Doradas",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 1,
+    "venue": "18 de octubre",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Atlético Bucaramanga",
+    "away": "América de Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Llaneros",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-17",
+    "home": "Deportivo Cali",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-19",
+    "home": "Deportivo Pasto",
+    "away": "Alianza Valledupar",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-20",
+    "home": "Deportivo Pereira",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-20",
+    "home": "Internacional de Bogotá",
+    "away": "Fortaleza",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-20",
+    "home": "Cúcuta Deportivo",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-09-02",
+    "home": "Santa Fe",
+    "away": "Millonarios",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-23",
+    "home": "Boyacá Chicó",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 0,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-23",
+    "home": "Junior",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-24",
+    "home": "América de Cali",
+    "away": "Cúcuta Deportivo",
+    "hg": 3,
+    "ag": 1,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-24",
+    "home": "Once Caldas",
+    "away": "Deportivo Pereira",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-25",
+    "home": "Fortaleza",
+    "away": "Deportivo Cali",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-25",
+    "home": "Alianza Valledupar",
+    "away": "Internacional de Bogotá",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-25",
+    "home": "Atlético Nacional",
+    "away": "Independiente Medellín",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-25",
+    "home": "Deportes Tolima",
+    "away": "Deportivo Pasto",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-26",
+    "home": "Jaguares",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-04",
+    "home": "Internacional de Bogotá",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-10-31",
+    "home": "Llaneros",
+    "away": "Junior",
+    "hg": 3,
+    "ag": 2,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-01",
+    "home": "Deportivo Cali",
+    "away": "Boyacá Chicó",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-01",
+    "home": "Independiente Medellín",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-01",
+    "home": "Águilas Doradas",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 0,
+    "venue": "2 de noviembre",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-01",
+    "home": "Atlético Bucaramanga",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-03",
+    "home": "Deportivo Pereira",
+    "away": "Deportes Tolima",
+    "hg": 1,
+    "ag": 3,
+    "venue": "Hernán Ramírez Villegas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-03",
+    "home": "Deportivo Pasto",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-04",
+    "home": "Cúcuta Deportivo",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-04",
+    "home": "Millonarios",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-06",
+    "home": "Boyacá Chicó",
+    "away": "Internacional de Bogotá",
+    "hg": 2,
+    "ag": 1,
+    "venue": "La Independencia",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-06",
+    "home": "Fortaleza",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 3,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-07",
+    "home": "Once Caldas",
+    "away": "Águilas Doradas",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Palogrande",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-07",
+    "home": "Atlético Nacional",
+    "away": "Deportivo Pereira",
+    "hg": 4,
+    "ag": 3,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-07",
+    "home": "América de Cali",
+    "away": "Deportivo Cali",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Olímpico Pascual Guerrero",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-08",
+    "home": "Santa Fe",
+    "away": "Deportivo Pasto",
+    "hg": 5,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-08",
+    "home": "Jaguares",
+    "away": "Atlético Bucaramanga",
+    "hg": 0,
+    "ag": 4,
+    "venue": "Jaraguay",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-08",
+    "home": "Deportes Tolima",
+    "away": "Millonarios",
+    "hg": 2,
+    "ag": 1,
+    "venue": "Manuel Murillo Toro",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-08",
+    "home": "Alianza Valledupar",
+    "away": "Llaneros",
+    "hg": 1,
+    "ag": 2,
+    "venue": "Armando Maestre Pavajeau",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-09",
+    "home": "Junior",
+    "away": "Cúcuta Deportivo",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Romelio Martínez",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-12",
+    "home": "Deportivo Pasto",
+    "away": "Junior",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Departamental Libertad",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-12",
+    "home": "Llaneros",
+    "away": "Boyacá Chicó",
+    "hg": 0,
+    "ag": 0,
+    "venue": "Bello Horizonte - Rey Pelé",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-13",
+    "home": "Internacional de Bogotá",
+    "away": "Santa Fe",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Metropolitano de Techo",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Millonarios",
+    "away": "Alianza Valledupar",
+    "hg": 2,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Deportivo Pereira",
+    "away": "América de Cali",
+    "hg": 0,
+    "ag": 2,
+    "venue": "Santiago de las Atalayas",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Cúcuta Deportivo",
+    "away": "Jaguares",
+    "hg": 2,
+    "ag": 0,
+    "venue": "General Santander",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Deportivo Cali",
+    "away": "Deportes Tolima",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Deportivo Cali",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Atlético Nacional",
+    "away": "Once Caldas",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Atanasio Girardot",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Águilas Doradas",
+    "away": "Independiente Medellín",
+    "hg": 0,
+    "ag": 1,
+    "venue": "Cincuentenario",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-14",
+    "home": "Atlético Bucaramanga",
+    "away": "Fortaleza",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Américo Montanini",
+    "round": "Resultados"
+   },
+   {
+    "date": "2026-11-20",
+    "home": "Independiente Medellín",
+    "away": "Santa Fe",
+    "hg": 1,
+    "ag": 0,
+    "venue": "Atanasio Girardot",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2026-11-25",
+    "home": "Santa Fe",
+    "away": "Once Caldas",
+    "hg": 3,
+    "ag": 0,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2026-11-28",
+    "home": "Santa Fe",
+    "away": "Atlético Nacional",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo A"
+   },
+   {
+    "date": "2026-11-20",
+    "home": "Atlético Bucaramanga",
+    "away": "América de Cali",
+    "hg": 2,
+    "ag": 2,
+    "venue": "Américo Montanini",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2026-11-24",
+    "home": "Millonarios",
+    "away": "Atlético Bucaramanga",
+    "hg": 4,
+    "ag": 1,
+    "venue": "Nemesio Camacho El Campín",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2026-11-27",
+    "home": "Deportivo Cali",
+    "away": "Atlético Bucaramanga",
+    "hg": 1,
+    "ag": 1,
+    "venue": "Deportivo Cali",
+    "round": "Grupo B"
+   },
+   {
+    "date": "2026-11-08",
+    "home": "Santa Fe",
+    "away": "Deportivo Pasto",
+    "hg": 5,
+    "ag": 0,
+    "venue": null,
+    "round": "Tripletes o más"
+   }
+  ],
+  "top_scorers": [
+   {
+    "player": "Luciano Pons",
+    "team": "Atlético Bucaramanga",
+    "goles": 11,
+    "played": 20
+   },
+   {
+    "player": "Yeison Guzmán",
+    "team": "América de Cali",
+    "goles": 10,
+    "played": 21
+   },
+   {
+    "player": "Franco Fagúndez",
+    "team": "Santa Fe",
+    "goles": 8,
+    "played": 20
+   },
+   {
+    "player": "Emerson Batalla",
+    "team": "Atlético Bucaramanga",
+    "goles": 8,
+    "played": 21
+   },
+   {
+    "player": "Alfredo Morelos",
+    "team": "Atlético Nacional",
+    "goles": 7,
+    "played": 14
+   },
+   {
+    "player": "Nahuel Bustos",
+    "team": "Santa Fe",
+    "goles": 7,
+    "played": 15
+   },
+   {
+    "player": "Andrés Sarmiento",
+    "team": "Atlético Nacional",
+    "goles": 7,
+    "played": 16
+   },
+   {
+    "player": "Dayro Moreno",
+    "team": "Once Caldas",
+    "goles": 7,
+    "played": 19
+   },
+   {
+    "player": "Andrés Rentería",
+    "team": "Jaguares",
+    "goles": 6,
+    "played": 13
+   },
+   {
+    "player": "Edwin Cardona",
+    "team": "Atlético Nacional",
+    "goles": 6,
+    "played": 16
+   }
+  ],
+  "top_assists": [],
+  "finals": null
+ }
+}

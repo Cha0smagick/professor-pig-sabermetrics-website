@@ -26,6 +26,7 @@ from .leagues import LEAGUES
 ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_RAW = ROOT / "openfootball_data" / "football.json"
 DEFAULT_EXTRA = ROOT / "datos" / "raw"
+DEFAULT_WIKI = ROOT / "data" / "colombia" / "matches.jsonl"
 DEFAULT_LIVE = ROOT / "data" / "live_matches.jsonl"
 DEFAULT_CACHE = ROOT / "data" / "matches.jsonl.gz"
 DEFAULT_ALIASES = ROOT / "data" / "team_aliases.json"
@@ -60,6 +61,9 @@ MERGE_GROUPS: dict[str, list[tuple[str, list[str]]]] = {
         ("Cortuluá", ["Cortuluá", "Cortulua"]),
         ("Internacional de Bogotá", ["Internacional de Bogotá", "Internacional de Bogota"]),
         ("Unión Magdalena", ["Unión Magdalena", "Union Magdalena"]),
+        ("Envigado", ["Envigado", "Envigado F. C.", "Envigado FC"]),
+        ("Cúcuta Deportivo", ["Cúcuta Deportivo", "Cucuta Deportivo"]),
+        ("Fortaleza CEIF", ["Fortaleza", "Fortaleza FC", "Fortaleza CEIF"]),
     ],
     "es.1": [
         ("RC Celta de Vigo", ["RC Celta", "RC Celta de Vigo"]),
@@ -370,11 +374,49 @@ def _canonicalize(matches: list[dict], rejected: Counter) -> tuple[list[dict], d
     return kept, aliases
 
 
+def _parse_wiki(path: Path, rejected: Counter) -> list[dict]:
+    """Resultados colombianos 2025-2026 extraídos de Wikipedia."""
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            row = json.loads(line)
+        except json.JSONDecodeError:
+            rejected["wiki_json"] += 1
+            continue
+        if row.get("l") != "co.1":
+            continue
+        home, away, day = row.get("h"), row.get("a"), _valid_date(row.get("d"))
+        try:
+            hg, ag = int(row["hg"]), int(row["ag"])
+        except (KeyError, TypeError, ValueError):
+            rejected["wiki_marcador"] += 1
+            continue
+        if not home or not away or not day or not (0 <= hg <= MAX_GOALS and 0 <= ag <= MAX_GOALS):
+            rejected["wiki_incompleto"] += 1
+            continue
+        rows.append(
+            {
+                "l": "co.1",
+                "s": str(row.get("s") or "wiki"),
+                "d": day,
+                "h": str(home),
+                "a": str(away),
+                "hg": hg,
+                "ag": ag,
+            }
+        )
+    return rows
+
+
 def load_raw(
     raw: Path = DEFAULT_RAW,
     aliases_out: Path | None = None,
     extra_dir: Path | None = None,
     live: Path | None = None,
+    wiki: Path | None = None,
 ) -> tuple[list[dict], Counter]:
     rejected: Counter = Counter()
     matches = _parse(raw, rejected)
@@ -382,6 +424,8 @@ def load_raw(
         matches.extend(_parse_api_football(Path(extra_dir), rejected))
     if live is not None and Path(live).exists():
         matches.extend(read_live(live))
+    if wiki is not None and Path(wiki).exists():
+        matches.extend(_parse_wiki(Path(wiki), rejected))
     matches = _dedupe(matches, rejected)
     matches, aliases = _canonicalize(matches, rejected)
     matches = _dedupe(matches, rejected)
@@ -449,10 +493,11 @@ def ingest(
     aliases: Path = DEFAULT_ALIASES,
     extra: Path | None = DEFAULT_EXTRA,
     live: Path | None = DEFAULT_LIVE,
+    wiki: Path | None = DEFAULT_WIKI,
 ) -> tuple[list[dict], Counter]:
     """Normaliza y persiste. Si el crudo no existe, usa la cache + resultados diarios."""
     if raw.exists():
-        matches, rejected = load_raw(raw, aliases, extra, live)
+        matches, rejected = load_raw(raw, aliases, extra, live, wiki)
         write_cache(matches, cache)
         return matches, rejected
     rejected: Counter = Counter()

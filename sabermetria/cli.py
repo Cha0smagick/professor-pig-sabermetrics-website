@@ -20,7 +20,7 @@ def _utf8() -> None:
 
 
 def cmd_ingest(args) -> int:
-    matches, rejected = ingest.load_raw(Path(args.raw), Path(args.aliases), Path(args.extra), Path(args.live))
+    matches, rejected = ingest.load_raw(Path(args.raw), Path(args.aliases), Path(args.extra), Path(args.live), ingest.DEFAULT_WIKI)
     path = ingest.write_cache(matches, Path(args.cache))
     summary = ingest.summarize(matches)
     print(f"ligas={len(summary)} partidos={len(matches)} rechazados={dict(rejected)}")
@@ -33,7 +33,7 @@ def cmd_ingest(args) -> int:
 def cmd_build(args) -> int:
     print("Construyendo motor y artefactos web...")
     result = export.build(
-        Path(args.raw), Path(args.cache), Path(args.out), Path(args.aliases), Path(args.extra), Path(args.live)
+        Path(args.raw), Path(args.cache), Path(args.out), Path(args.aliases), Path(args.extra), Path(args.live), ingest.DEFAULT_WIKI
     )
     agg = result["aggregate"]
     print("")
@@ -85,7 +85,7 @@ def cmd_update(args) -> int:
     print(json.dumps(result, indent=2, ensure_ascii=False))
     if args.build:
         built = export.build(
-            Path(args.raw), Path(args.cache), Path(args.out), Path(args.aliases), Path(args.extra), Path(args.live)
+            Path(args.raw), Path(args.cache), Path(args.out), Path(args.aliases), Path(args.extra), Path(args.live), ingest.DEFAULT_WIKI
         )
         result["build"] = {"leagues": built["leagues"], "matches": built["matches"]}
         print(json.dumps(result["build"], indent=2, ensure_ascii=False))

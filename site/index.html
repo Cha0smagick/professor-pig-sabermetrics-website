@@ -75,6 +75,7 @@
 <nav class="tabs" role="tablist" aria-label="Secciones">
   <button role="tab" id="tab-predict" aria-controls="panel-predict" aria-selected="true">Predecir</button>
   <button role="tab" id="tab-colombia" aria-controls="panel-colombia" aria-selected="false">Colombia</button>
+  <button role="tab" id="tab-sabermetrics" aria-controls="panel-sabermetrics" aria-selected="false">Sabermetría</button>
   <button role="tab" id="tab-lab" aria-controls="panel-lab" aria-selected="false">Laboratorio</button>
   <button role="tab" id="tab-data" aria-controls="panel-data" aria-selected="false">Datos</button>
   <button role="tab" id="tab-model" aria-controls="panel-model" aria-selected="false">Modelo</button>
@@ -314,6 +315,81 @@
         <div class="grid two" id="colHistory"></div>
         <p class="note">La tabla histórica suma Apertura, Finalización, cuadrangulares y finales; no es una tabla oficial de un torneo.</p>
       </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Palmarés 2010-2026</h2><span class="tag">Wikipedia</span></div>
+      <div class="table-scroll">
+        <table class="data"><caption class="sr-only">Campeones y subcampeones por torneo</caption><thead><tr><th>Torneo</th><th>Campeón</th><th>Subcampeón</th><th>Final</th><th>Goleador</th></tr></thead><tbody id="colPalmares"></tbody></table>
+      </div>
+      <p class="note">Torneos 2010-2021 y 2025-2026 desde Wikipedia. 2022-2024 están en el Laboratorio con los datos de API-Football.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Tabla por torneo</h2><select id="colSeason" class="sab-select"></select></div>
+      <div class="table-scroll">
+        <table class="data"><caption class="sr-only">Clasificación del torneo seleccionado</caption><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead><tbody id="colStandings"></tbody></table>
+      </div>
+      <p class="note">Fase regular del torneo seleccionado. Los cuadrangulares y finales están en el palmarés y en los partidos.</p>
+    </div>
+  </section>
+
+  <!-- SABERMETRÍA -->
+  <section id="panel-sabermetrics" role="tabpanel" aria-labelledby="tab-sabermetrics" hidden>
+    <div class="card sab-hero">
+      <p class="eyebrow">Sabermetría</p>
+      <h2>Lo que el marcador no cuenta</h2>
+      <p class="section-sub">Elo, puntos esperados, suerte, goles por partido y forma. En jugadores, solo plantillas activas 2026: los históricos inactivos se descartan.</p>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Equipos</h2>
+        <select id="sabLeague" class="sab-select"></select>
+      </div>
+      <div class="table-scroll">
+        <table class="data" id="sabTeamsTable">
+          <caption class="sr-only">Métricas sabermétricas por equipo</caption>
+          <thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>Pts</th><th>PPG</th><th>Elo</th><th>xPts</th><th>Suerte</th><th>GF/P</th><th>GA/P</th><th>GD/P</th><th>Forma</th></tr></thead>
+          <tbody id="sabTeamsBody"></tbody>
+        </table>
+      </div>
+      <p class="note" id="sabTeamNote"></p>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Estilo y contexto</h2><span class="tag">Misma liga</span></div>
+      <div class="table-scroll">
+        <table class="data" id="sabStyleTable">
+          <caption class="sr-only">Estilo de juego y contexto por equipo</caption>
+          <thead><tr><th>Equipo</th><th>Local</th><th>Visitante</th><th>Empates</th><th>+2.5</th><th>BTTS</th><th>CS</th><th>Remont.</th><th>Colapsos</th></tr></thead>
+          <tbody id="sabStyleBody"></tbody>
+        </table>
+      </div>
+      <p class="note">Local/Visitante = victorias en cada condición; Empates = tasa de empate; +2.5 = partidos con más de 2,5 goles; BTTS = ambos marcan; CS = portería a cero; Remont. = victorias tras ir perdiendo al descanso; Colapsos = ventajas perdidas.</p>
+    </div>
+    <div class="card">
+      <div class="card-head">
+        <h2>Jugadores activos</h2>
+        <div class="sab-filters">
+          <select id="sabTeamFilter" class="sab-select"><option value="">Todos los equipos</option></select>
+          <span class="tag">Plantillas 2026</span>
+        </div>
+      </div>
+      <div class="table-scroll">
+        <table class="data" id="sabPlayersTable">
+          <caption class="sr-only">Jugadores activos con métricas 2026</caption>
+          <thead><tr><th>#</th><th>Jugador</th><th>Equipo</th><th>Pos</th><th>Edad</th><th>Goles F-26</th><th>Asist</th><th>PJ</th><th>G/P</th><th>G+A/P</th><th>% goles equipo</th></tr></thead>
+          <tbody id="sabPlayersBody"></tbody>
+        </table>
+      </div>
+      <p class="note" id="sabPlayerNote"></p>
+    </div>
+    <div class="card legend-card">
+      <strong>Lectura rápida</strong>
+      <span><i class="sw pos"></i> Suerte positiva: rinde por encima de sus goles</span>
+      <span><i class="sw neg"></i> Suerte negativa: rinde por debajo</span>
+      <span><i class="sw gk"></i> Portero</span>
+      <span><i class="sw df"></i> Defensa</span>
+      <span><i class="sw mf"></i> Medio</span>
+      <span><i class="sw fw"></i> Delantero</span>
+      <span class="muted">xPts = puntos esperados por goles (Pythagorean). Suerte = Pts − xPts. GF/P, GA/P y GD/P son por partido.</span>
     </div>
   </section>
 

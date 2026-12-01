@@ -4,19 +4,21 @@ Motor predictivo y laboratorio estadístico de fútbol. Aprende fuerzas de ataqu
 
 ## Estado actual
 
+- **Sabermetría**: pestaña propia con Elo, xPts (Pythagorean), suerte, goles por partido, localía, +2.5, BTTS, porterías a cero y remontadas por equipo; y jugadores activos 2026 con goles, PJ, goles/partido y % de goles del equipo.
+- **Colombia**: 2010-2026 con palmarés, tablas por torneo, plantillas activas 2026 y snapshot ESPN de la fase actual. El modelo usa 2022-2026; 2010-2021 queda como histórico consultable.
 - **Datos hasta**: 2026-11-29 (histórico base + actualización automática).
-- **Cobertura**: 88.979 partidos · 39 competiciones · 1.200 equipos · 20 temporadas. Evaluados walk-forward: 27.991 (33 ligas con n>0).
+- **Cobertura**: 89.628 partidos · 39 competiciones · 1.200 equipos · 20 temporadas. Evaluados walk-forward: 28.182 (33 ligas con n>0).
 - **Modelo publicado**: híbrido **50% Dixon-Coles + 50% XGBoost**, con el peso fijado a priori. El 1X2 es la mezcla; marcadores, goles y hándicap conservan la forma de Dixon-Coles.
-- **Walk-forward** (n=27.991): Brier **0.6134** frente a 0.6502 del baseline; log-loss 1.0228; acierto 48.5%. IC95% del Brier [0.6065–0.6202] por bootstrap de bloques liga-temporada (99 bloques).
-- **Subconjunto con evidencia** (23 de 24 ligas, FDR 5%): Brier **0.6101**, IC95% [0.6033–0.6172], BSS 6,1%, ECE 0,67%, n=24.877. Está seleccionado por resultado: no debe usarse como estimación insesgada.
-- **Comparación a corte fijo** (n=10.822): DC 0.6168 · XGBoost 0.6108 · híbrido 0.6095 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0073, IC95% [0.0052–0.0095], p=0.001. **Aviso**: DC se ajusta con datos anteriores al corte y XGB usa forma de la jornada anterior; la diferencia incluye esa ventaja de información. Híbrido frente a XGBoost: +0.0012, p=0.093 (empate estadístico).
+- **Walk-forward** (n=28.182): Brier **0.6132** frente a 0.6501 del baseline; log-loss 1.0225; acierto 48.5%. IC95% del Brier [0.6067–0.6199] por bootstrap de bloques liga-temporada.
+- **Subconjunto con evidencia** (23 de 24 ligas, FDR 5%): Brier **0.6099**, IC95% [0.6026–0.6173], BSS 6,1%, ECE 0,69%, n=25.068. Está seleccionado por resultado: no debe usarse como estimación insesgada.
+- **Comparación a corte fijo** (n=11.352): DC 0.6162 · XGBoost 0.6108 · híbrido 0.6093 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0069, IC95% [0.0049–0.0091], p=0.001. **Aviso**: DC se ajusta con datos anteriores al corte y XGB usa forma de la jornada anterior; la diferencia incluye esa ventaja de información. Híbrido frente a XGBoost: +0.0015, p=0.055 (empate estadístico en el límite).
 - **Inferencia**: intervalos por bootstrap de bloques liga-temporada, p unilateral, Benjamini-Hochberg, descomposición de Brier (con término `within`) y ECE.
 - **Medio tiempo**: 92% observado; los 0-0 finales se imputan como 0-0 al descanso (cobertura con imputación: 99,7%) (base para tiempos y remontadas).
 - **Extra**: 1.332 partidos de Colombia 2022-2024 desde API-Football (marcador, medio tiempo, árbitro y sede).
 
-Las cifras se regeneran en `site/data/metrics.json` con cada build. No hay números escritos a mano en la web.
+Los números se regeneran en `site/data/metrics.json` con cada build. No hay cifras escritas a mano en la web.
 
-Dossier específico de Colombia: **`FUTBOL_COLOMBIA.md`** (formato, 2026, históricos, finales y límites).
+Dossier específico de Colombia: **`FUTBOL_COLOMBIA.md`** (formato, 2010-2026, jugadores activos, sabermetría y límites).
 
 ## Actualización automática
 

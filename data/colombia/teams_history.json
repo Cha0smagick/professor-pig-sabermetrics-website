@@ -1,0 +1,282 @@
+{
+ "América de Cali": {
+  "name": "América de Cali",
+  "coach": "Jorge Bermúdez",
+  "city": "Cali",
+  "stadium": "Olímpico Pascual Guerrero",
+  "capacity": "45.195"
+ },
+ "Atlético Huila": {
+  "name": "Atlético Huila",
+  "coach": "Guillermo Berrío",
+  "city": "Neiva",
+  "stadium": "Guillermo Plazas Alcid",
+  "capacity": "27.000"
+ },
+ "Atlético Nacional": {
+  "name": "Atlético Nacional",
+  "coach": "José Fernando Santa",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "53.000"
+ },
+ "Boyacá Chicó": {
+  "name": "Boyacá Chicó",
+  "coach": "Alberto Gamero",
+  "city": "Tunja",
+  "stadium": "La Independencia",
+  "capacity": "20.000"
+ },
+ "Cortuluá": {
+  "name": "Cortuluá",
+  "coach": "Fernando Velasco",
+  "city": "Tuluá",
+  "stadium": "Doce de Octubre",
+  "capacity": "16.000"
+ },
+ "Cúcuta Deportivo": {
+  "name": "Cúcuta Deportivo",
+  "coach": "Juan Carlos Díaz",
+  "city": "Cúcuta",
+  "stadium": "General Santander",
+  "capacity": "45.000"
+ },
+ "Deportes Quindío": {
+  "name": "Deportes Quindío",
+  "coach": "Fernando Castro",
+  "city": "Armenia",
+  "stadium": "Centenario",
+  "capacity": "29.000"
+ },
+ "Deportes Tolima": {
+  "name": "Deportes Tolima",
+  "coach": "Hernán Torres",
+  "city": "Ibagué",
+  "stadium": "Manuel Murillo Toro",
+  "capacity": "31.000"
+ },
+ "Deportivo Cali": {
+  "name": "Deportivo Cali",
+  "coach": "Jorge Cruz",
+  "city": "Cali",
+  "stadium": "Olímpico Pascual Guerrero",
+  "capacity": "45.195"
+ },
+ "Deportivo Pereira": {
+  "name": "Deportivo Pereira",
+  "coach": "Oscar Quintabani",
+  "city": "Pereira",
+  "stadium": "Hernán Ramírez Villegas",
+  "capacity": "30.313"
+ },
+ "Envigado F.C.": {
+  "name": "Envigado F.C.",
+  "coach": "Rubén Darío Bedoya",
+  "city": "Envigado",
+  "stadium": "Polideportivo Sur",
+  "capacity": "12.000"
+ },
+ "Independiente Medellín": {
+  "name": "Independiente Medellín",
+  "coach": "Leonel Álvarez",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "53.000"
+ },
+ "Atlético Junior": {
+  "name": "Atlético Junior",
+  "coach": "Diego Edison Umaña",
+  "city": "Barranquilla",
+  "stadium": "Metropolitano Roberto Meléndez",
+  "capacity": "60.000"
+ },
+ "La Equidad": {
+  "name": "La Equidad",
+  "coach": "Alexis García",
+  "city": "Bogotá",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "7.800"
+ },
+ "Millonarios": {
+  "name": "Millonarios",
+  "coach": "Diego Barragán Nilton Bernal",
+  "city": "Bogotá",
+  "stadium": "Nemesio Camacho El Campín",
+  "capacity": "46.018"
+ },
+ "Once Caldas": {
+  "name": "Once Caldas",
+  "coach": "Juan Carlos Osorio",
+  "city": "Manizales",
+  "stadium": "Palogrande",
+  "capacity": "42.553"
+ },
+ "Real Cartagena": {
+  "name": "Real Cartagena",
+  "coach": "Hubert Bodhert",
+  "city": "Cartagena",
+  "stadium": "Olímpico Jaime Morón León",
+  "capacity": "25.000"
+ },
+ "Independiente Santa Fe": {
+  "name": "Independiente Santa Fe",
+  "coach": "Germán González",
+  "city": "Bogotá",
+  "stadium": "Nemesio Camacho El Campín",
+  "capacity": "46.018"
+ },
+ "Envigado F. C.": {
+  "name": "Envigado F. C.",
+  "coach": "Pedro Sarmiento",
+  "city": "Envigado",
+  "stadium": "Polideportivo Sur",
+  "capacity": "12.000"
+ },
+ "Ind. Medellín": {
+  "name": "Ind. Medellín",
+  "coach": "Édgar Carvajal",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "53.000"
+ },
+ "Junior de Barranquilla": {
+  "name": "Junior de Barranquilla",
+  "coach": "Diego Edison Umaña",
+  "city": "Barranquilla",
+  "stadium": "Metropolitano Roberto Meléndez",
+  "capacity": "60.000"
+ },
+ "Indep. Medellín": {
+  "name": "Indep. Medellín",
+  "coach": "Víctor Luna",
+  "city": "Medellín",
+  "stadium": "Atanasio Girardot",
+  "capacity": "41.000"
+ },
+ "Itagüí Ditaires": {
+  "name": "Itagüí Ditaires",
+  "coach": "Carlos Mario Hoyos",
+  "city": "Itagüí",
+  "stadium": "Metropolitano Ciudad de Itagüí",
+  "capacity": "12.000"
+ },
+ "Junior": {
+  "name": "Junior",
+  "coach": "José Eugenio Hernández",
+  "city": "Barranquilla",
+  "stadium": "Metropolitano Roberto Meléndez",
+  "capacity": "50.000"
+ },
+ "Santa Fe": {
+  "name": "Santa Fe",
+  "coach": "Wilson Gutiérrez",
+  "city": "Bogotá",
+  "stadium": "El Campín",
+  "capacity": "46.343"
+ },
+ "Deportivo Pasto": {
+  "name": "Deportivo Pasto",
+  "coach": "Flabio Torres",
+  "city": "Pasto",
+  "stadium": "Departamental Libertad",
+  "capacity": "27.380"
+ },
+ "Patriotas": {
+  "name": "Patriotas",
+  "coach": "Miguel Augusto Prince",
+  "city": "Tunja",
+  "stadium": "La Independencia",
+  "capacity": "20.000"
+ },
+ "Alianza Petrolera": {
+  "name": "Alianza Petrolera",
+  "coach": "Guillermo Berrio",
+  "city": "Yopal",
+  "stadium": "Santiago de las Atalayas",
+  "capacity": "4.000"
+ },
+ "Itagüí F. C.": {
+  "name": "Itagüí F. C.",
+  "coach": "Jorge Luis Bernal",
+  "city": "Itagüí",
+  "stadium": "Metrop. de Itagüí",
+  "capacity": "12.000"
+ },
+ "Fortaleza F. C.": {
+  "name": "Fortaleza F. C.",
+  "coach": "Hernán Pacheco",
+  "city": "Zipaquirá Bogotá",
+  "stadium": "Municipal Los Zipas Metropolitano de Techo",
+  "capacity": "5.000 7.800"
+ },
+ "Uniautónoma": {
+  "name": "Uniautónoma",
+  "coach": "José Manuel Rodríguez",
+  "city": "Barranquilla",
+  "stadium": "Metropolitano Roberto Meléndez",
+  "capacity": "49.612"
+ },
+ "Águilas Pereira": {
+  "name": "Águilas Pereira",
+  "coach": "Oscar Hector Quintabani",
+  "city": "Pereira",
+  "stadium": "Hernán Ramírez Villegas",
+  "capacity": "35.000"
+ },
+ "Águilas Doradas": {
+  "name": "Águilas Doradas",
+  "coach": "Álvaro de Jesús Gómez",
+  "city": "",
+  "stadium": "Alberto Grisales y Hernán Ramírez Villegas",
+  "capacity": "14.000 y 30297"
+ },
+ "Jaguares": {
+  "name": "Jaguares",
+  "coach": "Carlos Alberto Castro",
+  "city": "",
+  "stadium": "Municipal de Montería",
+  "capacity": "8.000"
+ },
+ "Atlético Bucaramanga": {
+  "name": "Atlético Bucaramanga",
+  "coach": "Flabio Torres",
+  "city": "",
+  "stadium": "Alfonso López",
+  "capacity": "30.000"
+ },
+ "Fortaleza CEIF": {
+  "name": "Fortaleza CEIF",
+  "coach": "Nilton Bernal",
+  "city": "",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "13.000"
+ },
+ "Rionegro Águilas": {
+  "name": "Rionegro Águilas",
+  "coach": "Néstor Otero",
+  "city": "",
+  "stadium": "Alberto Grisales",
+  "capacity": "17.000"
+ },
+ "Tigres F. C.": {
+  "name": "Tigres F. C.",
+  "coach": "John Jairo Bodmer",
+  "city": "",
+  "stadium": "Metropolitano de Techo",
+  "capacity": "10.000"
+ },
+ "Itagüí Leones": {
+  "name": "Itagüí Leones",
+  "coach": "Juan Carlos Álvarez",
+  "city": "",
+  "stadium": "Metropolitano Ciudad de Itagüí",
+  "capacity": "12.000"
+ },
+ "Unión Magdalena": {
+  "name": "Unión Magdalena",
+  "coach": "Harold Rivera",
+  "city": "",
+  "stadium": "Estadio Sierra Nevada",
+  "capacity": "18.000"
+ }
+}
