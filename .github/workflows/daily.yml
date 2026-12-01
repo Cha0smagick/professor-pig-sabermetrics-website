@@ -32,7 +32,7 @@ jobs:
           python-version: "3.12"
           cache: pip
 
-      - run: pip install --timeout 60 --retries 5 -r requirements.txt
+      - run: pip install --timeout 60 --retries 5 -r requirements.txt -r requirements-dev.txt
 
       - name: Tests antes de tocar datos
         run: python -m pytest -q
