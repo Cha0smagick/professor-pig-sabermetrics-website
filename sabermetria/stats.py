@@ -92,7 +92,7 @@ def totals(matches: list[dict]) -> dict:
     n = len(matches)
     goals = home = away = over15 = over25 = over35 = btts = nil = clean = 0
     home_w = draws = 0
-    ht_n = ht_draw = ht_o05 = ht_o15 = g1h = g2h = comebacks = leads_lost = ht_imputed = 0
+    ht_n = ht_draw = ht_o05 = ht_o15 = g1h = g2h = comebacks = leads_lost = ht_imputed = ht_non_draw = 0
     for match in matches:
         hg, ag = match["hg"], match["ag"]
         goals += hg + ag
@@ -119,12 +119,14 @@ def totals(matches: list[dict]) -> dict:
             g2h += (hg + ag) - (hth + hta)
             if hth > hta:
                 # el local lideraba al descanso
+                ht_non_draw += 1
                 if hg < ag:
                     comebacks += 1
                 if hg <= ag:
                     leads_lost += 1
             elif hta > hth:
                 # el visitante lideraba al descanso
+                ht_non_draw += 1
                 if hg > ag:
                     comebacks += 1
                 if hg >= ag:
@@ -159,9 +161,10 @@ def totals(matches: list[dict]) -> dict:
         "avg_goals_1h": round(g1h / ht_n, 3) if ht_n else 0.0,
         "avg_goals_2h": round(g2h / ht_n, 3) if ht_n else 0.0,
         "comebacks": comebacks,
-        "comeback_rate": _rate(comebacks, ht_n),
+        "comeback_opportunities": ht_non_draw,
+        "comeback_rate": _rate(comebacks, ht_non_draw),
         "leads_lost": leads_lost,
-        "lead_lost_rate": _rate(leads_lost, ht_n),
+        "lead_lost_rate": _rate(leads_lost, ht_non_draw),
     }
 
 

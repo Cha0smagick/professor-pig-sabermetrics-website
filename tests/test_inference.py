@@ -19,13 +19,21 @@ def test_wilson_bounds():
 
 
 def test_brier_decomposition_identity():
-    rows = [(0.6, 0.25, 0.15), (0.2, 0.3, 0.5), (0.4, 0.4, 0.2), (0.7, 0.2, 0.1)]
-    outcomes = [0, 2, 1, 0]
+    rng = np.random.default_rng(11)
+    rows = []
+    outcomes = []
+    for _ in range(600):
+        probs = rng.dirichlet([2, 2, 2])
+        rows.append(tuple(float(p) for p in probs))
+        outcomes.append(int(rng.integers(0, 3)))
     preds = _preds(rows)
     brier = inference.metric_set(np.array(rows), np.array(outcomes))["brier"]
-    parts = inference.brier_decomposition(preds, outcomes, bins=5)
-    reconstructed = parts["reliability"] - parts["resolution"] + parts["uncertainty"]
-    assert abs(brier - reconstructed) < 0.05
+    parts = inference.brier_decomposition(preds, outcomes, bins=10)
+    reconstructed = (
+        parts["reliability"] - parts["resolution"] + parts["uncertainty"] + parts["within"]
+    )
+    assert abs(brier - parts["brier"]) < 1e-5
+    assert abs(reconstructed - brier) < 1e-4
 
 
 def test_benjamini_hochberg_monotone_and_significant():

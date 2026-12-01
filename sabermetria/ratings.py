@@ -138,16 +138,16 @@ def fit(
         if is00.any():
             idx = np.where(is00)[0]
             inv = w[idx] / tau[idx]
-            g_h[idx] += inv * (-lam_a[idx] * rho)
-            g_a[idx] += inv * (-lam_h[idx] * rho)
+            g_h[idx] += inv * (-lam_h[idx] * lam_a[idx] * rho)
+            g_a[idx] += inv * (-lam_h[idx] * lam_a[idx] * rho)
             d_rho[idx] = inv * (-lam_h[idx] * lam_a[idx])
         if is10.any():
             idx = np.where(is10)[0]
-            g_a[idx] += w[idx] * rho / tau[idx]
+            g_a[idx] += w[idx] * lam_a[idx] * rho / tau[idx]
             d_rho[idx] = w[idx] * lam_a[idx] / tau[idx]
         if is01.any():
             idx = np.where(is01)[0]
-            g_h[idx] += w[idx] * rho / tau[idx]
+            g_h[idx] += w[idx] * lam_h[idx] * rho / tau[idx]
             d_rho[idx] = w[idx] * lam_h[idx] / tau[idx]
         if is11.any():
             idx = np.where(is11)[0]

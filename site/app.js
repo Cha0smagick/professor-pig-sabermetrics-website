@@ -107,7 +107,7 @@ function calibrateMatrix(matrix, target) {
 function hybridProbs(code, home, away) {
   const hybrid = DATA.hybrid;
   if (!hybrid) return null;
-  if (hybrid.generated_at && DATA.metrics && hybrid.generated_at < DATA.metrics.data_through) return null;
+  if (hybrid.data_through && DATA.metrics && hybrid.data_through < DATA.metrics.data_through) return null;
   const league = hybrid.leagues[code];
   if (!league) return null;
   if (!Array.isArray(league.teams) || league.teams.length !== league.n) return null;
@@ -164,14 +164,26 @@ function valueRows(probs, odds) {
 }
 
 /* ---------- helpers de datos ---------- */
+const CREST_COLORS = ["#4fa3e3", "#f2a65a", "#5ed6a0", "#e3a6b7", "#d9b26a", "#8fa79c"];
+
+function crest(name) {
+  const clean = String(name || "").replace(/[^\p{L}\p{N}\s]/gu, " ").trim();
+  if (!clean) return "";
+  const words = clean.split(/\s+/).filter(Boolean);
+  const initials = (words.length > 1 ? words[0][0] + words[words.length - 1][0] : clean.slice(0, 2)).toUpperCase();
+  let hash = 0;
+  for (const char of clean) hash = (hash * 31 + char.codePointAt(0)) >>> 0;
+  const color = CREST_COLORS[hash % CREST_COLORS.length];
+  return `<span class="crest" style="--crest:${color}" aria-hidden="true">${esc(initials)}</span>`;
+}
+
 const leagueByCode = (code) => DATA.ratings.leagues[code];
 const metaByCode = (code) => DATA.leagues.find((item) => item.code === code);
 const labMetaByCode = (code) => DATA.labIndex.leagues.find((item) => item.code === code);
 const playableLeagues = () => {
   const latest = DATA.ratings.data_through;
-  const cutoff = new Date(latest);
-  cutoff.setDate(cutoff.getDate() - 450);
-  return DATA.leagues.filter((item) => item.validated && leagueByCode(item.code) && item.teams >= 8 && item.last && new Date(item.last) >= cutoff);
+  const cutoff = new Date(Date.parse(latest) - 450 * 86400000).toISOString().slice(0, 10);
+  return DATA.leagues.filter((item) => item.validated && leagueByCode(item.code) && item.teams >= 8 && item.last && item.last >= cutoff);
 };
 
 function sortedTeams(code) {
@@ -216,7 +228,7 @@ function fillTeamSelect(select, code, selected) {
 }
 
 async function fetchJSON(path) {
-  const response = await fetch(path);
+  const response = await fetch(path, { signal: AbortSignal.timeout(15000) });
   if (!response.ok) throw new Error(`${path} ${response.status}`);
   return response.json();
 }
@@ -225,7 +237,117 @@ async function loadLab(code) {
   if (state.labCache.has(code)) return state.labCache.get(code);
   const promise = fetchJSON(`data/lab/${code}.json`);
   state.labCache.set(code, promise);
+  promise.catch(() => state.labCache.delete(code));
   return promise;
+}
+
+/* ---------- idioma (Google Translate bajo consentimiento) ---------- */
+const LANG_META = {
+  es: { short: "ES", flag: "es", name: "Español" },
+  en: { short: "EN", flag: "en", name: "English" },
+  pt: { short: "PT", flag: "pt", name: "Português" },
+  fr: { short: "FR", flag: "fr", name: "Français" },
+  de: { short: "DE", flag: "de", name: "Deutsch" },
+  it: { short: "IT", flag: "it", name: "Italiano" },
+  nl: { short: "NL", flag: "nl", name: "Nederlands" },
+  tr: { short: "TR", flag: "tr", name: "Türkçe" },
+  ru: { short: "RU", flag: "ru", name: "Русский" },
+  ar: { short: "AR", flag: "ar", name: "العربية" },
+  "zh-CN": { short: "ZH", flag: "zh", name: "中文" },
+  ja: { short: "JA", flag: "ja", name: "日本語" },
+};
+let googleState = "idle";
+let pendingLang = null;
+let langTries = 0;
+
+function readStore(key) {
+  try { return localStorage.getItem(key); } catch (error) { return null; }
+}
+
+function writeStore(key, value) {
+  try { localStorage.setItem(key, value); } catch (error) { /* modo privado */ }
+}
+
+function updateLangUI(code) {
+  const meta = LANG_META[code] || LANG_META.es;
+  $("langCurrent").textContent = meta.short;
+  $("langFlag").className = `flag ${meta.flag}`;
+}
+
+function applyLang(code) {
+  const current = readStore("pp_lang") || "es";
+  if (code === "es") {
+    document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+  } else {
+    document.cookie = `googtrans=/es/${code};path=/`;
+  }
+  writeStore("pp_lang", code);
+  updateLangUI(code);
+  if (current !== code) location.reload();
+}
+
+function retranslate() {
+  // Google traduce al cargar; el contenido que se renderiza después puede
+  // quedar sin traducir. No forzamos eventos sintéticos: no funcionan.
+}
+
+function loadGoogleTranslate() {
+  if (googleState === "loading" || googleState === "ready") return;
+  googleState = "loading";
+  window.googleTranslateElementInit = () => {
+    new google.translate.TranslateElement(
+      {
+        pageLanguage: "es",
+        includedLanguages: "en,pt,fr,de,it,nl,tr,ru,ar,zh-CN,ja",
+        autoDisplay: false,
+      },
+      "google_translate_element"
+    );
+    googleState = "ready";
+  };
+  const script = document.createElement("script");
+  script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+  script.onerror = () => {
+    googleState = "error";
+    $("langCurrent").textContent = "—";
+  };
+  document.head.appendChild(script);
+}
+
+function setupLanguage() {
+  const button = $("langBtn");
+  const menu = $("langMenu");
+  const dialog = $("langDialog");
+  const closeMenu = () => {
+    menu.hidden = true;
+    button.setAttribute("aria-expanded", "false");
+  };
+  button.addEventListener("click", (event) => {
+    event.stopPropagation();
+    menu.hidden = !menu.hidden;
+    button.setAttribute("aria-expanded", String(!menu.hidden));
+  });
+  document.addEventListener("click", (event) => {
+    if (!menu.hidden && !menu.contains(event.target) && !button.contains(event.target)) closeMenu();
+  });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape") closeMenu(); });
+  $("langGrid").addEventListener("click", (event) => {
+    const target = event.target.closest("button[data-lang]");
+    if (!target) return;
+    closeMenu();
+    pendingLang = target.dataset.lang;
+    langTries = 0;
+    if (pendingLang === "es") { applyLang("es"); return; }
+    if (readStore("pp_translate_consent") === "1") applyLang(pendingLang);
+    else dialog.showModal();
+  });
+  $("langCancel").addEventListener("click", () => dialog.close());
+  $("langAccept").addEventListener("click", () => {
+    writeStore("pp_translate_consent", "1");
+    dialog.close();
+    applyLang(pendingLang || "es");
+  });
+  updateLangUI(readStore("pp_lang") || "es");
 }
 
 /* ---------- pestañas ---------- */
@@ -271,7 +393,15 @@ function setupTabs() {
 }
 
 /* ---------- predecir ---------- */
+function resetOdds() {
+  state.odds = { home: null, draw: null, away: null };
+  for (const key of ["home", "draw", "away"]) {
+    $("odds" + key[0].toUpperCase() + key.slice(1)).value = "";
+  }
+}
+
 function setLeague(code, home, away) {
+  resetOdds();
   state.league = code;
   const league = leagueByCode(code);
   const pair = defaultPair(code);
@@ -311,29 +441,36 @@ function renderPrediction() {
   const empty = $("predictEmpty");
   const result = $("predictResult");
   if (!state.league || !state.home || !state.away) {
-    empty.hidden = false; result.hidden = true; return;
+    empty.hidden = false; result.hidden = true;
+    const read = $("heroRead"); if (read) read.textContent = "";
+    return;
   }
-  let matrix, stats, xgb;
+  let matrix, stats, target;
   try {
     const league = leagueByCode(state.league);
     const dc = rawMatrix(league, state.home, state.away, state.neutral);
-    xgb = state.neutral ? null : hybridProbs(state.league, state.home, state.away);
-    matrix = xgb ? calibrateMatrix(dc, xgb) : blendMatrix(dc, league);
+    target = state.neutral ? null : hybridProbs(state.league, state.home, state.away);
+    matrix = target ? calibrateMatrix(dc, target) : blendMatrix(dc, league);
     stats = markets(matrix);
   } catch (error) {
     empty.hidden = false; result.hidden = true;
     empty.textContent = `No se pudo calcular: ${error.message}`;
+    const read = $("heroRead"); if (read) read.textContent = "";
     return;
   }
   empty.hidden = true; result.hidden = false;
 
   const meta = metaByCode(state.league);
   const league = leagueByCode(state.league);
-  $("matchTitle").textContent = `${state.home} vs ${state.away}`;
-  const mode = state.neutral ? "sede neutral · Dixon-Coles" : (xgb ? "híbrido DC+XGB 50/50" : "Dixon-Coles");
+  $("matchTitle").innerHTML = `${crest(state.home)}${esc(state.home)} <span class="muted">vs</span> ${crest(state.away)}${esc(state.away)}`;
+  const mode = state.neutral ? "sede neutral · Dixon-Coles" : (target ? "1X2 híbrido 50/50 · forma DC" : "Dixon-Coles");
   $("leagueTag").textContent = `${meta.country} · ${meta.name} · ${mode}`;
 
   const probs = stats.probs;
+  const read = $("heroRead");
+  if (read) {
+    read.innerHTML = `${esc(state.home)} <b>${pct(probs.home)}</b> · empate <b>${pct(probs.draw)}</b> · ${esc(state.away)} <b>${pct(probs.away)}</b>`;
+  }
   $("outcomes").innerHTML = [["Local", probs.home, "home"], ["Empate", probs.draw, "draw"], ["Visitante", probs.away, "away"]]
     .map(([label, value, key]) => `
       <div class="outcome ${key}">
@@ -346,11 +483,16 @@ function renderPrediction() {
   $("xg").textContent = `${num(stats.goalsHome)} — ${num(stats.goalsAway)}`;
   $("confidence").textContent = `${(stats.margin * 100).toFixed(1)} pts`;
   $("homeAdv").textContent = state.neutral ? "neutralizada" : `+${Math.round(100 * (Math.exp(league.home_adv) - 1))}% goles`;
-  $("fairOdds").innerHTML = `<span>Cuota justa</span><b>1</b> ${num(1 / probs.home)}<b>X</b> ${num(1 / probs.draw)}<b>2</b> ${num(1 / probs.away)}`;
-  $("confidenceNote").textContent = "Margen = diferencia entre el resultado más probable y el segundo. Un margen bajo indica un partido abierto.";
+  $("fairOdds").innerHTML = `<span>Cuota justa</span><b>1 · Local</b> ${num(1 / probs.home)}<b>X · Empate</b> ${num(1 / probs.draw)}<b>2 · Visitante</b> ${num(1 / probs.away)}`;
+  $("confidenceNote").textContent = target
+    ? "El 1X2 mezcla 50% Dixon-Coles y 50% XGBoost. Marcadores, goles y hándicap conservan la forma de Dixon-Coles. Margen = diferencia entre el resultado más probable y el segundo; un margen bajo indica un partido abierto."
+    : "Margen = diferencia entre el resultado más probable y el segundo. Un margen bajo indica un partido abierto.";
 
   $("scores").innerHTML = stats.scores.map(([x, y, p]) => `<li><span class="score">${x} — ${y}</span><span class="p">${pct(p)}</span></li>`).join("");
-  $("doubleChance").innerHTML = Object.entries(stats.dc).map(([label, value]) => `<span class="chip"><b>${label}</b> ${pct(value)}</span>`).join("");
+  $("doubleChance").innerHTML = Object.entries(stats.dc).map(([label, value]) => {
+    const name = { "1X": "Local o empate", "12": "Local o visitante", "X2": "Empate o visitante" }[label] || label;
+    return `<span class="chip"><b>${label}</b> ${pct(value)} · <span class="muted">${name}</span></span>`;
+  }).join("");
   $("btts").innerHTML = `<span class="chip"><b>Sí</b> ${pct(stats.btts)}</span><span class="chip"><b>No</b> ${pct(1 - stats.btts)}</span>`;
 
   $("ouBody").innerHTML = Object.entries(stats.over).map(([line, value]) => `<tr><td>${line}</td><td>${pct(value)}</td><td>${pct(1 - value)}</td><td>${num(1 / value)}</td></tr>`).join("");
@@ -362,6 +504,7 @@ function renderPrediction() {
 
   renderValue(probs);
   renderContext();
+  retranslate();
 }
 
 function renderValue(probs) {
@@ -405,7 +548,7 @@ function renderContext() {
   $("contextTag").textContent = `${lab.totals.matches} partidos · ${lab.teams.length} equipos`;
   const formRow = (team) => `
     <div class="ctx-team">
-      <div><strong>${esc(team.name)}</strong><span class="note">${team.m} PJ · ${team.pts} pts · Elo ${team.elo}</span></div>
+      <div><strong>${crest(team.name)}${esc(team.name)}</strong><span class="note">${team.m} PJ · ${team.pts} pts · Elo ${team.elo}</span></div>
       <div class="form">${team.form.split("").map((r) => `<i class="${esc(r)}">${esc(formEs(r))}</i>`).join("") || "—"}</div>
       <div class="ctx-metrics">
         <span>Local ${team.home.pts} pts</span>
@@ -561,7 +704,7 @@ function renderLabTeams(lab) {
   $("labTeams").innerHTML = rows.map((team) => `
     <tr>
       <td class="rank">${team.rank}</td>
-      <td><button class="link" type="button" data-team="${esc(team.name)}">${esc(team.name)}</button></td>
+      <td><span class="team-name">${crest(team.name)}<button class="link" type="button" data-team="${esc(team.name)}">${esc(team.name)}</button></span></td>
       <td>${team.m}</td><td>${team.w}</td><td>${team.d}</td><td>${team.l}</td>
       <td>${team.gf}</td><td>${team.ga}</td><td class="${team.gd >= 0 ? "pos" : "neg"}">${signed(team.gd, 0)}</td>
       <td><strong>${team.pts}</strong></td><td>${num(team.ppg, 2)}</td>
@@ -584,7 +727,7 @@ function renderTeamDetail(lab, name) {
   const scopeLabel = inScope && state.labScope === "recent" && lab.recent ? `Temporada ${lab.recent.season}` : "Histórico completo";
   card.hidden = false;
   card.innerHTML = `
-    <div class="card-head"><h2>${esc(team.name)}</h2><span class="tag">${esc(scopeLabel)} · Elo ${team.elo} · ${team.m} PJ</span></div>
+    <div class="card-head"><h2>${crest(team.name)}${esc(team.name)}</h2><span class="tag">${esc(scopeLabel)} · Elo ${team.elo} · ${team.m} PJ</span></div>
     <div class="grid four">
       <div class="metric"><span class="k">Puntos</span><strong>${team.pts}</strong><span class="note">${num(team.ppg, 2)} por partido</span></div>
       <div class="metric"><span class="k">Goles</span><strong>${team.gf}–${team.ga}</strong><span class="note">DG ${signed(team.gd, 0)}</span></div>
@@ -616,6 +759,10 @@ function renderTeamDetail(lab, name) {
         <p class="note">${record.n} partidos: ${record.w}V ${record.d}E ${record.l}D · goles ${record.gf}–${record.ga}</p>
         <ul class="h2h">${rows || "<li class='note'>Sin enfrentamientos.</li>"}</ul>
       </div>
+    </div>
+    <h3>Jugadores</h3>
+    <div class="players">
+      <p class="player-empty">Sin datos de jugadores para este equipo. Se mostrarán cuando exista una fuente con licencia (API-Football o Wikidata).</p>
     </div>`;
   card.querySelectorAll("th").forEach((th) => { th.scope = "col"; });
   $("rivalSelect").addEventListener("change", (event) => {
@@ -862,14 +1009,24 @@ function drawReliability(container, bins, label) {
   const w = 340, h = 260, pad = 40;
   const scaleX = (v) => pad + v * (w - pad - 12);
   const scaleY = (v) => h - pad - v * (h - pad - 12);
-  const path = points.map((b, i) => `${i ? "L" : "M"}${scaleX(b.predicted).toFixed(1)},${scaleY(b.observed).toFixed(1)}`).join(" ");
-  const dots = points.map((b) => `<circle cx="${scaleX(b.predicted).toFixed(1)}" cy="${scaleY(b.observed).toFixed(1)}" r="${Math.min(3 + Math.sqrt(b.count) / 18, 8).toFixed(1)}"><title>${esc(b.bin)}: pred ${pct(b.predicted)} · obs ${pct(b.observed)} · n=${b.count}</title></circle>`).join("");
+  const groups = {};
+  for (const point of points) (groups[point.class || "all"] ||= []).push(point);
+  const colors = { home: "var(--home)", draw: "var(--draw)", away: "var(--away)", all: "var(--green)" };
+  const names = { home: "local", draw: "empate", away: "visitante", all: "mixta" };
+  const series = Object.entries(groups).map(([key, items]) => {
+    const ordered = items.slice().sort((a, b) => a.predicted - b.predicted);
+    const path = ordered.map((b, i) => `${i ? "L" : "M"}${scaleX(b.predicted).toFixed(1)},${scaleY(b.observed).toFixed(1)}`).join(" ");
+    const dots = ordered.map((b) => `<circle cx="${scaleX(b.predicted).toFixed(1)}" cy="${scaleY(b.observed).toFixed(1)}" r="${Math.min(3 + Math.sqrt(b.count) / 18, 8).toFixed(1)}" style="fill:${colors[key] || colors.all}"><title>${esc(names[key] || key)} ${esc(b.bin)}: pred ${pct(b.predicted)} · obs ${pct(b.observed)} · n=${b.count}</title></circle>`).join("");
+    return { key, path, dots, color: colors[key] || colors.all, name: names[key] || key };
+  });
+  const legend = series.map((s, i) => `<g transform="translate(${pad + i * 72}, ${h - 12})"><rect width="9" height="9" rx="2" style="fill:${s.color}"/><text x="14" y="8" class="tick">${esc(s.name)}</text></g>`).join("");
   container.innerHTML = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Curva de fiabilidad ${label}">
     <line x1="${pad}" y1="${h - pad}" x2="${w - 12}" y2="${h - pad}" class="axis"/>
     <line x1="${pad}" y1="${pad}" x2="${pad}" y2="${h - pad}" class="axis"/>
     <line x1="${pad}" y1="${h - pad}" x2="${w - 12}" y2="${pad}" class="diag"/>
-    <path d="${path}" class="line"/>${dots}
-    <text x="${w / 2}" y="${h - 8}" class="axis-label">probabilidad predicha</text>
+    ${series.map((s) => `<path d="${s.path}" class="line" style="stroke:${s.color}"/>${s.dots}`).join("")}
+    ${legend}
+    <text x="${w / 2}" y="${h - 30}" class="axis-label">probabilidad predicha</text>
     <text x="12" y="${h / 2}" transform="rotate(-90 12 ${h / 2})" class="axis-label">frecuencia observada</text>
     <text x="${pad}" y="${h - pad + 14}" class="tick">0</text>
     <text x="${w - 24}" y="${h - pad + 14}" class="tick">1</text>
@@ -928,8 +1085,8 @@ function renderModel() {
 
   const vsDc = bench.models ? bench.models.hybrid_vs_dc?.inference : null;
   $("inferenceNote").textContent = (vsDc
-    ? `IC95% por bootstrap de bloques semanales. BSS = 1 − Brier/Brier baseline. Híbrido frente a Dixon-Coles: Δ Brier ${signed(vsDc.delta_brier, 4)} (${fmtCI(vsDc.delta_brier_ci, 4)}), p ${fmtP(vsDc.p_value)}. `
-    : "IC95% por bootstrap de bloques semanales. BSS = 1 − Brier/Brier baseline. ")
+    ? `IC95% por bootstrap de bloques liga-temporada. BSS = 1 − Brier/Brier baseline. Híbrido frente a Dixon-Coles: Δ Brier ${signed(vsDc.delta_brier, 4)} (${fmtCI(vsDc.delta_brier_ci, 4)}), p ${fmtP(vsDc.p_value)}. `
+    : "IC95% por bootstrap de bloques liga-temporada. BSS = 1 − Brier/Brier baseline. ")
     + "El agregado incluye todas las ligas evaluadas. El subconjunto validado se usa solo para decidir qué ligas publicar y está seleccionado por resultado: no es una estimación insesgada.";
 
   drawReliability($("relChartModel"), metrics.aggregate.reliability, "agregada");
@@ -962,21 +1119,28 @@ function renderMarketing() {
   const totals = metrics.totals || {};
   const lab = (DATA.labIndex && DATA.labIndex.totals) || {};
   const ci = agg.inference && agg.inference.brier_ci;
-  const matches = (totals.matches || 0).toLocaleString("es-ES");
-  const leagues = totals.leagues || 0;
+  const evaluated = agg.n || 0;
+  const evalLeagues = Object.values(metrics.leagues || {}).filter((item) => (item.n || 0) > 0).length;
+  const matches = evaluated.toLocaleString("es-ES");
+  const total = (totals.matches || 0).toLocaleString("es-ES");
+  const leagues = evalLeagues || totals.leagues || 0;
   const teams = (lab.teams || 0).toLocaleString("es-ES");
   const brier = agg.brier !== null && agg.brier !== undefined ? Number(agg.brier).toFixed(3) : "—";
 
   const micro = document.querySelector(".hero-micro");
   if (micro && metrics.data_through) {
-    micro.textContent = `Datos hasta ${metrics.data_through} · gratis, sin registro, sin cookies. El cálculo ocurre en tu navegador.`;
+    micro.textContent = `Datos hasta ${metrics.data_through} · sin registro · 0 cookies propias. Traducción opcional con Google.`;
   }
 
   $("proofMatches").textContent = matches;
+  $("proofTotal").textContent = total;
   $("proofLeagues").textContent = leagues;
   $("proofTeams").textContent = teams;
   $("proofBrier").textContent = `Brier ${brier}`;
   $("proofCI").textContent = ci ? `[${Number(ci[0]).toFixed(3)}–${Number(ci[1]).toFixed(3)}]` : "—";
+  $("proofEce").textContent = agg.inference && agg.inference.ece !== undefined
+    ? `ECE ${(agg.inference.ece * 100).toFixed(2)} pp: desviación media entre la probabilidad publicada y la frecuencia observada.`
+    : "";
 }
 
 function scrollToSection(id, focusId) {
@@ -999,8 +1163,8 @@ function setupMarketing() {
 function setupPredict() {
   fillLeagueSelect($("league"), playableLeagues());
   $("league").addEventListener("change", () => setLeague($("league").value));
-  $("home").addEventListener("change", () => { state.home = $("home").value; renderPrediction(); });
-  $("away").addEventListener("change", () => { state.away = $("away").value; renderPrediction(); });
+  $("home").addEventListener("change", () => { state.home = $("home").value; resetOdds(); renderPrediction(); });
+  $("away").addEventListener("change", () => { state.away = $("away").value; resetOdds(); renderPrediction(); });
   $("swap").addEventListener("click", () => setLeague(state.league, state.away, state.home));
   $("neutral").addEventListener("change", () => { state.neutral = $("neutral").checked; renderPrediction(); });
   for (const key of ["home", "draw", "away"]) {
@@ -1012,10 +1176,7 @@ function setupPredict() {
     });
   }
   $("clearOdds").addEventListener("click", () => {
-    for (const key of ["home", "draw", "away"]) {
-      state.odds[key] = null;
-      $("odds" + key[0].toUpperCase() + key.slice(1)).value = "";
-    }
+    resetOdds();
     if (state.league) renderPrediction();
   });
   const playable = playableLeagues();
@@ -1027,6 +1188,7 @@ function setupPredict() {
 }
 
 async function boot() {
+  setupLanguage();
   document.querySelectorAll("th").forEach((th) => { if (!th.scope) th.scope = "col"; });
   setupTabs();
   try {
@@ -1054,8 +1216,17 @@ async function boot() {
     renderMarketing();
     renderData();
     renderModel();
+    const saved = readStore("pp_lang");
+    if (saved && saved !== "es" && readStore("pp_translate_consent") === "1") {
+      pendingLang = saved;
+      loadGoogleTranslate();
+    }
   } catch (error) {
-    $("dataStamp").textContent = "datos no disponibles";
+    $("dataStamp").textContent = "datos no disponibles · recarga";
+    const panel = document.getElementById("panel-predict");
+    if (panel && panel.hidden) {
+      document.getElementById("tab-predict").click();
+    }
     $("predictEmpty").hidden = false;
     $("predictEmpty").textContent = "No se pudieron cargar los datos. Revisa tu conexión y recarga la página.";
     console.error(error);

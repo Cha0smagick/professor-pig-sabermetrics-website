@@ -161,6 +161,9 @@ def build(
 
     # --- Laboratorio estadistico (por liga, cargado bajo demanda en la web) ---
     lab_index, lab_files = stats.build_lab(matches)
+    valid_codes = [code for code in lab_index if code in LEAGUES and code in results]
+    lab_index = {code: lab_index[code] for code in valid_codes}
+    lab_files = {code: lab_files[code] for code in valid_codes if code in lab_files}
     advanced = stats.advanced_sample(extra)
     overall = stats.totals(matches)
     lab_meta = {
@@ -224,8 +227,7 @@ def build(
             "sources": sources.CATALOG,
         },
     }
-    if hybrid_artifact:
-        files["hybrid.json"] = hybrid_artifact
+    files["hybrid.json"] = hybrid_artifact or {"available": False, "leagues": {}}
     for filename, payload in files.items():
         path = out_dir / filename
         path.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

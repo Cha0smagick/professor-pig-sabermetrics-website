@@ -43,10 +43,13 @@ def metric_set(probs: np.ndarray, obs: np.ndarray) -> dict:
 def brier_decomposition(preds, outcomes, bins: int = BINS) -> dict:
     """Murphy para multiclase: se descompone cada clase y se suma.
 
-    Brier = reliability - resolution + uncertainty. Menor reliability y mayor
-    resolution son mejores. Se documenta como suma de las tres clases.
+    Brier = reliability - resolution + uncertainty + within, donde `within`
+    recoge la varianza dentro de cada bin. Menor reliability y mayor
+    resolution son mejores.
     """
     probs, obs = _as_arrays(preds, outcomes)
+    onehot = np.eye(3)[obs]
+    brier = float(np.mean(np.sum((probs - onehot) ** 2, axis=1)))
     reliability = resolution = uncertainty = 0.0
     for cls in range(3):
         p = probs[:, cls]
@@ -64,10 +67,13 @@ def brier_decomposition(preds, outcomes, bins: int = BINS) -> dict:
             y_bar = float(y[mask].mean())
             reliability += count / len(p) * (p_bar - y_bar) ** 2
             resolution += count / len(p) * (y_bar - base) ** 2
+    within = brier - (reliability - resolution + uncertainty)
     return {
+        "brier": round(brier, 5),
         "reliability": round(float(reliability), 5),
         "resolution": round(float(resolution), 5),
         "uncertainty": round(float(uncertainty), 5),
+        "within": round(float(within), 5),
     }
 
 

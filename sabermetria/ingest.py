@@ -397,8 +397,23 @@ def read_live(path: Path = DEFAULT_LIVE) -> list[dict]:
             continue
         if not all(row.get(key) for key in ("l", "d", "h", "a")):
             continue
+        if row.get("l") not in LEAGUES:
+            continue
         if row.get("hg") is None or row.get("ag") is None:
             continue
+        try:
+            hg, ag = int(row["hg"]), int(row["ag"])
+        except (TypeError, ValueError):
+            continue
+        if not (0 <= hg <= 15 and 0 <= ag <= 15):
+            continue
+        row["hg"], row["ag"] = hg, ag
+        ht = row.get("ht")
+        if isinstance(ht, (list, tuple)) and len(ht) == 2:
+            try:
+                row["ht"] = [int(ht[0]), int(ht[1])]
+            except (TypeError, ValueError):
+                row.pop("ht", None)
         rows.append(row)
     return rows
 

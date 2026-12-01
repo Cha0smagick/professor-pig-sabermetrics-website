@@ -43,8 +43,10 @@ def _outcome(match: dict) -> int:
 
 
 def _block(match: dict) -> str:
-    week = _date.fromisoformat(match["d"]).isocalendar().week
-    return f"{match['s']}-W{week:02d}"
+    # Clúster honesto: la temporada de la liga, no la semana. Los partidos de
+    # una misma temporada comparten modelo y deriva; remuestrear semanas dejaba
+    # fija justo esa variación y estrechaba los intervalos.
+    return str(match["s"])
 
 
 def _metrics(preds: list[dict], outcomes: list[int]) -> dict:
@@ -153,25 +155,28 @@ def _predict(
 
 
 def _reliability(preds: list[dict], outcomes: list[int], bins: int = 10) -> list[dict]:
-    counts = np.zeros(bins)
-    sums = np.zeros(bins)
-    observed = np.zeros(bins)
-    for probs, outcome in zip(preds, outcomes):
-        for cls in range(3):
-            prob = probs[LABELS[cls]]
+    rows = []
+    for cls, label in enumerate(LABELS):
+        counts = np.zeros(bins)
+        sums = np.zeros(bins)
+        observed = np.zeros(bins)
+        for probs, outcome in zip(preds, outcomes):
+            prob = probs[label]
             bucket = min(int(prob * bins), bins - 1)
             counts[bucket] += 1
             sums[bucket] += prob
             observed[bucket] += 1.0 if outcome == cls else 0.0
-    return [
-        {
-            "bin": f"{i / bins:.1f}-{(i + 1) / bins:.1f}",
-            "count": int(counts[i]),
-            "predicted": round(float(sums[i] / counts[i]), 4) if counts[i] else None,
-            "observed": round(float(observed[i] / counts[i]), 4) if counts[i] else None,
-        }
-        for i in range(bins)
-    ]
+        rows.extend(
+            {
+                "class": label,
+                "bin": f"{i / bins:.1f}-{(i + 1) / bins:.1f}",
+                "count": int(counts[i]),
+                "predicted": round(float(sums[i] / counts[i]), 4) if counts[i] else None,
+                "observed": round(float(observed[i] / counts[i]), 4) if counts[i] else None,
+            }
+            for i in range(bins)
+        )
+    return rows
 
 
 @dataclass
@@ -239,9 +244,10 @@ def evaluate_league(matches: list[dict], tune_first: bool = True) -> LeagueResul
     if outcomes:
         baseline["home_accuracy"] = home_hits / len(outcomes)
 
-    if len(matches) >= 120 and len(seasons) >= 2:
+    evaluated = metrics["n"]
+    if evaluated >= 200:
         status = "predictable"
-    elif len(matches) >= 60:
+    elif evaluated >= 60:
         status = "limited"
     else:
         status = "insufficient"
@@ -319,7 +325,7 @@ def aggregate(results: dict[str, LeagueResult], min_n: int = 0, only_validated: 
     total = 0
     weighted = {"brier": 0.0, "logloss": 0.0, "accuracy": 0.0}
     base = {"brier": 0.0, "logloss": 0.0, "accuracy": 0.0}
-    bins = [{"count": 0, "pred": 0.0, "obs": 0.0} for _ in range(10)]
+    bins = {(label, i): {"count": 0, "pred": 0.0, "obs": 0.0} for label in LABELS for i in range(10)}
 
     for code, item in per_league.items():
         if only_validated and not item["validated"]:
@@ -338,18 +344,25 @@ def aggregate(results: dict[str, LeagueResult], min_n: int = 0, only_validated: 
         for bucket in results[code].reliability:
             if bucket["count"] and bucket["predicted"] is not None:
                 index = min(int(float(bucket["bin"].split("-")[0]) * 10), 9)
-                bins[index]["count"] += bucket["count"]
-                bins[index]["pred"] += bucket["predicted"] * bucket["count"]
-                bins[index]["obs"] += bucket["observed"] * bucket["count"]
+                entry = bins[(bucket.get("class", "home"), index)]
+                entry["count"] += bucket["count"]
+                entry["pred"] += bucket["predicted"] * bucket["count"]
+                entry["obs"] += bucket["observed"] * bucket["count"]
 
     reliability = [
         {
+            "class": label,
             "bin": f"{i / 10:.1f}-{(i + 1) / 10:.1f}",
-            "count": entry["count"],
-            "predicted": round(entry["pred"] / entry["count"], 4) if entry["count"] else None,
-            "observed": round(entry["obs"] / entry["count"], 4) if entry["count"] else None,
+            "count": bins[(label, i)]["count"],
+            "predicted": round(bins[(label, i)]["pred"] / bins[(label, i)]["count"], 4)
+            if bins[(label, i)]["count"]
+            else None,
+            "observed": round(bins[(label, i)]["obs"] / bins[(label, i)]["count"], 4)
+            if bins[(label, i)]["count"]
+            else None,
         }
-        for i, entry in enumerate(bins)
+        for label in LABELS
+        for i in range(10)
     ]
 
     if total:

@@ -49,7 +49,8 @@ def test_build_writes_valid_schema(tmp_path):
     assert metrics["leagues"]["en.1"]["n"] > 0
     assert metrics["totals"]["matches"] == 120
     assert "aggregate_validated" in metrics
-    assert len(metrics["aggregate"]["reliability"]) == 10
+    assert len(metrics["aggregate"]["reliability"]) == 30
+    assert {row["class"] for row in metrics["aggregate"]["reliability"]} == {"home", "draw", "away"}
 
 
 def test_build_is_deterministic(tmp_path):

@@ -43,8 +43,8 @@ def _row_features(state: dict, home: str, away: str, day: date) -> list[float]:
     sh = state.get(home) or _empty()
     sa = state.get(away) or _empty()
     eh, ea = sh["elo"], sa["elo"]
-    form_h = sum(sh["pts"]) / 15 if sh["played"] else 0.5
-    form_a = sum(sa["pts"]) / 15 if sa["played"] else 0.5
+    form_h = sum(sh["pts"]) / (3 * len(sh["pts"])) if sh["played"] else 0.5
+    form_a = sum(sa["pts"]) / (3 * len(sa["pts"])) if sa["played"] else 0.5
     gf_h = sum(sh["gf"]) / max(len(sh["gf"]), 1)
     ga_h = sum(sh["ga"]) / max(len(sh["ga"]), 1)
     gf_a = sum(sa["gf"]) / max(len(sa["gf"]), 1)
@@ -130,8 +130,7 @@ def _mix(dc: dict, xgb_probs: np.ndarray) -> dict:
 
 
 def _block_key(key: tuple) -> str:
-    day = date.fromisoformat(key[0])
-    return f"{key[0][:4]}W{day.isocalendar().week:02d}"
+    return key[0][:7]
 
 
 def evaluate_hybrid(matches: list[dict], results: dict[str, LeagueResult]) -> tuple[dict, dict, dict | None]:
@@ -206,7 +205,7 @@ def evaluate_hybrid(matches: list[dict], results: dict[str, LeagueResult]) -> tu
         )
 
     benchmark = _fixed_benchmark(matches, numeric, outcomes, keys, design, codes, model, results)
-    artifact = _deployment_artifact(matches, numeric, leagues, codes)
+    artifact = _deployment_artifact(matches, numeric, leagues, codes, results)
     return hybrid_results, benchmark, artifact
 
 
@@ -303,8 +302,13 @@ def _fixed_benchmark(matches, numeric, outcomes, keys, design, codes, model, res
     }
 
 
-def _deployment_artifact(matches, numeric, leagues, codes) -> dict:
-    """Modelo final (todo el historico) y probabilidades para todos los pares."""
+def _deployment_artifact(matches, numeric, leagues, codes, results) -> dict:
+    """Modelo final (todo el historico) y probabilidades hibridas para todos los pares.
+
+    `pairs` guarda la mezcla 0,5·DC + 0,5·XGB, que es exactamente el modelo
+    evaluado en el benchmark. La web solo puede reconstruir la forma de los
+    marcadores desde DC; las marginales 1X2 son las del hibrido.
+    """
     model = _xgb()
     if model is None:
         return {}
@@ -322,12 +326,16 @@ def _deployment_artifact(matches, numeric, leagues, codes) -> dict:
 
     artifact = {
         "generated_at": snapshot.isoformat(),
+        "data_through": last_day.isoformat(),
         "weights": {"dc": 1 - WEIGHT_XGB, "xgboost": WEIGHT_XGB},
         "features": FEATURES,
         "leagues": {},
     }
     code_index = {code: i for i, code in enumerate(codes)}
     for code, teams in sorted(groups.items()):
+        result = results.get(code)
+        if result is None:
+            continue
         names = sorted(teams)
         rows = []
         for home in names:
@@ -337,9 +345,29 @@ def _deployment_artifact(matches, numeric, leagues, codes) -> dict:
         design[:, : len(FEATURES)] = np.asarray(rows)
         design[:, len(FEATURES) + code_index[code]] = 1.0
         probs = model.predict_proba(design)
+
+        counts = Counter(
+            0 if m["hg"] > m["ag"] else (1 if m["hg"] == m["ag"] else 2)
+            for m in matches if m["l"] == code
+        )
+        total = sum(counts.values()) or 1
+        base = {key: counts[i] / total for i, key in enumerate(("home", "draw", "away"))}
+        alpha = float(result.model.extra.get("alpha", 0.0) or 0.0)
+
         flat = []
-        for prob in probs:
-            flat.extend([int(round(1000 * value)) for value in prob])
+        pair_index = 0
+        for home in names:
+            for away in names:
+                dc = outcome_probs(ratings.score_matrix(result.model, home, away))
+                if alpha:
+                    dc = {key: (1 - alpha) * dc[key] + alpha * base[key] for key in dc}
+                xgb = probs[pair_index]
+                mixed = {
+                    key: (1 - WEIGHT_XGB) * dc[key] + WEIGHT_XGB * float(xgb[i])
+                    for i, key in enumerate(("home", "draw", "away"))
+                }
+                flat.extend([int(round(1000 * mixed[key])) for key in ("home", "draw", "away")])
+                pair_index += 1
         assert len(flat) == len(names) * len(names) * 3
         artifact["leagues"][code] = {"n": len(names), "teams": names, "pairs": flat}
     return artifact

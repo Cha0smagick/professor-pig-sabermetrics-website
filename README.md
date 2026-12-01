@@ -5,12 +5,12 @@ Motor predictivo y laboratorio estadístico de fútbol. Aprende fuerzas de ataqu
 ## Estado actual
 
 - **Datos hasta**: 2026-11-24 (histórico base + actualización diaria).
-- **Cobertura**: 87.224 partidos · 39 competiciones · 1.200 equipos · 19 temporadas.
-- **Modelo publicado**: híbrido **50% Dixon-Coles + 50% XGBoost**, con el peso fijado a priori.
-- **Walk-forward** (n=26.838, 5 temporadas por liga): Brier **0.6126** frente a 0.6512 del baseline; log-loss 1.0216; acierto 48.4%.
+- **Cobertura**: 87.224 partidos · 39 competiciones · 1.200 equipos · 19 temporadas. Evaluados walk-forward: 26.838 (33 ligas con n>0).
+- **Modelo publicado**: híbrido **50% Dixon-Coles + 50% XGBoost**, con el peso fijado a priori. El 1X2 es la mezcla; marcadores, goles y hándicap conservan la forma de Dixon-Coles.
+- **Walk-forward** (n=26.838, 5 temporadas por liga): Brier **0.6127** frente a 0.6512 del baseline; log-loss 1.0218; acierto 48.6%. IC95% del Brier [0.6091–0.6167] por bootstrap de bloques liga-temporada.
 - **Subconjunto con evidencia** (20 de 23 ligas, FDR 5%): Brier **0.6050**, IC95% [0.6013–0.6091], BSS 7,0%, ECE 0,73%, n=22.085. Está seleccionado por resultado: no debe usarse como estimación insesgada.
-- **Comparación a corte fijo** (n=9.592): DC 0.6153 · XGBoost 0.6096 · híbrido 0.6085 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0069, IC95% [0.0054–0.0084], p=0.001. Híbrido frente a XGBoost: +0.0011, IC95% [−0.0004–0.0025], p=0.070 (empate estadístico).
-- **Inferencia**: intervalos por bootstrap de bloques semanales, p unilateral, Benjamini-Hochberg, descomposición de Brier y ECE.
+- **Comparación a corte fijo** (n=9.592): DC 0.6154 · XGBoost 0.6100 · híbrido 0.6087 · baseline 0.6476. Híbrido frente a DC: Δ Brier +0.0067, IC95% [0.0052–0.0083], p=0.001. **Aviso**: DC se ajusta con datos anteriores al corte y XGB usa forma de la jornada anterior; la diferencia incluye esa ventaja de información. Híbrido frente a XGBoost: +0.0013 (empate estadístico).
+- **Inferencia**: intervalos por bootstrap de bloques liga-temporada, p unilateral, Benjamini-Hochberg, descomposición de Brier (con término `within`) y ECE.
 - **Medio tiempo**: 92% observado; los 0-0 finales se imputan como 0-0 al descanso (cobertura con imputación: 99,7%) (base para tiempos y remontadas).
 - **Extra**: 1.332 partidos de Colombia 2022-2024 desde API-Football (marcador, medio tiempo, árbitro y sede).
 
@@ -171,7 +171,7 @@ Todos los mercados salen de la misma matriz. Los hándicaps con línea entera mo
 - Walk-forward: para predecir una temporada solo se entrena con partidos anteriores.
 - Baselines: frecuencias históricas y "local siempre gana".
 - Métricas: Brier multiclase, log-loss, acierto y curva de fiabilidad.
-- **Intervalos**: bootstrap de bloques semanales (no i.i.d.), 1.000 réplicas.
+- **Intervalos**: bootstrap de bloques liga-temporada (no i.i.d.), 1.000 réplicas.
 - **p-valor unilateral** para la mejora en Brier y **Benjamini-Hochberg** sobre las ligas comparadas (FDR 5%).
 - **Brier Skill Score** y descomposición de Murphy (fiabilidad, resolución, incertidumbre).
 - **ECE** y curva de fiabilidad con recuentos por bin.
@@ -192,7 +192,7 @@ Todos los mercados salen de la misma matriz. Los hándicaps con línea entera mo
 - `config/` está en `.gitignore`. Los ficheros locales `config/config.ini` y `config/keys.json` contenían claves API reales y **se han eliminado del árbol local**. Siguen en el historial del repositorio antiguo y en el remoto antiguo.
 - **Rota esas 5 claves en los proveedores** (football-data.org, API-Sports/API-Football, RapidAPI, Scorebat, TheSportsDB). Están en historial público: asume copias.
 - El repositorio nuevo se creó con un commit limpio. El remoto antiguo `Sabermetria-futbol` y la rama local `legacy-main` ya no están enlazados; aun así, borra o haz privado el repo antiguo.
-- La web no lee claves ni hace peticiones externas. CSP restrictiva, `referrer: no-referrer`, sin cookies ni analytics.
+- La web no lee claves. Carga solo los JSON del propio sitio; la única excepción es Google Translate, que se activa tras consentimiento y puede instalar cookies de Google. Sin cookies propias ni analytics.
 - Las GitHub Actions están fijadas por SHA y con permisos mínimos.
 - Consulta `SECURITY.md` para reportar vulnerabilidades.
 

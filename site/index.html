@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://translate.google.com https://translate.googleusercontent.com https://www.google.com https://*.googleapis.com https://*.gstatic.com; style-src 'self' 'unsafe-inline' https://*.googleapis.com https://*.gstatic.com https://fonts.gstatic.com; img-src 'self' data: https://*.googleapis.com https://*.gstatic.com https://fonts.gstatic.com; font-src 'self' https://*.gstatic.com https://fonts.gstatic.com; connect-src 'self' https://*.googleapis.com https://*.gstatic.com https://translate.google.com https://www.google.com; frame-src https://translate.google.com https://translate.googleusercontent.com https://www.google.com https://*.googleapis.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#08120f">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Professor Pigskin's — El fútbol no se adivina: se mide">
-<meta property="og:description" content="Probabilidades de fútbol con un modelo híbrido Dixon-Coles + XGBoost, intervalos de confianza y actualización diaria. Publico el acierto y el error. Sin registro ni cookies.">
+<meta property="og:description" content="Probabilidades de fútbol con un modelo híbrido Dixon-Coles + XGBoost, intervalos de confianza y actualización diaria. Publico el acierto y el error. Sin registro. Traducción opcional con Google.">
 <meta property="og:image" content="https://cha0smagick.github.io/professor-pig-sabermetrics-website/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,12 +26,51 @@
   <div class="brand">
     <img class="logo" src="assets/pigskin.png" alt="" width="64" height="80">
     <div>
-      <h1>Professor Pigskin's</h1>
+      <h1 translate="no">Professor Pigskin's</h1>
       <p>Sports Predictor · laboratorio estadístico</p>
     </div>
   </div>
-  <div class="stamp" id="dataStamp" aria-live="polite">cargando datos…</div>
+  <div class="top-tools">
+    <div class="stamp" id="dataStamp" aria-live="polite">cargando datos…</div>
+    <div class="lang notranslate" id="lang" translate="no">
+      <button class="lang-btn" id="langBtn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langMenu">
+        <span class="flag es" id="langFlag" aria-hidden="true"></span>
+        <span id="langCurrent">ES</span>
+        <span class="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      <div class="lang-menu" id="langMenu" hidden>
+        <p class="lang-title">Idioma · Google Translate</p>
+        <div class="lang-grid" id="langGrid">
+          <button type="button" data-lang="es"><span class="flag es"></span>Español</button>
+          <button type="button" data-lang="en"><span class="flag en"></span>English</button>
+          <button type="button" data-lang="pt"><span class="flag pt"></span>Português</button>
+          <button type="button" data-lang="fr"><span class="flag fr"></span>Français</button>
+          <button type="button" data-lang="de"><span class="flag de"></span>Deutsch</button>
+          <button type="button" data-lang="it"><span class="flag it"></span>Italiano</button>
+          <button type="button" data-lang="nl"><span class="flag nl"></span>Nederlands</button>
+          <button type="button" data-lang="tr"><span class="flag tr"></span>Türkçe</button>
+          <button type="button" data-lang="ru"><span class="flag ru"></span>Русский</button>
+          <button type="button" data-lang="ar"><span class="flag ar"></span>العربية</button>
+          <button type="button" data-lang="zh-CN"><span class="flag zh"></span>中文</button>
+          <button type="button" data-lang="ja"><span class="flag ja"></span>日本語</button>
+        </div>
+        <p class="lang-note">La traducción envía el texto a Google. El resto del sitio no usa cookies propias. <a href="privacidad.html">Privacidad</a></p>
+      </div>
+    </div>
+  </div>
 </header>
+
+<dialog id="langDialog" class="lang-dialog" aria-labelledby="langDialogTitle">
+  <h2 id="langDialogTitle">Traducir con Google</h2>
+  <p>Al activar la traducción, el texto de esta página se envía a Google y Google puede instalar cookies en tu navegador. El resto del sitio sigue sin cookies propias.</p>
+  <p class="note">Puedes seguir leyendo en español sin activar nada. <a href="privacidad.html">Cómo se tratan los datos</a>.</p>
+  <div class="dialog-actions">
+    <button class="btn ghost" type="button" id="langCancel" autofocus>Seguir en español</button>
+    <button class="btn primary" type="button" id="langAccept">Activar traducción</button>
+  </div>
+</dialog>
+
+<div id="google_translate_element" class="gt-hidden" aria-hidden="true"></div>
 
 <nav class="tabs" role="tablist" aria-label="Secciones">
   <button role="tab" id="tab-predict" aria-controls="panel-predict" aria-selected="true">Predecir</button>
@@ -47,11 +86,12 @@
       <p class="eyebrow">Laboratorio abierto · modelo híbrido validado</p>
       <h2 class="hero-title">El fútbol no se adivina.<br><span>Se mide.</span></h2>
       <p class="hero-sub">Probabilidades temporada a temporada, con datos hasta ayer. Publico el acierto y también su error: si el partido está abierto, lo vas a saber.</p>
+      <p class="hero-read" id="heroRead" aria-live="polite"></p>
       <div class="hero-actions">
         <button class="btn primary" type="button" id="heroCta">Probar un partido</button>
         <button class="btn ghost" type="button" id="heroHow">Ver cómo se mide</button>
       </div>
-      <p class="hero-micro">Gratis, sin registro, sin cookies. El cálculo ocurre en tu navegador.</p>
+      <p class="hero-micro">Gratis, sin registro, sin cookies propias. Traducción opcional con Google. El cálculo ocurre en tu navegador.</p>
     </section>
 
     <div class="card controls" id="predictControls">
@@ -84,7 +124,7 @@
           <div class="outcome-row" id="outcomes"></div>
           <div class="xg-row">
             <div><span class="k">Goles esperados</span><strong id="xg">—</strong></div>
-            <div><span class="k">Margen del favorito</span><strong id="confidence">—</strong></div>
+            <div><span class="k" title="Diferencia entre el resultado más probable y el segundo">Margen del favorito</span><strong id="confidence">—</strong></div>
             <div><span class="k">Ventaja local</span><strong id="homeAdv">—</strong></div>
           </div>
           <div class="fair-row" id="fairOdds"></div>
@@ -94,6 +134,7 @@
         <div class="card">
           <h2>Marcadores más probables</h2>
           <ul class="scores" id="scores"></ul>
+          <p class="note">Probabilidad de cada marcador según la forma de Dixon-Coles. No es una calibración por marcador.</p>
           <h3>Doble oportunidad</h3>
           <div class="chips" id="doubleChance"></div>
           <h3>Ambos marcan</h3>
@@ -166,12 +207,13 @@
         <article class="proof-card">
           <span class="proof-kicker">Datos</span>
           <strong id="proofMatches">—</strong>
-          <p>partidos reales en <span id="proofLeagues">—</span> competiciones y <span id="proofTeams">—</span> equipos. Nada escrito a mano: sale de <code>metrics.json</code> en cada build.</p>
+          <p>partidos evaluados de <span id="proofTotal">—</span>, en <span id="proofLeagues">—</span> competiciones y <span id="proofTeams">—</span> equipos. Nada escrito a mano: sale de <code>metrics.json</code> en cada build.</p>
         </article>
         <article class="proof-card">
           <span class="proof-kicker">Error</span>
           <strong id="proofBrier">—</strong>
-          <p>Brier con <span id="proofCI">—</span> de IC95% por bootstrap de bloques semanales. Es el error de la métrica agregada, no un IC por partido: un IC por pronóstico sería falsa precisión.</p>
+          <p>Brier con <span id="proofCI">—</span> de IC95% por bootstrap de bloques liga-temporada. Es el error de la métrica agregada, no un IC por partido: un IC por pronóstico sería falsa precisión.</p>
+          <p class="note" id="proofEce">—</p>
         </article>
         <article class="proof-card">
           <span class="proof-kicker">Sin humo</span>
@@ -405,7 +447,7 @@
     <div class="grid two">
       <div class="card">
         <h2>Comparación de modelos</h2>
-        <p class="note">Mismos partidos fuera de muestra. IC95% por bootstrap de bloques semanales. p unilateral: H1 = mejora el Brier del baseline.</p>
+        <p class="note">Mismos partidos fuera de muestra; solo equipos presentes antes del corte (excluye ascendidos y ligas cortas). DC se ajusta con datos anteriores al corte; XGB usa forma de la jornada anterior, así que la diferencia incluye esa ventaja de información y no solo el modelo. IC95% por bootstrap liga-mes. p unilateral: H1 = mejora el Brier del baseline.</p>
         <div class="table-scroll">
           <table class="data"><thead><tr><th>Modelo</th><th>n</th><th>Brier</th><th>IC95%</th><th>Log-loss</th><th>Acierto</th><th>Δ vs baseline</th><th>p</th></tr></thead><tbody id="benchmarkBody"></tbody></table>
         </div>
@@ -459,7 +501,7 @@
         <dt>BSS</dt><dd>Brier Skill Score: 1 − Brier modelo / Brier baseline. 0% = igual que el baseline; 10% = 10% mejor.</dd>
         <dt>ECE</dt><dd>Error de calibración esperado: diferencia media entre probabilidad dicha y frecuencia observada.</dd>
         <dt>IC95%</dt><dd>Rango de valores compatibles con los datos al 95%. Si cruza el cero en una mejora, no hay evidencia clara.</dd>
-        <dt>Bootstrap de bloques</dt><dd>Remuestreo por semanas completas para no fingir que los partidos son independientes.</dd>
+        <dt>Bootstrap de bloques</dt><dd>Remuestreo por liga y temporada completas para no fingir que los partidos son independientes.</dd>
         <dt>q (FDR)</dt><dd>p ajustado por comparar muchas ligas a la vez. q≤0,05 controla el 5% de falsos descubrimientos.</dd>
         <dt>Elo</dt><dd>Fuerza relativa histórica; 1500 es el punto de partida convencional. No es una probabilidad.</dd>
         <dt>Pythagorean</dt><dd>Puntos esperados según goles a favor y en contra. “Suerte” = puntos reales − esperados.</dd>
@@ -472,7 +514,7 @@
 </main>
 
 <footer>
-  <p>Professor Pigskin's Sports Predictor · Datos: <a href="https://github.com/openfootball/football.json" rel="noopener noreferrer">openfootball</a> (CC BY-SA), API-Football y fuentes públicas. Modelo: híbrido Dixon-Coles + XGBoost. Cálculo íntegro en tu navegador.</p>
+  <p>Professor Pigskin's Sports Predictor · Datos: <a href="https://github.com/openfootball/football.json" rel="noopener noreferrer">openfootball</a> (CC BY-SA), API-Football y fuentes públicas. Modelo: híbrido Dixon-Coles + XGBoost. Cálculo íntegro en tu navegador. · <a href="privacidad.html">Privacidad</a></p>
 </footer>
 
 <script src="app.js"></script>
