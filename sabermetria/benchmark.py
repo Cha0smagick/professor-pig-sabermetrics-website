@@ -129,10 +129,6 @@ def _mix(dc: dict, xgb_probs: np.ndarray) -> dict:
     }
 
 
-def _block_key(key: tuple) -> str:
-    return key[0][:7]
-
-
 def evaluate_hybrid(matches: list[dict], results: dict[str, LeagueResult]) -> tuple[dict, dict, dict | None]:
     """Recalcula cada liga con el ensemble y devuelve benchmark + artefacto web."""
     model = _xgb()
@@ -145,6 +141,7 @@ def evaluate_hybrid(matches: list[dict], results: dict[str, LeagueResult]) -> tu
     design, codes = _design(numeric, leagues)
     dates = np.array([key[0] for key in keys])
     index_by_key = {key: i for i, key in enumerate(keys)}
+    season_of = {(m["d"], m["h"], m["a"]): m["s"] for m in matches}
 
     season_by_key: dict[tuple, str] = {}
     for result in results.values():
@@ -175,7 +172,7 @@ def evaluate_hybrid(matches: list[dict], results: dict[str, LeagueResult]) -> tu
             dc_preds.append(dc)
             base_preds.append(base)
             outs.append(outcomes[index_by_key[key]])
-            blocks.append(f"{code}|{_block_key(key)}")
+            blocks.append(f"{code}|{season_of.get(key, key[0][:4])}")
         if not preds:
             continue
         metrics = inference.metric_set(
@@ -256,6 +253,7 @@ def _fixed_benchmark(matches, numeric, outcomes, keys, design, codes, model, res
                 dc[key] = probs
 
     dc_preds, xgb_preds, base_preds, outs, blocks = [], [], [], [], []
+    season_of = {(m["d"], m["h"], m["a"]): m["s"] for m in matches}
     for key in test_keys:
         code = league_by_key.get(key)
         if key not in dc or code not in base:
@@ -264,7 +262,7 @@ def _fixed_benchmark(matches, numeric, outcomes, keys, design, codes, model, res
         xgb_preds.append(dict(zip(("home", "draw", "away"), by_key[key])))
         base_preds.append(base[code])
         outs.append(outcomes[index_by_key[key]])
-        blocks.append(f"{code}|{_block_key(key)}")
+        blocks.append(f"{code}|{season_of.get(key, key[0][:4])}")
     if not outs:
         return {"available": False, "note": "sin interseccion DC/XGB"}
 

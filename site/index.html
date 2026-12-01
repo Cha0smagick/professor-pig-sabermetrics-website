@@ -54,7 +54,7 @@
           <button type="button" data-lang="zh-CN"><span class="flag zh"></span>中文</button>
           <button type="button" data-lang="ja"><span class="flag ja"></span>日本語</button>
         </div>
-        <p class="lang-note">La traducción envía el texto a Google. El resto del sitio no usa cookies propias. <a href="privacidad.html">Privacidad</a></p>
+        <p class="lang-note">La traducción envía el texto a Google y cubre el contenido a medida que haces scroll; lo que cambia después puede quedarse en español. El resto del sitio no usa cookies propias. <a href="privacidad.html">Privacidad</a></p>
       </div>
     </div>
   </div>
@@ -340,6 +340,7 @@
       <p class="note">Ordena pulsando las cabeceras. Clic en un equipo para abrir su perfil y el historial contra un rival. Las fuerzas son estimaciones puntuales contraídas; no se publica IC por parámetro porque la dirección ataque+defensa no está identificada. La incertidumbre se expresa en la distribución de probabilidad del partido.</p>
       <div class="table-scroll">
         <table class="data sortable" id="labTeamsTable">
+          <caption class="sr-only">Clasificación de equipos con puntos, goles, forma y Elo</caption>
           <thead><tr>
             <th data-sort="rank">#</th>
             <th data-sort="name">Equipo</th>
@@ -449,7 +450,7 @@
         <h2>Comparación de modelos</h2>
         <p class="note">Mismos partidos fuera de muestra; solo equipos presentes antes del corte (excluye ascendidos y ligas cortas). DC se ajusta con datos anteriores al corte; XGB usa forma de la jornada anterior, así que la diferencia incluye esa ventaja de información y no solo el modelo. IC95% por bootstrap liga-mes. p unilateral: H1 = mejora el Brier del baseline.</p>
         <div class="table-scroll">
-          <table class="data"><thead><tr><th>Modelo</th><th>n</th><th>Brier</th><th>IC95%</th><th>Log-loss</th><th>Acierto</th><th>Δ vs baseline</th><th>p</th></tr></thead><tbody id="benchmarkBody"></tbody></table>
+          <table class="data"><caption class="sr-only">Comparación de baseline, Dixon-Coles, XGBoost e híbrido a corte fijo</caption><thead><tr><th>Modelo</th><th>n</th><th>Brier</th><th>IC95%</th><th>Log-loss</th><th>Acierto</th><th>Δ vs baseline</th><th>p</th></tr></thead><tbody id="benchmarkBody"></tbody></table>
         </div>
       </div>
       <div class="card">
@@ -479,7 +480,7 @@
     <div class="card">
       <div class="card-head"><h2>Resultados por competición</h2><span class="note">Solo se publican predicciones de ligas con evidencia suficiente (FDR 5%)</span></div>
       <div class="table-scroll">
-        <table class="data"><thead><tr><th>Competición</th><th>Datos</th><th>Estado</th><th>n</th><th>Brier híbrido</th><th>Brier DC</th><th>IC95%</th><th>Δ vs baseline</th><th>p vs baseline</th><th>q baseline</th><th>Acierto</th><th>Cobertura</th></tr></thead><tbody id="metricsBody"></tbody></table>
+        <table class="data"><caption class="sr-only">Métricas por competición: muestra, Brier, intervalo, significancia y cobertura</caption><thead><tr><th>Competición</th><th>Datos</th><th>Estado</th><th>n</th><th>Brier híbrido</th><th>Brier DC</th><th>IC95%</th><th>Δ vs baseline</th><th>p vs baseline</th><th>q baseline</th><th>Acierto</th><th>Cobertura</th></tr></thead><tbody id="metricsBody"></tbody></table>
       </div>
       <p class="note">Δ y p son frente al baseline de frecuencias (no frente a DC). La comparación híbrido vs DC se testea en el bloque superior con los mismos partidos. q es el p ajustado por comparaciones múltiples (Benjamini-Hochberg). Cobertura: partidos evaluables; los equipos sin historial se omiten.</p>
     </div>

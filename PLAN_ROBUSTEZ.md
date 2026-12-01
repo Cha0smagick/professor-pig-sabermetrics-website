@@ -143,7 +143,7 @@ Regla: cada tarea se cierra con una verificación ejecutada, no con una opinión
 
 Hecho y verificado:
 - E1/E3: `hybrid.json` guarda la mezcla 0,5·DC+0,5·XGB; la web la etiqueta «1X2 híbrido · forma DC» y ya no muestra XGB puro como híbrido.
-- E4: bloques bootstrap `liga-temporada`; IC del Brier [0,6091–0,6167], 941 bloques.
+- E4: bloques bootstrap `liga-temporada`; IC del Brier [0,6054-0,6198], 107 bloques.
 - E5/E6: fiabilidad por clase (30 filas), `within` en la descomposición y test de identidad estricto.
 - E8: gradiente de τ corregido con los factores λ.
 - E9/M2: `status` exige n≥200.
@@ -151,7 +151,7 @@ Hecho y verificado:
 - B4/C2c: `read_live` valida liga, marcador 0-15 y medio tiempo; `export` filtra laboratorio a ligas con resultado.
 - C1c: cuotas se limpian al cambiar liga, equipo, intercambio o «Limpiar».
 - C3c/C4c: cache de laboratorio borra promesas rechazadas; fetch con timeout; error global visible.
-- C3: la web muestra «26.838 evaluados de 87.224» y 33 ligas con n>0.
+- C3: la web muestra «26.574 evaluados de 87.239» y 33 ligas con n>0.
 - A4/E7: el benchmark declara que excluye ascendidos y ligas cortas.
 - C2: se añadió el aviso de que DC está congelado y XGB usa forma semanal; **la comparación justa queda pendiente**.
 - X1: banderas SVG, consentimiento, Google Translate bajo cookie `googtrans`, CSP mínima viable, privacidad y copy «0 cookies propias».
