@@ -276,10 +276,14 @@ function updateLangUI(code) {
 
 function applyLang(code) {
   const current = readStore("pp_lang") || "es";
+  const scope = location.pathname.startsWith("/professor-pig-sabermetrics-website/")
+    ? "/professor-pig-sabermetrics-website/"
+    : "/";
   if (code === "es") {
+    document.cookie = `googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=${scope}`;
     document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
   } else {
-    document.cookie = `googtrans=/es/${code};path=/`;
+    document.cookie = `googtrans=/es/${code};path=${scope}`;
   }
   writeStore("pp_lang", code);
   updateLangUI(code);
