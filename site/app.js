@@ -228,7 +228,7 @@ function fillTeamSelect(select, code, selected) {
 }
 
 async function fetchJSON(path) {
-  const response = await fetch(path, { signal: AbortSignal.timeout(15000) });
+  const response = await fetch(path, { signal: AbortSignal.timeout(15000), cache: "no-cache" });
   if (!response.ok) throw new Error(`${path} ${response.status}`);
   return response.json();
 }
