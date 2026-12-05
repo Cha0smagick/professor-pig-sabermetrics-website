@@ -32,7 +32,7 @@ jobs:
       - name: Clonar openfootball actualizado
         run: git clone --depth 1 https://github.com/openfootball/football.json.git "$RUNNER_TEMP/football.json"
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
