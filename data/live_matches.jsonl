@@ -21,3 +21,7 @@
 {"l":"de.1","s":"2026-27","d":"2026-11-29","h":"SC Freiburg","a":"RB Leipzig","hg":2,"ag":2,"src":"openligadb","ht":[2,0]}
 {"l":"de.1","s":"2026-27","d":"2026-11-29","h":"TSG Hoffenheim","a":"FC Augsburg","hg":0,"ag":4,"src":"openligadb","ht":[0,4]}
 {"l":"de.1","s":"2026-27","d":"2026-11-29","h":"Borussia Dortmund","a":"Bayer 04 Leverkusen","hg":1,"ag":2,"src":"openligadb","ht":[1,0]}
+{"l":"br.1","s":"2026","d":"2026-12-03","h":"Athletico Paranaense","a":"São Paulo","hg":1,"ag":1,"src":"thesportsdb"}
+{"l":"br.1","s":"2026","d":"2026-12-03","h":"Bahia","a":"Atlético Mineiro","hg":2,"ag":1,"src":"thesportsdb"}
+{"l":"br.1","s":"2026","d":"2026-12-03","h":"Bragantino","a":"Fluminense","hg":2,"ag":1,"src":"thesportsdb"}
+{"l":"de.1","s":"2026-27","d":"2026-12-04","h":"FC Bayern München","a":"SC Paderborn 07","hg":1,"ag":0,"src":"openligadb","ht":[1,0]}

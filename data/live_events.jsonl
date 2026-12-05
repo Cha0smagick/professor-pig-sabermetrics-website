@@ -194,3 +194,46 @@
 {"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-11-29","home":"Mountfield HK","away":"Litvinov","hg":2,"ag":0,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-11-29","home":"MIN","away":"CHI","hg":2,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-11-29","home":"VAN","away":"BOS","hg":3,"ag":4,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-03","home":"Brisbane Bullets","away":"Perth Wildcats","hg":85,"ag":101,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"EuroCup Women","date":"2026-12-03","home":"BLMA Women","away":"AZS AJP Gorzów Wielkopolski Women","hg":94,"ag":68,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"EuroCup Women","date":"2026-12-03","home":"ŽKK Celje","away":"Nyon Basket Féminin","hg":75,"ag":72,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-03","home":"Venados de Mazatlán","away":"Naranjeros de Hermosillo","hg":1,"ag":9,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-03","home":"Tomateros de Culiacán","away":"Yaquis de Obregón","hg":3,"ag":4,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-03","home":"Mayos de Navojoa","away":"Algodoneros de Guasave","hg":5,"ag":6,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Brazilian Serie A","date":"2026-12-03","home":"Athletico Paranaense","away":"São Paulo","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Brazilian Serie A","date":"2026-12-03","home":"Bahia","away":"Atlético Mineiro","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Brazilian Serie A","date":"2026-12-03","home":"Bragantino","away":"Fluminense","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-03","home":"KC","away":"LA","hg":17,"ag":10,"source":"nflverse"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-03","home":"Örebro HK","away":"Luleå HF","hg":6,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-03","home":"Rögle BK","away":"Växjö Lakers","hg":1,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-03","home":"IF Björklöven","away":"Djurgårdens IF","hg":4,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"FLA","away":"TOR","hg":2,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"NJD","away":"OTT","hg":5,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"COL","away":"DET","hg":4,"ag":0,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"SJS","away":"NYR","hg":3,"ag":10,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"CBJ","away":"CAR","hg":3,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"NYI","away":"PHI","hg":3,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"CHI","away":"NSH","hg":0,"ag":6,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"BUF","away":"CGY","hg":4,"ag":0,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"WSH","away":"EDM","hg":2,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"DAL","away":"SEA","hg":3,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"UTA","away":"VGK","hg":1,"ag":6,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-03","home":"MIN","away":"LAK","hg":5,"ag":3,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-04","home":"New Zealand Breakers","away":"Melbourne United","hg":99,"ag":107,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-04","home":"Illawarra Hawks","away":"Sydney Kings","hg":100,"ag":87,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Spanish Primera FEB","date":"2026-12-04","home":"CB Tizona","away":"CD Estela","hg":91,"ag":76,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-04","home":"Venados de Mazatlán","away":"Naranjeros de Hermosillo","hg":1,"ag":2,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-04","home":"Tomateros de Culiacán","away":"Yaquis de Obregón","hg":3,"ag":6,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-04","home":"Cañeros de Los Mochis","away":"Charros de Jalisco","hg":4,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Norwegian Eliteserien","date":"2026-12-04","home":"Molde","away":"Viking","hg":3,"ag":5,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Georgian Erovnuli Liga 2","date":"2026-12-04","home":"Aragvi Dusheti","away":"Sioni","hg":0,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Georgian Erovnuli Liga 2","date":"2026-12-04","home":"Gareji","away":"Shturmi","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-04","home":"Los Angeles Rams","away":"Kansas City Chiefs","hg":10,"ag":17,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-04","home":"Liberty","away":"Jacksonville State","hg":17,"ag":20,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-04","home":"Energie Karlovy Vary","away":"Litvinov","hg":4,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-04","home":"Vitkovice","away":"Plzen","hg":2,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-04","home":"Dynamo Pardubice","away":"Olomouc","hg":4,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-04","home":"SJS","away":"NYI","hg":3,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-04","home":"CHI","away":"STL","hg":0,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-04","home":"BUF","away":"VAN","hg":6,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-04","home":"SEA","away":"ANA","hg":4,"ag":7,"source":"nhl-api"}
