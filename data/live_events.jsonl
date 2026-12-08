@@ -300,11 +300,18 @@
 {"sport":"baloncesto","league":"German BBL","date":"2026-12-07","home":"Ulm","away":"Bamberg Baskets","hg":84,"ag":105,"source":"thesportsdb"}
 {"sport":"baloncesto","league":"Polish Basketball League","date":"2026-12-07","home":"Anwil","away":"MKS Dąbrowa Górnicza","hg":107,"ag":83,"source":"thesportsdb"}
 {"sport":"baloncesto","league":"Polish Basketball League","date":"2026-12-07","home":"Czarni Słupsk","away":"GTK Gliwice","hg":78,"ag":74,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-07","home":"Naranjeros de Hermosillo","away":"Cañeros de Los Mochis","hg":3,"ag":4,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-07","home":"Yaquis de Obregón","away":"Algodoneros de Guasave","hg":5,"ag":1,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Liga de Béisbol Profesional Roberto Clemente","date":"2026-12-07","home":"Gigantes de Carolina","away":"Leones de Ponce","hg":8,"ag":3,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Danish Superliga","date":"2026-12-07","home":"Viborg","away":"Sønderjyske","hg":2,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Italian Serie A","date":"2026-12-07","home":"Fiorentina","away":"Cagliari","hg":3,"ag":1,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Italian Serie A","date":"2026-12-07","home":"Venezia","away":"Sassuolo","hg":2,"ag":1,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-07","home":"Pittsburgh Steelers","away":"Houston Texans","hg":13,"ag":10,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-07","home":"DAL","away":"SEA","hg":10,"ag":36,"source":"nflverse"}
 {"sport":"hockey hielo","league":"Danish Metal Ligaen","date":"2026-12-07","home":"Rødovre Mighty Bulls","away":"Esbjerg Energy","hg":2,"ag":7,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Danish Metal Ligaen","date":"2026-12-07","home":"Aalborg Pirates","away":"Odense Bulldogs","hg":4,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American AHL","date":"2026-12-07","home":"Coachella Valley Firebirds","away":"Bakersfield Condors","hg":4,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-07","home":"COL","away":"NYI","hg":2,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-07","home":"CBJ","away":"TBL","hg":3,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-07","home":"NJD","away":"NYR","hg":9,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-07","home":"WSH","away":"VAN","hg":4,"ag":2,"source":"nhl-api"}
