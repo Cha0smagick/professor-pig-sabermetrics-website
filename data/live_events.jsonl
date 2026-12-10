@@ -350,3 +350,6 @@
 {"sport":"hockey hielo","league":"Finnish Liiga","date":"2026-12-09","home":"Ässät","away":"KooKoo","hg":3,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Finnish Liiga","date":"2026-12-09","home":"Jokerit","away":"Kärpät","hg":4,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Finnish Liiga","date":"2026-12-09","home":"Jukurit","away":"HIFK","hg":4,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-09","home":"DET","away":"NJD","hg":1,"ag":7,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-09","home":"TOR","away":"DAL","hg":0,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-09","home":"SJS","away":"LAK","hg":3,"ag":6,"source":"nhl-api"}
