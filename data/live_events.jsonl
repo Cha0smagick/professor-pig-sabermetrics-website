@@ -362,6 +362,7 @@
 {"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-10","home":"Lion City Sailors","away":"Persib Bandung","hg":3,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-10","home":"Công An Hà Nội","away":"Svay Rieng","hg":1,"ag":1,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Serbian Super Liga","date":"2026-12-10","home":"Radnički 1923","away":"Partizan Belgrade","hg":1,"ag":3,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-10","home":"MIN","away":"NE","hg":10,"ag":9,"source":"nflverse"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-10","home":"Reading Royals","away":"Worcester Railers","hg":1,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-10","home":"Greenville Swamp Rabbits","away":"South Carolina Stingrays","hg":2,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-10","home":"New Mexico Goatheads","away":"Adirondack Thunder","hg":1,"ag":4,"source":"thesportsdb"}
@@ -373,3 +374,6 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"CGY","away":"NYI","hg":3,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"MIN","away":"CBJ","hg":4,"ag":7,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"CHI","away":"WPG","hg":2,"ag":5,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"STL","away":"UTA","hg":1,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"NSH","away":"VAN","hg":5,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-10","home":"WSH","away":"SEA","hg":6,"ag":3,"source":"nhl-api"}
