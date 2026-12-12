@@ -393,3 +393,4 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-11","home":"NYR","away":"DET","hg":5,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-11","home":"CGY","away":"PHI","hg":0,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-11","home":"NYI","away":"CAR","hg":2,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-11","home":"LAK","away":"SJS","hg":2,"ag":5,"source":"nhl-api"}
