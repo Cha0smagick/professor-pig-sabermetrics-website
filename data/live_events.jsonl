@@ -446,8 +446,11 @@
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-13","home":"LAC","away":"LV","hg":41,"ag":18,"source":"nflverse"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-13","home":"NYG","away":"SEA","hg":10,"ag":38,"source":"nflverse"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-13","home":"LA","away":"SF","hg":12,"ag":27,"source":"nflverse"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-13","home":"BUF","away":"GB","hg":40,"ag":37,"source":"nflverse"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-13","home":"Indy Fuel","away":"Bloomington Bison","hg":2,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-13","home":"Jacksonville IceMen","away":"Florida Everblades","hg":2,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-13","home":"Reading Royals","away":"Trois-Rivières Lions","hg":2,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-13","home":"BOS","away":"CAR","hg":1,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-13","home":"CBJ","away":"NYR","hg":1,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-13","home":"ANA","away":"TOR","hg":4,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-13","home":"TBL","away":"STL","hg":7,"ag":2,"source":"nhl-api"}
