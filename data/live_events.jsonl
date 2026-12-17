@@ -510,3 +510,7 @@
 {"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-16","home":"Bílí Tygři Liberec","away":"Motor České Budějovice","hg":7,"ag":0,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-16","home":"Avtomobilist Yekaterinburg","away":"Neftekhimik Nizhnekamsk","hg":6,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-16","home":"Ak Bars Kazan","away":"Salavat Yulaev Ufa","hg":6,"ag":5,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"NYR","away":"PHI","hg":2,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"NYI","away":"COL","hg":3,"ag":5,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"VAN","away":"ANA","hg":2,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"SJS","away":"VGK","hg":4,"ag":3,"source":"nhl-api"}
