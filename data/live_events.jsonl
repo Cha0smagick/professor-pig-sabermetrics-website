@@ -497,3 +497,16 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-15","home":"TOR","away":"MIN","hg":2,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-15","home":"NYI","away":"UTA","hg":3,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-15","home":"WSH","away":"DAL","hg":3,"ag":1,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-16","home":"Perth Wildcats","away":"Melbourne United","hg":113,"ag":123,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Basketball Champions League","date":"2026-12-16","home":"BK Pardubice","away":"BC Juventus","hg":91,"ag":96,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Basketball Champions League","date":"2026-12-16","home":"Falco KC","away":"Antwerp Giants","hg":80,"ag":81,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-16","home":"Tomateros de Culiacán","away":"Águilas de Mexicali","hg":3,"ag":2,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-16","home":"Yaquis de Obregón","away":"Naranjeros de Hermosillo","hg":7,"ag":1,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-16","home":"Mayos de Navojoa","away":"Charros de Jalisco","hg":2,"ag":3,"source":"thesportsdb"}
+{"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-16","home":"Borneo Samarinda","away":"Ratchaburi","hg":1,"ag":2,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Polish Ekstraklasa","date":"2026-12-16","home":"Jagiellonia Białystok","away":"Pogoń Szczecin","hg":1,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-16","home":"Công An Hồ Chí Minh City","away":"Kuching City","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-16","home":"North Texas","away":"Buffalo","hg":44,"ag":35,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-16","home":"Bílí Tygři Liberec","away":"Motor České Budějovice","hg":7,"ag":0,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-16","home":"Avtomobilist Yekaterinburg","away":"Neftekhimik Nizhnekamsk","hg":6,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-16","home":"Ak Bars Kazan","away":"Salavat Yulaev Ufa","hg":6,"ag":5,"source":"thesportsdb"}
