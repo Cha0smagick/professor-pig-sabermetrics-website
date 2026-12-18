@@ -514,3 +514,16 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"NYI","away":"COL","hg":3,"ag":5,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"VAN","away":"ANA","hg":2,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-16","home":"SJS","away":"VGK","hg":4,"ag":3,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-17","home":"Sydney Kings","away":"Cairns Taipans","hg":97,"ag":70,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"NCAA Division I Basketball Mens","date":"2026-12-17","home":"Butler","away":"USC Upstate","hg":88,"ag":48,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"EuroLeague Basketball","date":"2026-12-17","home":"Fenerbahçe Basketbol","away":"Maccabi Tel Aviv BC","hg":98,"ag":85,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-17","home":"Tomateros de Culiacán","away":"Águilas de Mexicali","hg":9,"ag":2,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-17","home":"Yaquis de Obregón","away":"Naranjeros de Hermosillo","hg":9,"ag":7,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-17","home":"Cañeros de Los Mochis","away":"Venados de Mazatlán","hg":9,"ag":5,"source":"thesportsdb"}
+{"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-17","home":"Persib Bandung","away":"Johor Darul Ta'zim","hg":0,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"ASEAN Club Championship","date":"2026-12-17","home":"Svay Rieng","away":"Lion City Sailors","hg":2,"ag":2,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Polish Ekstraklasa","date":"2026-12-17","home":"Wisła Płock","away":"Lech Poznań","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-17","home":"Fresno State","away":"South Alabama","hg":38,"ag":7,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-17","home":"Färjestad BK","away":"Örebro HK","hg":5,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-17","home":"HV71","away":"Brynäs IF","hg":1,"ag":4,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-17","home":"IF Björklöven","away":"Rögle BK","hg":3,"ag":2,"source":"thesportsdb"}
