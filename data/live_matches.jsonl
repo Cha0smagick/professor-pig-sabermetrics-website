@@ -49,3 +49,6 @@
 {"l":"de.1","s":"2026-27","d":"2026-12-13","h":"SV Werder Bremen","a":"Bayer 04 Leverkusen","hg":0,"ag":3,"src":"openligadb","ht":[0,1]}
 {"l":"it.1","s":"2026-27","d":"2026-12-14","h":"Juventus","a":"Monza","hg":1,"ag":2,"src":"thesportsdb"}
 {"l":"it.1","s":"2026-27","d":"2026-12-14","h":"Atalanta","a":"Genoa","hg":3,"ag":0,"src":"thesportsdb"}
+{"l":"de.1","s":"2026-27","d":"2026-12-18","h":"FC Bayern München","a":"SV Werder Bremen","hg":2,"ag":0,"src":"openligadb","ht":[1,0]}
+{"l":"it.1","s":"2026-27","d":"2026-12-18","h":"Frosinone","a":"Lazio","hg":2,"ag":6,"src":"thesportsdb"}
+{"l":"it.1","s":"2026-27","d":"2026-12-18","h":"Lecce","a":"Inter Milan","hg":1,"ag":5,"src":"thesportsdb"}

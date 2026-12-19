@@ -536,3 +536,16 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-17","home":"TOR","away":"NJD","hg":1,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-17","home":"DAL","away":"EDM","hg":1,"ag":5,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-17","home":"CAR","away":"UTA","hg":0,"ag":1,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-18","home":"New Zealand Breakers","away":"Tasmania JackJumpers","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"German ProA","date":"2026-12-18","home":"Paderborn Baskets","away":"USC Heidelberg","hg":67,"ag":82,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"German ProA","date":"2026-12-18","home":"Baskets Wolmirstedt","away":"Tigers Tübingen","hg":81,"ag":78,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Italian Serie A","date":"2026-12-18","home":"Frosinone","away":"Lazio","hg":2,"ag":6,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Italian Serie A","date":"2026-12-18","home":"Lecce","away":"Inter Milan","hg":1,"ag":5,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Croatian First Football League","date":"2026-12-18","home":"Istra 1961","away":"Osijek","hg":1,"ag":3,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-18","home":"Los Angeles Chargers","away":"San Francisco 49ers","hg":21,"ag":31,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-18","home":"Florida Atlantic","away":"UConn","hg":17,"ag":42,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-18","home":"Alabama","away":"Cincinnati","hg":37,"ag":27,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-18","home":"Motor České Budějovice","away":"Mladá Boleslav","hg":3,"ag":2,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-18","home":"Plzen","away":"Bílí Tygři Liberec","hg":4,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Czech Extraliga","date":"2026-12-18","home":"Kometa Brno","away":"Litvinov","hg":3,"ag":2,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-18","home":"CHI","away":"OTT","hg":5,"ag":1,"source":"nhl-api"}
