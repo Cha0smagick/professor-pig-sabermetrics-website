@@ -572,9 +572,16 @@
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-19","home":"BYU","away":"Indiana","hg":31,"ag":21,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-19","home":"Tennessee","away":"Iowa","hg":24,"ag":25,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-19","home":"SEA","away":"PHI","hg":25,"ag":17,"source":"nflverse"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-19","home":"CHI","away":"BUF","hg":28,"ag":34,"source":"nflverse"}
 {"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-19","home":"Luleå HF","away":"Växjö Lakers","hg":4,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-19","home":"HV71","away":"Frölunda HC","hg":1,"ag":0,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-19","home":"Djurgårdens IF","away":"Rögle BK","hg":4,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"BOS","away":"NJD","hg":2,"ag":5,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"CGY","away":"FLA","hg":1,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"UTA","away":"EDM","hg":2,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"TBL","away":"TOR","hg":5,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"STL","away":"WSH","hg":5,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"LAK","away":"CBJ","hg":5,"ag":6,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"MTL","away":"MIN","hg":4,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"DAL","away":"WPG","hg":2,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-19","home":"SJS","away":"VAN","hg":2,"ag":1,"source":"nhl-api"}
