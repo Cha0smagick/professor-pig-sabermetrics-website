@@ -663,3 +663,8 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"BUF","away":"PIT","hg":4,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"MTL","away":"CBJ","hg":3,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"TOR","away":"DET","hg":3,"ag":6,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"WPG","away":"NSH","hg":3,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"CGY","away":"DAL","hg":2,"ag":5,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"LAK","away":"MIN","hg":9,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"VGK","away":"ANA","hg":1,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"SJS","away":"SEA","hg":5,"ag":2,"source":"nhl-api"}
