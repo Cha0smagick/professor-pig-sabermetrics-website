@@ -668,3 +668,18 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"LAK","away":"MIN","hg":9,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"VGK","away":"ANA","hg":1,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-22","home":"SJS","away":"SEA","hg":5,"ag":2,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-23","home":"Melbourne United","away":"Cairns Taipans","hg":91,"ag":99,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"German ProA","date":"2026-12-23","home":"Nürnberg Falcons BC","away":"SparkassenStars Bochum","hg":67,"ag":80,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"German ProA","date":"2026-12-23","home":"Tigers Tübingen","away":"Bayreuth","hg":96,"ag":84,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Charros de Jalisco","away":"Venados de Mazatlán","hg":14,"ag":10,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Yaquis de Obregón","away":"Cañeros de Los Mochis","hg":11,"ag":0,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Algodoneros de Guasave","away":"Mayos de Navojoa","hg":11,"ag":5,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Huntly","away":"Formartine United","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Strathspey Thistle","away":"Banks o' Dee","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish League 1","date":"2026-12-23","home":"Ross County","away":"Montrose","hg":0,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-23","home":"Washington","away":"Arizona State","hg":41,"ag":23,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-23","home":"Jacksonville State","away":"Louisiana","hg":25,"ag":31,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-23","home":"Air Force","away":"UTSA","hg":31,"ag":7,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Barys Nur-Sultan","away":"Ak Bars Kazan","hg":0,"ag":2,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Severstal Cherepovets","away":"Avangard Omsk","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Dinamo Minsk","away":"HC Sochi","hg":5,"ag":1,"source":"thesportsdb"}
