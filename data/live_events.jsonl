@@ -674,8 +674,8 @@
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Charros de Jalisco","away":"Venados de Mazatlán","hg":14,"ag":10,"source":"thesportsdb"}
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Yaquis de Obregón","away":"Cañeros de Los Mochis","hg":11,"ag":0,"source":"thesportsdb"}
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-23","home":"Algodoneros de Guasave","away":"Mayos de Navojoa","hg":11,"ag":5,"source":"thesportsdb"}
-{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Huntly","away":"Formartine United","hg":null,"ag":null,"source":"thesportsdb"}
-{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Strathspey Thistle","away":"Banks o' Dee","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Huntly","away":"Formartine United","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-23","home":"Strathspey Thistle","away":"Banks o' Dee","hg":0,"ag":2,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Scottish League 1","date":"2026-12-23","home":"Ross County","away":"Montrose","hg":0,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-23","home":"Washington","away":"Arizona State","hg":41,"ag":23,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-23","home":"Jacksonville State","away":"Louisiana","hg":25,"ag":31,"source":"thesportsdb"}
