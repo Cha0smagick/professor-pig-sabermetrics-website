@@ -692,6 +692,7 @@
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"New Mexico","away":"Liberty","hg":34,"ag":20,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"Oregon State","away":"Stanford","hg":35,"ag":50,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"Tulane","away":"Wyoming","hg":26,"ag":34,"source":"thesportsdb"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"HC Lada Togliatti","away":"Avtomobilist Yekaterinburg","hg":null,"ag":null,"source":"thesportsdb"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Lokomotiv Yaroslavl","away":"CSKA Moscow","hg":null,"ag":null,"source":"thesportsdb"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Shanghai Dragons","away":"Dynamo Moscow","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-24","home":"HOU","away":"PHI","hg":17,"ag":13,"source":"nflverse"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"HC Lada Togliatti","away":"Avtomobilist Yekaterinburg","hg":1,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Lokomotiv Yaroslavl","away":"CSKA Moscow","hg":2,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Shanghai Dragons","away":"Dynamo Moscow","hg":3,"ag":4,"source":"thesportsdb"}
