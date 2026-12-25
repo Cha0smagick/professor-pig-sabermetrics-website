@@ -683,3 +683,15 @@
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Barys Nur-Sultan","away":"Ak Bars Kazan","hg":0,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Severstal Cherepovets","away":"Avangard Omsk","hg":2,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-23","home":"Dinamo Minsk","away":"HC Sochi","hg":5,"ag":1,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-24","home":"Adelaide 36ers","away":"Perth Wildcats","hg":103,"ag":96,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Adriatic ABA League 2","date":"2026-12-24","home":"KK Basket Živinice","away":"KK Primorje","hg":76,"ag":79,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Adriatic ABA League 2","date":"2026-12-24","home":"KK Vojvodina","away":"KK Mornar Bar","hg":82,"ag":53,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Albanian Superliga","date":"2026-12-24","home":"Teuta Durrës","away":"Egnatia","hg":3,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Albanian Superliga","date":"2026-12-24","home":"Dinamo City","away":"Tirana","hg":1,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Thai Premier League","date":"2026-12-24","home":"Pattani","away":"Chonburi","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"New Mexico","away":"Liberty","hg":34,"ag":20,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"Oregon State","away":"Stanford","hg":35,"ag":50,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-24","home":"Tulane","away":"Wyoming","hg":26,"ag":34,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"HC Lada Togliatti","away":"Avtomobilist Yekaterinburg","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Lokomotiv Yaroslavl","away":"CSKA Moscow","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Shanghai Dragons","away":"Dynamo Moscow","hg":null,"ag":null,"source":"thesportsdb"}
