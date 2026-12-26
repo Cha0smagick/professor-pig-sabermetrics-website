@@ -686,6 +686,9 @@
 {"sport":"baloncesto","league":"Australian NBL","date":"2026-12-24","home":"Adelaide 36ers","away":"Perth Wildcats","hg":103,"ag":96,"source":"thesportsdb"}
 {"sport":"baloncesto","league":"Adriatic ABA League 2","date":"2026-12-24","home":"KK Basket Živinice","away":"KK Primorje","hg":76,"ag":79,"source":"thesportsdb"}
 {"sport":"baloncesto","league":"Adriatic ABA League 2","date":"2026-12-24","home":"KK Vojvodina","away":"KK Mornar Bar","hg":82,"ag":53,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-24","home":"Charros de Jalisco","away":"Venados de Mazatlán","hg":7,"ag":6,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-24","home":"Yaquis de Obregón","away":"Cañeros de Los Mochis","hg":5,"ag":1,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-24","home":"Naranjeros de Hermosillo","away":"Águilas de Mexicali","hg":5,"ag":1,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Albanian Superliga","date":"2026-12-24","home":"Teuta Durrës","away":"Egnatia","hg":3,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Albanian Superliga","date":"2026-12-24","home":"Dinamo City","away":"Tirana","hg":1,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Thai Premier League","date":"2026-12-24","home":"Pattani","away":"Chonburi","hg":1,"ag":1,"source":"thesportsdb"}
@@ -696,3 +699,17 @@
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"HC Lada Togliatti","away":"Avtomobilist Yekaterinburg","hg":1,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Lokomotiv Yaroslavl","away":"CSKA Moscow","hg":2,"ag":3,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-24","home":"Shanghai Dragons","away":"Dynamo Moscow","hg":3,"ag":4,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-25","home":"Sydney Kings","away":"Illawarra Hawks","hg":97,"ag":98,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Turkish Basketbol Super Ligi","date":"2026-12-25","home":"Bahçeşehir Koleji SK","away":"Trabzonspor BK","hg":101,"ag":79,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Turkish Basketbol Super Ligi","date":"2026-12-25","home":"Besiktas Basketbol","away":"Manisa BB","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Thai League 2","date":"2026-12-25","home":"Chainat Hornbill","away":"Police Tero","hg":2,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Ghanaian Premier League","date":"2026-12-25","home":"Port City FC","away":"Swedru All Blacks","hg":1,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Tunisian Ligue 1","date":"2026-12-25","home":"CA Bizertin","away":"Sakiet Eddaïer","hg":0,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"Philadelphia Eagles","away":"Houston Texans","hg":13,"ag":17,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"Chicago Bears","away":"Green Bay Packers","hg":21,"ag":19,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"Denver Broncos","away":"Buffalo Bills","hg":20,"ag":24,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"GB","away":"CHI","hg":19,"ag":21,"source":"nflverse"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"BUF","away":"DEN","hg":24,"ag":20,"source":"nflverse"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Barys Nur-Sultan","away":"Traktor Chelyabinsk","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Amur Khabarovsk","away":"Admiral Vladivostok","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Metallurg Magnitogorsk","away":"Avangard Omsk","hg":null,"ag":null,"source":"thesportsdb"}
