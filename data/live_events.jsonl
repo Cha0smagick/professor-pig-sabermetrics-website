@@ -710,6 +710,7 @@
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"Denver Broncos","away":"Buffalo Bills","hg":20,"ag":24,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"GB","away":"CHI","hg":19,"ag":21,"source":"nflverse"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"BUF","away":"DEN","hg":24,"ag":20,"source":"nflverse"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Barys Nur-Sultan","away":"Traktor Chelyabinsk","hg":null,"ag":null,"source":"thesportsdb"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Amur Khabarovsk","away":"Admiral Vladivostok","hg":null,"ag":null,"source":"thesportsdb"}
-{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Metallurg Magnitogorsk","away":"Avangard Omsk","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-25","home":"LA","away":"SEA","hg":13,"ag":20,"source":"nflverse"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Barys Nur-Sultan","away":"Traktor Chelyabinsk","hg":2,"ag":5,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Amur Khabarovsk","away":"Admiral Vladivostok","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Metallurg Magnitogorsk","away":"Avangard Omsk","hg":1,"ag":4,"source":"thesportsdb"}
