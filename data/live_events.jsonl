@@ -714,3 +714,20 @@
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Barys Nur-Sultan","away":"Traktor Chelyabinsk","hg":2,"ag":5,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Amur Khabarovsk","away":"Admiral Vladivostok","hg":2,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-25","home":"Metallurg Magnitogorsk","away":"Avangard Omsk","hg":1,"ag":4,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2026-12-26","home":"Tasmania JackJumpers","away":"South East Melbourne Phoenix","hg":92,"ag":98,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"German ProA","date":"2026-12-26","home":"Paderborn Baskets","away":"BG Göttingen","hg":68,"ag":75,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Spanish Primera FEB","date":"2026-12-26","home":"Gipuzkoa Basket","away":"CB Bahía San Agustín","hg":98,"ag":89,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-26","home":"Venados de Mazatlán","away":"Algodoneros de Guasave","hg":7,"ag":2,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-26","home":"Cañeros de Los Mochis","away":"Tomateros de Culiacán","hg":7,"ag":8,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-26","home":"Mayos de Navojoa","away":"Naranjeros de Hermosillo","hg":2,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-26","home":"Brora Rangers","away":"Buckie Thistle","hg":3,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-26","home":"Clachnacuddin","away":"Rothes","hg":8,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-26","home":"Deveronvale","away":"Invergordon","hg":0,"ag":0,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-26","home":"Seattle Seahawks","away":"Los Angeles Rams","hg":20,"ag":13,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-26","home":"Indianapolis Colts","away":"Cincinnati Bengals","hg":23,"ag":41,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-26","home":"Northwestern","away":"Virginia","hg":20,"ag":14,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-26","home":"CIN","away":"IND","hg":41,"ag":23,"source":"nflverse"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-26","home":"Brynäs IF","away":"Timrå IK","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-26","home":"Malmö Redhawks","away":"Linköpings HC","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"Swedish Hockey League","date":"2026-12-26","home":"Färjestad BK","away":"IF Björklöven","hg":2,"ag":1,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-26","home":"TBL","away":"FLA","hg":1,"ag":4,"source":"nhl-api"}
