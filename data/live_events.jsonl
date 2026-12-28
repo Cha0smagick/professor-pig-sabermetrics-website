@@ -759,6 +759,7 @@
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-27","home":"CAR","away":"PIT","hg":16,"ag":6,"source":"nflverse"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-27","home":"TEN","away":"LV","hg":10,"ag":16,"source":"nflverse"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-27","home":"SF","away":"KC","hg":9,"ag":20,"source":"nflverse"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-27","home":"JAX","away":"DAL","hg":30,"ag":24,"source":"nflverse"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-27","home":"Traktor Chelyabinsk","away":"Neftekhimik Nizhnekamsk","hg":4,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-27","home":"Avangard Omsk","away":"Dynamo Moscow","hg":2,"ag":1,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"Russian KHL","date":"2026-12-27","home":"SKA Saint Petersburg","away":"Shanghai Dragons","hg":3,"ag":2,"source":"thesportsdb"}
@@ -766,3 +767,6 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"NYR","away":"STL","hg":4,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"EDM","away":"CBJ","hg":4,"ag":3,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"DAL","away":"MTL","hg":2,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"BOS","away":"NJD","hg":4,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"OTT","away":"NYI","hg":1,"ag":2,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-27","home":"COL","away":"ANA","hg":3,"ag":4,"source":"nhl-api"}
