@@ -779,7 +779,7 @@
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-28","home":"Cañeros de Los Mochis","away":"Tomateros de Culiacán","hg":4,"ag":5,"source":"thesportsdb"}
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-28","home":"Mayos de Navojoa","away":"Naranjeros de Hermosillo","hg":1,"ag":16,"source":"thesportsdb"}
 {"sport":"béisbol","league":"Mexican Pacific League","date":"2026-12-28","home":"Venados de Mazatlán","away":"Algodoneros de Guasave","hg":4,"ag":3,"source":"thesportsdb"}
-{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-28","home":"Nairn County","away":"Inverurie Loco Works","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Scottish Highland League","date":"2026-12-28","home":"Nairn County","away":"Inverurie Loco Works","hg":2,"ag":5,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Portuguese Primeira Liga","date":"2026-12-28","home":"Porto","away":"Nacional de Madeira","hg":3,"ag":1,"source":"thesportsdb"}
 {"sport":"fútbol","league":"Portuguese Primeira Liga","date":"2026-12-28","home":"Marítimo","away":"Braga","hg":0,"ag":2,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NFL","date":"2026-12-28","home":"Dallas Cowboys","away":"Jacksonville Jaguars","hg":24,"ag":30,"source":"thesportsdb"}
@@ -795,3 +795,4 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-28","home":"EDM","away":"WSH","hg":2,"ag":4,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-28","home":"TBL","away":"CAR","hg":2,"ag":6,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-28","home":"SJS","away":"WPG","hg":5,"ag":0,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-28","home":"LAK","away":"VAN","hg":3,"ag":2,"source":"nhl-api"}
