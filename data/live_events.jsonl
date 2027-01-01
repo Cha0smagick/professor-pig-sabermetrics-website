@@ -854,6 +854,7 @@
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-31","home":"Nebraska","away":"Florida","hg":22,"ag":18,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-31","home":"UCLA","away":"SMU","hg":30,"ag":0,"source":"thesportsdb"}
 {"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2026-12-31","home":"Ole Miss","away":"USC","hg":35,"ag":24,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2026-12-31","home":"BAL","away":"CIN","hg":30,"ag":37,"source":"nflverse"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-31","home":"Jacksonville IceMen","away":"South Carolina Stingrays","hg":5,"ag":7,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-31","home":"Indy Fuel","away":"Wheeling Nailers","hg":4,"ag":2,"source":"thesportsdb"}
 {"sport":"hockey hielo","league":"American ECHL","date":"2026-12-31","home":"Idaho Steelheads","away":"New Mexico Goatheads","hg":3,"ag":4,"source":"thesportsdb"}
@@ -864,3 +865,4 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"STL","away":"VGK","hg":4,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"COL","away":"UTA","hg":1,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"WPG","away":"CGY","hg":2,"ag":5,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"NYR","away":"DAL","hg":5,"ag":4,"source":"nhl-api"}
