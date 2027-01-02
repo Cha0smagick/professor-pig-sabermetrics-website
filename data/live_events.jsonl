@@ -866,3 +866,22 @@
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"COL","away":"UTA","hg":1,"ag":2,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"WPG","away":"CGY","hg":2,"ag":5,"source":"nhl-api"}
 {"sport":"hockey hielo","league":"NHL","date":"2026-12-31","home":"NYR","away":"DAL","hg":5,"ag":4,"source":"nhl-api"}
+{"sport":"baloncesto","league":"Australian NBL","date":"2027-01-01","home":"Tasmania JackJumpers","away":"Perth Wildcats","hg":69,"ag":96,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Polish Basketball League","date":"2027-01-01","home":"Start Lublin","away":"Legia Warszawa","hg":89,"ag":71,"source":"thesportsdb"}
+{"sport":"baloncesto","league":"Turkish Basketbol Super Ligi","date":"2027-01-01","home":"Manisa BB","away":"Bordo Sportif","hg":null,"ag":null,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Australian Baseball League","date":"2027-01-01","home":"Sydney Blue Sox","away":"Brisbane Bandits","hg":6,"ag":13,"source":"thesportsdb"}
+{"sport":"béisbol","league":"Australian Baseball League","date":"2027-01-01","home":"Adelaide Giants","away":"Perth Heat","hg":9,"ag":11,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Israeli Liga Leumit","date":"2027-01-01","home":"Maccabi Akhi Nazareth","away":"Maccabi Kabilio Jaffa","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Israeli Liga Leumit","date":"2027-01-01","home":"Hapoel Kfar Saba","away":"Maccabi Herzliya","hg":1,"ag":1,"source":"thesportsdb"}
+{"sport":"fútbol","league":"Israeli Liga Leumit","date":"2027-01-01","home":"Bnei Yehuda","away":"Hapoel Akko","hg":3,"ag":2,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NFL","date":"2027-01-01","home":"Cincinnati Bengals","away":"Baltimore Ravens","hg":37,"ag":30,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2027-01-01","home":"Missouri","away":"Baylor","hg":31,"ag":28,"source":"thesportsdb"}
+{"sport":"fútbol americano","league":"NCAA Division 1 Football","date":"2027-01-01","home":"Notre Dame","away":"Iowa","hg":34,"ag":21,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"American ECHL","date":"2027-01-01","home":"Wichita Thunder","away":"Rapid City Rush","hg":0,"ag":3,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"American ECHL","date":"2027-01-01","home":"Fort Wayne Komets","away":"Indy Fuel","hg":5,"ag":4,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"American ECHL","date":"2027-01-01","home":"Kansas City Mavericks","away":"Tulsa Oilers","hg":7,"ag":4,"source":"thesportsdb"}
+{"sport":"hockey hielo","league":"NHL","date":"2027-01-01","home":"FLA","away":"NSH","hg":3,"ag":4,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2027-01-01","home":"BOS","away":"CHI","hg":2,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2027-01-01","home":"NJD","away":"ANA","hg":1,"ag":3,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2027-01-01","home":"PHI","away":"SJS","hg":2,"ag":1,"source":"nhl-api"}
+{"sport":"hockey hielo","league":"NHL","date":"2027-01-01","home":"MIN","away":"PIT","hg":5,"ag":2,"source":"nhl-api"}
